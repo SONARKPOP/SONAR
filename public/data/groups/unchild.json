@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T19:21:39.783524Z",
+  "updatedAt": "2026-11-28T22:02:46.014718Z",
   "items": [
     {
       "id": "youtube__PXtLdjVXOK4",
@@ -759,7 +759,8 @@
       "title": "#언차일드 님과 #LovesickChallenge 느껴 Ting Ting ミ★#ITZY #CHAERYEONG #채령 #UNCHILD #YEEUN #박예은 #AKO #아코",
       "publishedAt": "2026-11-24T11:00:26Z",
       "groupIds": [
-        "itzy"
+        "itzy",
+        "unchild"
       ],
       "memberIds": [
         "itzy-member-608992372543",
@@ -787,8 +788,62 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "itzy-member-608992372543",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 62,
+              "end": 64,
+              "text": "채령",
+              "source": "title"
+            },
+            {
+              "start": 50,
+              "end": 60,
+              "text": "CHAERYEONG",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 1,
+              "end": 5,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 66,
+              "end": 73,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "ye-eun",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 75,
+              "end": 80,
+              "text": "YEEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "clc-ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -822,20 +877,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "clc-ye-eun",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 75,
-              "end": 80,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "unchild-ako",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -855,26 +896,6 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "itzy-member-608992372543",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 62,
-              "end": 64,
-              "text": "채령",
-              "source": "title"
-            },
-            {
-              "start": 50,
-              "end": 60,
-              "text": "CHAERYEONG",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "itzy",
           "state": "inferred",
@@ -884,26 +905,6 @@
               "start": 44,
               "end": 48,
               "text": "ITZY",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 1,
-              "end": 5,
-              "text": "언차일드",
-              "source": "title"
-            },
-            {
-              "start": 66,
-              "end": 73,
-              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -941,7 +942,6 @@
       "title": "ITZY 채령 팅팅컴피티션 출전합니다",
       "publishedAt": "2026-11-24T10:33:19Z",
       "groupIds": [
-        "itzy",
         "unchild"
       ],
       "memberIds": [
@@ -968,20 +968,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "itzy",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 4,
-              "text": "ITZY",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "itzy-member-608992372543",
           "state": "inferred",
@@ -991,6 +977,20 @@
               "start": 5,
               "end": 7,
               "text": "채령",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "itzy",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 0,
+              "end": 4,
+              "text": "ITZY",
               "source": "title"
             }
           ]
@@ -1108,12 +1108,6 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 31,
-              "end": 38,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 10,
               "end": 14,
               "text": "언차일드",
@@ -1123,6 +1117,12 @@
               "start": 25,
               "end": 29,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 31,
+              "end": 38,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -1183,15 +1183,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 31,
-              "end": 38,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 25,
               "end": 29,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 31,
+              "end": 38,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -1493,15 +1493,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 12,
               "end": 16,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -1823,7 +1823,6 @@
       "title": "izna 방지민 팅팅컴피티션 출전합니다",
       "publishedAt": "2026-11-22T08:00:08Z",
       "groupIds": [
-        "izna",
         "unchild"
       ],
       "memberIds": [
@@ -1850,20 +1849,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "izna",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 4,
-              "text": "izna",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-ad73a6c022a8838f",
           "state": "inferred",
@@ -1873,6 +1858,20 @@
               "start": 5,
               "end": 8,
               "text": "방지민",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "izna",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 0,
+              "end": 4,
+              "text": "izna",
               "source": "title"
             }
           ]
@@ -1998,20 +1997,6 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 12,
-              "end": 15,
-              "text": "박예은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -2020,6 +2005,20 @@
               "start": 0,
               "end": 3,
               "text": "나하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 12,
+              "end": 15,
+              "text": "박예은",
               "source": "title"
             }
           ]
@@ -2316,15 +2315,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 12,
-              "end": 19,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 21,
               "end": 25,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 12,
+              "end": 19,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -2384,15 +2383,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 9,
               "end": 13,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -2452,15 +2451,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 9,
               "end": 13,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -2515,15 +2514,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -2780,20 +2779,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 28,
-              "end": 35,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-f0ca1790688845b4",
           "state": "needs_review",
@@ -2803,6 +2788,20 @@
               "start": 4,
               "end": 5,
               "text": "신",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 28,
+              "end": 35,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -2862,15 +2861,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -3414,7 +3413,41 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 34,
+              "end": 38,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "ye-eun",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 10,
+              "end": 15,
+              "text": "YEEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "clc-ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -3442,40 +3475,6 @@
               "start": 39,
               "end": 42,
               "text": "박예은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "clc-ye-eun",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 10,
-              "end": 15,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 34,
-              "end": 38,
-              "text": "언차일드",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -3538,20 +3537,14 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "person-9d54365ec4e2eecc",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 50,
-              "end": 55,
-              "text": "HAEUN",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 3,
-              "text": "나하은",
+              "start": 46,
+              "end": 48,
+              "text": "하은",
               "source": "title"
             }
           ]
@@ -3572,21 +3565,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-9d54365ec4e2eecc",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 46,
-              "end": 48,
-              "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-7cf2842d3b663d45",
+          "artistId": "person-e5df17e79810f07a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -3614,7 +3593,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
+          "artistId": "person-7cf2842d3b663d45",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -3642,6 +3621,26 @@
               "start": 31,
               "end": 38,
               "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 50,
+              "end": 55,
+              "text": "HAEUN",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 3,
+              "text": "나하은",
               "source": "title"
             }
           ]
@@ -4132,42 +4131,22 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 54,
-              "end": 59,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-tina",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 49,
-              "end": 51,
-              "text": "티나",
-              "source": "title"
-            },
-            {
-              "start": 44,
-              "end": 48,
-              "text": "TINA",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "ye-eun",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 65,
+              "end": 70,
+              "text": "YEEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "clc-ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4184,20 +4163,6 @@
           "artistId": "unchild-yeeun",
           "state": "inferred",
           "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 65,
-              "end": 70,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "clc-ye-eun",
-          "state": "needs_review",
-          "reason": "shared-name",
           "matches": [
             {
               "start": 65,
@@ -4234,29 +4199,49 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 30,
-              "end": 32,
-              "text": "이본",
-              "source": "title"
-            },
-            {
               "start": 25,
               "end": 29,
               "text": "EVON",
+              "source": "title"
+            },
+            {
+              "start": 30,
+              "end": 32,
+              "text": "이본",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "person-7ffe373271b7442a",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "unchild-tina",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 60,
-              "end": 62,
-              "text": "하은",
+              "start": 44,
+              "end": 48,
+              "text": "TINA",
+              "source": "title"
+            },
+            {
+              "start": 49,
+              "end": 51,
+              "text": "티나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 54,
+              "end": 59,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -4277,7 +4262,21 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-7cf2842d3b663d45",
+          "artistId": "person-7ffe373271b7442a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 60,
+              "end": 62,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-e5df17e79810f07a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4305,7 +4304,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
+          "artistId": "person-7cf2842d3b663d45",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4768,7 +4767,41 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 52,
+              "end": 56,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 18,
+              "end": 25,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "ye-eun",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 28,
+              "end": 33,
+              "text": "YEEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "clc-ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4796,40 +4829,6 @@
               "start": 57,
               "end": 60,
               "text": "박예은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "clc-ye-eun",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 28,
-              "end": 33,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 52,
-              "end": 56,
-              "text": "언차일드",
-              "source": "title"
-            },
-            {
-              "start": 18,
-              "end": 25,
-              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -4902,6 +4901,20 @@
         },
         {
           "artistType": "person",
+          "artistId": "hitgs-iyoo",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 12,
+              "end": 14,
+              "text": "이유",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-635192b2e655114d",
           "state": "needs_review",
           "reason": "shared-name",
@@ -4917,20 +4930,6 @@
         {
           "artistType": "person",
           "artistId": "person-e15f2801873c3186",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 12,
-              "end": 14,
-              "text": "이유",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "hitgs-iyoo",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -5129,7 +5128,6 @@
       "title": "OURBIRTHDAY 베이비 팅팅컴피티션 출전합니다",
       "publishedAt": "2026-11-17T07:00:24Z",
       "groupIds": [
-        "ourbirthday",
         "unchild"
       ],
       "memberIds": [
@@ -5156,20 +5154,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "ourbirthday",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 11,
-              "text": "OURBIRTHDAY",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-e2b1fc320890accf",
           "state": "inferred",
@@ -5179,6 +5163,20 @@
               "start": 12,
               "end": 15,
               "text": "베이비",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "ourbirthday",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 0,
+              "end": 11,
+              "text": "OURBIRTHDAY",
               "source": "title"
             }
           ]
@@ -5479,15 +5477,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -5599,15 +5597,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 12,
               "end": 16,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -5845,34 +5843,6 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-0605b9a5570b7f5d",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 5,
-              "end": 7,
-              "text": "하루",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-1d8e5cb980dfaaf8",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 5,
-              "end": 7,
-              "text": "하루",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-a380d0436e0914d6",
           "state": "needs_review",
           "reason": "shared-name",
@@ -5887,7 +5857,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-570ac381b62ca2d1",
+          "artistId": "person-0605b9a5570b7f5d",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -5916,6 +5886,34 @@
         {
           "artistType": "person",
           "artistId": "person-dfc8c250fa8ac988",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 5,
+              "end": 7,
+              "text": "하루",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-1d8e5cb980dfaaf8",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 5,
+              "end": 7,
+              "text": "하루",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-570ac381b62ca2d1",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -6533,7 +6531,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-dce62a05130a8074",
+          "artistId": "person-b523147e4ba9264e",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -6547,7 +6545,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-b523147e4ba9264e",
+          "artistId": "person-dce62a05130a8074",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -6619,15 +6617,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 9,
               "end": 13,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -6818,20 +6816,6 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-7ffe373271b7442a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 44,
-              "end": 46,
-              "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-9d54365ec4e2eecc",
           "state": "needs_review",
           "reason": "shared-name",
@@ -6846,7 +6830,21 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-7cf2842d3b663d45",
+          "artistId": "person-7ffe373271b7442a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 44,
+              "end": 46,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-e5df17e79810f07a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -6874,7 +6872,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
+          "artistId": "person-7cf2842d3b663d45",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -7191,7 +7189,6 @@
       "title": "Baby DONT Cry 이현, 미아 팅팅컴피티션 출전합니다",
       "publishedAt": "2026-11-13T05:00:28Z",
       "groupIds": [
-        "baby-dont-cry",
         "unchild"
       ],
       "memberIds": [
@@ -7219,15 +7216,15 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "baby-dont-cry",
-          "state": "needs_review",
-          "reason": "everyday-name",
+          "artistType": "person",
+          "artistId": "person-c42b3c594c6d7492",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 13,
-              "text": "Baby DONT Cry",
+              "start": 14,
+              "end": 16,
+              "text": "이현",
               "source": "title"
             }
           ]
@@ -7275,15 +7272,15 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-c42b3c594c6d7492",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "group",
+          "artistId": "baby-dont-cry",
+          "state": "needs_review",
+          "reason": "everyday-name",
           "matches": [
             {
-              "start": 14,
-              "end": 16,
-              "text": "이현",
+              "start": 0,
+              "end": 13,
+              "text": "Baby DONT Cry",
               "source": "title"
             }
           ]
@@ -8092,6 +8089,7 @@
       "title": "TiNG TiNG with STAYC 시은",
       "publishedAt": "2026-11-10T04:30:02Z",
       "groupIds": [
+        "stayc",
         "unchild"
       ],
       "memberIds": [
@@ -8118,6 +8116,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "stayc",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 15,
+              "end": 20,
+              "text": "STAYC",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "stayc-member-3f52535f31d5",
           "state": "inferred",
@@ -8141,20 +8153,6 @@
               "start": 21,
               "end": 23,
               "text": "시은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "stayc",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 15,
-              "end": 20,
-              "text": "STAYC",
               "source": "title"
             }
           ]
@@ -8470,15 +8468,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -8584,6 +8582,20 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 48,
+              "end": 52,
+              "text": "언차일드",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "gg-3ea891caaee2e6ac",
           "state": "needs_review",
           "reason": "everyday-name",
@@ -8598,20 +8610,6 @@
               "start": 40,
               "end": 41,
               "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 48,
-              "end": 52,
-              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -8754,20 +8752,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 23,
-              "end": 24,
-              "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -8776,6 +8760,20 @@
               "start": 31,
               "end": 38,
               "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 23,
+              "end": 24,
+              "text": "s",
               "source": "title"
             }
           ]
@@ -9185,15 +9183,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 8,
-              "end": 15,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 16,
               "end": 20,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 8,
+              "end": 15,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -9301,6 +9299,7 @@
       "title": "TiNG TiNG with STAYC 수민",
       "publishedAt": "2026-11-09T07:00:25Z",
       "groupIds": [
+        "stayc",
         "unchild"
       ],
       "memberIds": [
@@ -9326,6 +9325,20 @@
         "appearanceVerified": false
       },
       "appearanceLinks": [
+        {
+          "artistType": "group",
+          "artistId": "stayc",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 15,
+              "end": 20,
+              "text": "STAYC",
+              "source": "title"
+            }
+          ]
+        },
         {
           "artistType": "person",
           "artistId": "stayc-member-225ce3eee6ba",
@@ -9370,20 +9383,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-7b7e9578a23b8bca",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 21,
-              "end": 23,
-              "text": "수민",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-589b8dda826c4788",
           "state": "needs_review",
           "reason": "shared-name",
@@ -9397,15 +9396,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "stayc",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistType": "person",
+          "artistId": "person-7b7e9578a23b8bca",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 15,
-              "end": 20,
-              "text": "STAYC",
+              "start": 21,
+              "end": 23,
+              "text": "수민",
               "source": "title"
             }
           ]
@@ -9476,15 +9475,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 12,
               "end": 16,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -9647,20 +9646,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 4,
-              "end": 5,
-              "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -9669,6 +9654,20 @@
               "start": 30,
               "end": 37,
               "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 4,
+              "end": 5,
+              "text": "s",
               "source": "title"
             }
           ]
@@ -9865,15 +9864,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10284,15 +10283,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 8,
-              "end": 15,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 26,
               "end": 30,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 8,
+              "end": 15,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10368,41 +10367,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 8,
-              "end": 15,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 22,
-              "end": 26,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-evon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 27,
+              "end": 29,
+              "text": "이본",
+              "source": "title"
+            },
+            {
               "start": 16,
               "end": 20,
               "text": "EVON",
               "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 22,
+              "end": 26,
+              "text": "언차일드",
+              "source": "title"
             },
             {
-              "start": 27,
-              "end": 29,
-              "text": "이본",
+              "start": 8,
+              "end": 15,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10462,15 +10461,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 8,
-              "end": 15,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 17,
               "end": 21,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 8,
+              "end": 15,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10525,26 +10524,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 61,
-              "end": 68,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 13,
-              "end": 17,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "cookie",
           "state": "needs_review",
           "reason": "everyday-name",
@@ -10553,6 +10532,26 @@
               "start": 5,
               "end": 11,
               "text": "Cookie",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 13,
+              "end": 17,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 61,
+              "end": 68,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10659,15 +10658,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 40,
-              "end": 47,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 14,
               "end": 18,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 40,
+              "end": 47,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10785,15 +10784,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10853,15 +10852,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -10968,15 +10967,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 19,
-              "end": 26,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 3,
               "end": 7,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 19,
+              "end": 26,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -11787,20 +11786,6 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 8,
-              "end": 11,
-              "text": "박예은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-c50c1d5da305252d",
           "state": "inferred",
           "reason": "unambiguous-title-name",
@@ -11809,6 +11794,20 @@
               "start": 19,
               "end": 21,
               "text": "빛나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 8,
+              "end": 11,
+              "text": "박예은",
               "source": "title"
             }
           ]
@@ -12132,15 +12131,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -12290,15 +12289,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -12420,15 +12419,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -12491,15 +12490,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 5,
-              "end": 12,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 13,
               "end": 17,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 5,
+              "end": 12,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -12560,15 +12559,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 9,
-              "end": 16,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 17,
               "end": 21,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 16,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -12867,15 +12866,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 11,
-              "end": 18,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 19,
               "end": 23,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 18,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -12932,15 +12931,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -13158,7 +13157,6 @@
       "title": "TiNG TiNG with IVE REI",
       "publishedAt": "2026-11-01T13:00:19Z",
       "groupIds": [
-        "ive",
         "unchild"
       ],
       "memberIds": [
@@ -13185,20 +13183,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "ive",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 15,
-              "end": 18,
-              "text": "IVE",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "ive-rei",
           "state": "inferred",
@@ -13208,6 +13192,20 @@
               "start": 19,
               "end": 22,
               "text": "REI",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "ive",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 15,
+              "end": 18,
+              "text": "IVE",
               "source": "title"
             }
           ]
@@ -13655,15 +13653,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 11,
-              "end": 18,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 19,
               "end": 23,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 18,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -13720,15 +13718,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -14164,9 +14162,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "clc-ye-eun",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
               "start": 14,
@@ -14178,9 +14176,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "clc-ye-eun",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 14,
@@ -14730,15 +14728,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 7,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -15144,20 +15142,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 6,
-              "end": 10,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -15167,6 +15151,20 @@
               "start": 11,
               "end": 14,
               "text": "나하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 6,
+              "end": 10,
+              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -15292,15 +15290,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 8,
-              "end": 15,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 16,
               "end": 20,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 8,
+              "end": 15,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -15360,15 +15358,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 32,
-              "end": 39,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 14,
               "end": 18,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 32,
+              "end": 39,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -15490,15 +15488,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 29,
-              "end": 36,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 8,
               "end": 12,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 29,
+              "end": 36,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -15687,20 +15685,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-evon",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 16,
-              "end": 18,
-              "text": "이본",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "csr",
           "state": "needs_review",
@@ -15710,6 +15694,20 @@
               "start": 0,
               "end": 3,
               "text": "첫사랑",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-evon",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 16,
+              "end": 18,
+              "text": "이본",
               "source": "title"
             }
           ]
@@ -15834,6 +15832,12 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
               "start": 0,
               "end": 7,
               "text": "UNCHILD",
@@ -15843,12 +15847,6 @@
               "start": 17,
               "end": 24,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -15908,15 +15906,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 70,
-              "end": 77,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 45,
               "end": 49,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 70,
+              "end": 77,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -16121,6 +16119,12 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
               "start": 20,
               "end": 27,
               "text": "UNCHILD",
@@ -16130,12 +16134,6 @@
               "start": 30,
               "end": 37,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -16192,52 +16190,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 24,
-              "end": 31,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 34,
-              "end": 41,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 13,
-              "end": 16,
-              "text": "박예은",
-              "source": "title"
-            },
-            {
-              "start": 42,
-              "end": 47,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
@@ -16260,6 +16212,52 @@
               "start": 42,
               "end": 47,
               "text": "YEEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 42,
+              "end": 47,
+              "text": "YEEUN",
+              "source": "title"
+            },
+            {
+              "start": 13,
+              "end": 16,
+              "text": "박예은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 24,
+              "end": 31,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 34,
+              "end": 41,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -16315,11 +16313,37 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 13,
+              "end": 16,
+              "text": "나하은",
+              "source": "title"
+            },
+            {
+              "start": 42,
+              "end": 47,
+              "text": "HAEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
             {
               "start": 24,
               "end": 31,
@@ -16330,32 +16354,6 @@
               "start": 34,
               "end": 41,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 42,
-              "end": 47,
-              "text": "HAEUN",
-              "source": "title"
-            },
-            {
-              "start": 13,
-              "end": 16,
-              "text": "나하은",
               "source": "title"
             }
           ]
@@ -16841,20 +16839,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 29,
-              "end": 30,
-              "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -16863,6 +16847,20 @@
               "start": 37,
               "end": 44,
               "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 29,
+              "end": 30,
+              "text": "s",
               "source": "title"
             }
           ]
@@ -17005,20 +17003,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 4,
-              "end": 5,
-              "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -17027,6 +17011,20 @@
               "start": 31,
               "end": 38,
               "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 4,
+              "end": 5,
+              "text": "s",
               "source": "title"
             }
           ]
@@ -17088,12 +17086,6 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 18,
-              "end": 25,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "언차일드",
@@ -17103,6 +17095,12 @@
               "start": 27,
               "end": 31,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 18,
+              "end": 25,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -17158,32 +17156,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 11,
-              "end": 15,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-evon",
           "state": "inferred",
@@ -17199,6 +17171,32 @@
               "start": 41,
               "end": 45,
               "text": "EVON",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 11,
+              "end": 15,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -17254,11 +17252,37 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 16,
+              "end": 19,
+              "text": "나하은",
+              "source": "title"
+            },
+            {
+              "start": 42,
+              "end": 47,
+              "text": "HAEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 11,
+              "end": 15,
+              "text": "언차일드",
+              "source": "title"
+            },
             {
               "start": 24,
               "end": 31,
@@ -17270,134 +17294,12 @@
               "end": 41,
               "text": "UNCHILD",
               "source": "title"
-            },
-            {
-              "start": 11,
-              "end": 15,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 42,
-              "end": 47,
-              "text": "HAEUN",
-              "source": "title"
-            },
-            {
-              "start": 16,
-              "end": 19,
-              "text": "나하은",
-              "source": "title"
             }
           ]
         }
       ],
       "externalId": "4MDv5URJV3o",
       "sourceUrl": "https://www.youtube.com/watch?v=4MDv5URJV3o",
-      "externalType": "other",
-      "contentTabs": [
-        "broadcast"
-      ],
-      "musicType": "",
-      "teaserType": "",
-      "contentLength": "short",
-      "hierarchyVersion": 2,
-      "musicBroadcast": true
-    },
-    {
-      "id": "youtube__6sfuo0o67vs",
-      "platform": "youtube",
-      "platformId": "6sfuo0o67vs",
-      "demo": false,
-      "title": "[K-Fancam] 언차일드 티나 직캠 'UNCHILD' (UNCHILD TINA Fancam) @뮤직뱅크(Music Bank) 260424",
-      "publishedAt": "2026-04-25T01:10:00Z",
-      "groupIds": [
-        "unchild"
-      ],
-      "memberIds": [
-        "unchild-tina"
-      ],
-      "channelId": "kbs-kpop",
-      "channelName": "KBS Kpop",
-      "category": "external",
-      "subtypes": [
-        "기타"
-      ],
-      "tags": [
-        "기타",
-        "외부 콘텐츠",
-        "기타·미분류",
-        "음악방송"
-      ],
-      "format": "video",
-      "thumbnail": "https://i.ytimg.com/vi/6sfuo0o67vs/hqdefault.jpg",
-      "durationLabel": "3m12s",
-      "contentTypes": [
-        "external"
-      ],
-      "memberTagging": {
-        "policy": "title-only-v1",
-        "source": "title",
-        "appearanceVerified": false
-      },
-      "appearanceLinks": [
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 11,
-              "end": 15,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-tina",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 16,
-              "end": 18,
-              "text": "티나",
-              "source": "title"
-            },
-            {
-              "start": 41,
-              "end": 45,
-              "text": "TINA",
-              "source": "title"
-            }
-          ]
-        }
-      ],
-      "externalId": "6sfuo0o67vs",
-      "sourceUrl": "https://www.youtube.com/watch?v=6sfuo0o67vs",
       "externalType": "other",
       "contentTabs": [
         "broadcast"
@@ -17446,32 +17348,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 11,
-              "end": 15,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-ako",
           "state": "inferred",
@@ -17490,10 +17366,132 @@
               "source": "title"
             }
           ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 11,
+              "end": 15,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
         }
       ],
       "externalId": "9CutFxLxfN4",
       "sourceUrl": "https://www.youtube.com/watch?v=9CutFxLxfN4",
+      "externalType": "other",
+      "contentTabs": [
+        "broadcast"
+      ],
+      "musicType": "",
+      "teaserType": "",
+      "contentLength": "short",
+      "hierarchyVersion": 2,
+      "musicBroadcast": true
+    },
+    {
+      "id": "youtube__TcabjhZx5bg",
+      "platform": "youtube",
+      "platformId": "TcabjhZx5bg",
+      "demo": false,
+      "title": "[K-Fancam] 언차일드 히키 직캠 'UNCHILD' (UNCHILD HEEKIE Fancam) @뮤직뱅크(Music Bank) 260424",
+      "publishedAt": "2026-04-25T01:10:00Z",
+      "groupIds": [
+        "unchild"
+      ],
+      "memberIds": [
+        "unchild-heekie"
+      ],
+      "channelId": "kbs-kpop",
+      "channelName": "KBS Kpop",
+      "category": "external",
+      "subtypes": [
+        "기타"
+      ],
+      "tags": [
+        "기타",
+        "외부 콘텐츠",
+        "기타·미분류",
+        "음악방송"
+      ],
+      "format": "video",
+      "thumbnail": "https://i.ytimg.com/vi/TcabjhZx5bg/hqdefault.jpg",
+      "durationLabel": "3m12s",
+      "contentTypes": [
+        "external"
+      ],
+      "memberTagging": {
+        "policy": "title-only-v1",
+        "source": "title",
+        "appearanceVerified": false
+      },
+      "appearanceLinks": [
+        {
+          "artistType": "person",
+          "artistId": "unchild-heekie",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 41,
+              "end": 47,
+              "text": "HEEKIE",
+              "source": "title"
+            },
+            {
+              "start": 16,
+              "end": 18,
+              "text": "히키",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 11,
+              "end": 15,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        }
+      ],
+      "externalId": "TcabjhZx5bg",
+      "sourceUrl": "https://www.youtube.com/watch?v=TcabjhZx5bg",
       "externalType": "other",
       "contentTabs": [
         "broadcast"
@@ -17543,52 +17541,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 24,
-              "end": 31,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 34,
-              "end": 41,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 11,
-              "end": 15,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 16,
-              "end": 19,
-              "text": "박예은",
-              "source": "title"
-            },
-            {
-              "start": 42,
-              "end": 47,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
@@ -17614,6 +17566,52 @@
               "source": "title"
             }
           ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 42,
+              "end": 47,
+              "text": "YEEUN",
+              "source": "title"
+            },
+            {
+              "start": 16,
+              "end": 19,
+              "text": "박예은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 11,
+              "end": 15,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 24,
+              "end": 31,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 34,
+              "end": 41,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
         }
       ],
       "externalId": "RFCjnAqCDTA",
@@ -17629,17 +17627,17 @@
       "musicBroadcast": true
     },
     {
-      "id": "youtube__TcabjhZx5bg",
+      "id": "youtube__6sfuo0o67vs",
       "platform": "youtube",
-      "platformId": "TcabjhZx5bg",
+      "platformId": "6sfuo0o67vs",
       "demo": false,
-      "title": "[K-Fancam] 언차일드 히키 직캠 'UNCHILD' (UNCHILD HEEKIE Fancam) @뮤직뱅크(Music Bank) 260424",
+      "title": "[K-Fancam] 언차일드 티나 직캠 'UNCHILD' (UNCHILD TINA Fancam) @뮤직뱅크(Music Bank) 260424",
       "publishedAt": "2026-04-25T01:10:00Z",
       "groupIds": [
         "unchild"
       ],
       "memberIds": [
-        "unchild-heekie"
+        "unchild-tina"
       ],
       "channelId": "kbs-kpop",
       "channelName": "KBS Kpop",
@@ -17654,7 +17652,7 @@
         "음악방송"
       ],
       "format": "video",
-      "thumbnail": "https://i.ytimg.com/vi/TcabjhZx5bg/hqdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/6sfuo0o67vs/hqdefault.jpg",
       "durationLabel": "3m12s",
       "contentTypes": [
         "external"
@@ -17666,11 +17664,37 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-tina",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 41,
+              "end": 45,
+              "text": "TINA",
+              "source": "title"
+            },
+            {
+              "start": 16,
+              "end": 18,
+              "text": "티나",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 11,
+              "end": 15,
+              "text": "언차일드",
+              "source": "title"
+            },
             {
               "start": 23,
               "end": 30,
@@ -17682,38 +17706,12 @@
               "end": 40,
               "text": "UNCHILD",
               "source": "title"
-            },
-            {
-              "start": 11,
-              "end": 15,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-heekie",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 41,
-              "end": 47,
-              "text": "HEEKIE",
-              "source": "title"
-            },
-            {
-              "start": 16,
-              "end": 18,
-              "text": "히키",
-              "source": "title"
             }
           ]
         }
       ],
-      "externalId": "TcabjhZx5bg",
-      "sourceUrl": "https://www.youtube.com/watch?v=TcabjhZx5bg",
+      "externalId": "6sfuo0o67vs",
+      "sourceUrl": "https://www.youtube.com/watch?v=6sfuo0o67vs",
       "externalType": "other",
       "contentTabs": [
         "broadcast"
@@ -17766,6 +17764,12 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 14,
+              "end": 18,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
               "start": 23,
               "end": 30,
               "text": "UNCHILD",
@@ -17775,12 +17779,6 @@
               "start": 33,
               "end": 40,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 14,
-              "end": 18,
-              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -17842,18 +17840,6 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 49,
-              "end": 56,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "언차일드",
@@ -17863,6 +17849,18 @@
               "start": 41,
               "end": 45,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 49,
+              "end": 56,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -17987,52 +17985,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 7,
-              "end": 11,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 12,
-              "end": 15,
-              "text": "박예은",
-              "source": "title"
-            },
-            {
-              "start": 41,
-              "end": 46,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
@@ -18055,6 +18007,52 @@
               "start": 41,
               "end": 46,
               "text": "YEEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 41,
+              "end": 46,
+              "text": "YEEUN",
+              "source": "title"
+            },
+            {
+              "start": 12,
+              "end": 15,
+              "text": "박예은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 7,
+              "end": 11,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -18110,11 +18108,37 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 12,
+              "end": 15,
+              "text": "나하은",
+              "source": "title"
+            },
+            {
+              "start": 41,
+              "end": 46,
+              "text": "HAEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 7,
+              "end": 11,
+              "text": "언차일드",
+              "source": "title"
+            },
             {
               "start": 23,
               "end": 30,
@@ -18125,32 +18149,6 @@
               "start": 33,
               "end": 40,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 7,
-              "end": 11,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 41,
-              "end": 46,
-              "text": "HAEUN",
-              "source": "title"
-            },
-            {
-              "start": 12,
-              "end": 15,
-              "text": "나하은",
               "source": "title"
             }
           ]
@@ -18212,15 +18210,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 10,
-              "end": 17,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 10,
+              "end": 17,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -18426,6 +18424,12 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 16,
+              "end": 20,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
               "start": 8,
               "end": 15,
               "text": "UNCHILD",
@@ -18435,12 +18439,6 @@
               "start": 24,
               "end": 31,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 16,
-              "end": 20,
-              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -18496,6 +18494,26 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 31,
+              "end": 34,
+              "text": "나하은",
+              "source": "title"
+            },
+            {
+              "start": 25,
+              "end": 30,
+              "text": "HAEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
@@ -18511,26 +18529,6 @@
               "start": 37,
               "end": 44,
               "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 25,
-              "end": 30,
-              "text": "HAEUN",
-              "source": "title"
-            },
-            {
-              "start": 31,
-              "end": 34,
-              "text": "나하은",
               "source": "title"
             }
           ]
@@ -18586,26 +18584,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 17,
-              "end": 24,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 34,
-              "end": 41,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-ako",
           "state": "inferred",
@@ -18621,6 +18599,26 @@
               "start": 29,
               "end": 31,
               "text": "아코",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 17,
+              "end": 24,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 34,
+              "end": 41,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -18676,26 +18674,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 17,
-              "end": 24,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 35,
-              "end": 42,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-tina",
           "state": "inferred",
@@ -18711,6 +18689,26 @@
               "start": 30,
               "end": 32,
               "text": "티나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 17,
+              "end": 24,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 35,
+              "end": 42,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -18767,46 +18765,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 17,
-              "end": 24,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 37,
-              "end": 44,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 31,
-              "end": 34,
-              "text": "박예은",
-              "source": "title"
-            },
-            {
-              "start": 25,
-              "end": 30,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
@@ -18829,6 +18787,46 @@
               "start": 25,
               "end": 30,
               "text": "YEEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 25,
+              "end": 30,
+              "text": "YEEUN",
+              "source": "title"
+            },
+            {
+              "start": 31,
+              "end": 34,
+              "text": "박예은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 17,
+              "end": 24,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 37,
+              "end": 44,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -18884,6 +18882,26 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-evon",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 30,
+              "end": 32,
+              "text": "이본",
+              "source": "title"
+            },
+            {
+              "start": 25,
+              "end": 29,
+              "text": "EVON",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
@@ -18899,26 +18917,6 @@
               "start": 35,
               "end": 42,
               "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-evon",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 25,
-              "end": 29,
-              "text": "EVON",
-              "source": "title"
-            },
-            {
-              "start": 30,
-              "end": 32,
-              "text": "이본",
               "source": "title"
             }
           ]
@@ -18974,26 +18972,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 17,
-              "end": 24,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 37,
-              "end": 44,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-heekie",
           "state": "inferred",
@@ -19012,69 +18990,6 @@
               "source": "title"
             }
           ]
-        }
-      ],
-      "externalId": "0fpf8TyEMSE",
-      "sourceUrl": "https://www.youtube.com/watch?v=0fpf8TyEMSE",
-      "contentTabs": [
-        "home",
-        "external"
-      ],
-      "musicType": "",
-      "teaserType": "",
-      "contentLength": "short",
-      "hierarchyVersion": 2,
-      "musicBroadcast": false
-    },
-    {
-      "id": "youtube__D3SQj29-Kjs",
-      "platform": "youtube",
-      "platformId": "D3SQj29-Kjs",
-      "demo": false,
-      "title": "언차일드 비주얼 센터 빨간 머리 걔 박예은",
-      "publishedAt": "2026-04-23T09:27:14Z",
-      "groupIds": [
-        "unchild"
-      ],
-      "memberIds": [
-        "unchild-yeeun"
-      ],
-      "channelId": "m2",
-      "channelName": "M2",
-      "category": "external",
-      "subtypes": [
-        "기타"
-      ],
-      "tags": [
-        "기타",
-        "외부 콘텐츠",
-        "기타·미분류"
-      ],
-      "format": "video",
-      "thumbnail": "https://i.ytimg.com/vi/D3SQj29-Kjs/hqdefault.jpg",
-      "durationLabel": "25s",
-      "contentTypes": [
-        "external"
-      ],
-      "memberTagging": {
-        "policy": "title-only-v1",
-        "source": "title",
-        "appearanceVerified": false
-      },
-      "appearanceLinks": [
-        {
-          "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 20,
-              "end": 23,
-              "text": "박예은",
-              "source": "title"
-            }
-          ]
         },
         {
           "artistType": "group",
@@ -19083,19 +18998,24 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 4,
-              "text": "언차일드",
+              "start": 17,
+              "end": 24,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 37,
+              "end": 44,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
         }
       ],
-      "externalId": "D3SQj29-Kjs",
-      "sourceUrl": "https://www.youtube.com/watch?v=D3SQj29-Kjs",
-      "externalType": "other",
+      "externalId": "0fpf8TyEMSE",
+      "sourceUrl": "https://www.youtube.com/watch?v=0fpf8TyEMSE",
       "contentTabs": [
-        "shorts",
+        "home",
         "external"
       ],
       "musicType": "",
@@ -19183,6 +19103,84 @@
       "musicBroadcast": false
     },
     {
+      "id": "youtube__D3SQj29-Kjs",
+      "platform": "youtube",
+      "platformId": "D3SQj29-Kjs",
+      "demo": false,
+      "title": "언차일드 비주얼 센터 빨간 머리 걔 박예은",
+      "publishedAt": "2026-04-23T09:27:14Z",
+      "groupIds": [
+        "unchild"
+      ],
+      "memberIds": [
+        "unchild-yeeun"
+      ],
+      "channelId": "m2",
+      "channelName": "M2",
+      "category": "external",
+      "subtypes": [
+        "기타"
+      ],
+      "tags": [
+        "기타",
+        "외부 콘텐츠",
+        "기타·미분류"
+      ],
+      "format": "video",
+      "thumbnail": "https://i.ytimg.com/vi/D3SQj29-Kjs/hqdefault.jpg",
+      "durationLabel": "25s",
+      "contentTypes": [
+        "external"
+      ],
+      "memberTagging": {
+        "policy": "title-only-v1",
+        "source": "title",
+        "appearanceVerified": false
+      },
+      "appearanceLinks": [
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 4,
+              "text": "언차일드",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 20,
+              "end": 23,
+              "text": "박예은",
+              "source": "title"
+            }
+          ]
+        }
+      ],
+      "externalId": "D3SQj29-Kjs",
+      "sourceUrl": "https://www.youtube.com/watch?v=D3SQj29-Kjs",
+      "externalType": "other",
+      "contentTabs": [
+        "shorts",
+        "external"
+      ],
+      "musicType": "",
+      "teaserType": "",
+      "contentLength": "short",
+      "hierarchyVersion": 2,
+      "musicBroadcast": false
+    },
+    {
       "id": "youtube__fzcQqqoHlsA",
       "platform": "youtube",
       "platformId": "fzcQqqoHlsA",
@@ -19221,20 +19219,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "stayc",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 4,
-              "text": "스테이씨",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -19243,6 +19227,20 @@
               "start": 11,
               "end": 15,
               "text": "언차일드",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "stayc",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 4,
+              "text": "스테이씨",
               "source": "title"
             }
           ]
@@ -19317,15 +19315,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 18,
-              "end": 25,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
               "start": 12,
               "end": 16,
               "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 18,
+              "end": 25,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -19386,6 +19384,12 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
               "start": 20,
               "end": 27,
               "text": "UNCHILD",
@@ -19396,210 +19400,12 @@
               "end": 37,
               "text": "UNCHILD",
               "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
             }
           ]
         }
       ],
       "externalId": "QKtNofH_cKI",
       "sourceUrl": "https://www.youtube.com/watch?v=QKtNofH_cKI",
-      "externalType": "other",
-      "contentTabs": [
-        "broadcast"
-      ],
-      "musicType": "",
-      "teaserType": "",
-      "contentLength": "short",
-      "hierarchyVersion": 2,
-      "musicBroadcast": true
-    },
-    {
-      "id": "youtube__79Q0_a4XTlc",
-      "platform": "youtube",
-      "platformId": "79Q0_a4XTlc",
-      "demo": false,
-      "title": "[MPD직캠] 언차일드 티나 직캠 4K 'UNCHILD' (UNCHILD TINA FanCam) | @MCOUNTDOWN_2026.4.23",
-      "publishedAt": "2026-04-23T09:26:36Z",
-      "groupIds": [
-        "unchild"
-      ],
-      "memberIds": [
-        "unchild-tina"
-      ],
-      "channelId": "m2",
-      "channelName": "M2",
-      "category": "external",
-      "subtypes": [
-        "기타"
-      ],
-      "tags": [
-        "기타",
-        "외부 콘텐츠",
-        "기타·미분류",
-        "음악방송"
-      ],
-      "format": "video",
-      "thumbnail": "https://i.ytimg.com/vi/79Q0_a4XTlc/hqdefault.jpg",
-      "durationLabel": "3m3s",
-      "contentTypes": [
-        "external"
-      ],
-      "memberTagging": {
-        "policy": "title-only-v1",
-        "source": "title",
-        "appearanceVerified": false
-      },
-      "appearanceLinks": [
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-tina",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 13,
-              "end": 15,
-              "text": "티나",
-              "source": "title"
-            },
-            {
-              "start": 41,
-              "end": 45,
-              "text": "TINA",
-              "source": "title"
-            }
-          ]
-        }
-      ],
-      "externalId": "79Q0_a4XTlc",
-      "sourceUrl": "https://www.youtube.com/watch?v=79Q0_a4XTlc",
-      "externalType": "other",
-      "contentTabs": [
-        "broadcast"
-      ],
-      "musicType": "",
-      "teaserType": "",
-      "contentLength": "short",
-      "hierarchyVersion": 2,
-      "musicBroadcast": true
-    },
-    {
-      "id": "youtube__7MABiCyJAGg",
-      "platform": "youtube",
-      "platformId": "7MABiCyJAGg",
-      "demo": false,
-      "title": "[MPD직캠] 언차일드 아코 직캠 4K 'UNCHILD' (UNCHILD AKO FanCam) | @MCOUNTDOWN_2026.4.23",
-      "publishedAt": "2026-04-23T09:26:36Z",
-      "groupIds": [
-        "unchild"
-      ],
-      "memberIds": [
-        "unchild-ako"
-      ],
-      "channelId": "m2",
-      "channelName": "M2",
-      "category": "external",
-      "subtypes": [
-        "기타"
-      ],
-      "tags": [
-        "기타",
-        "외부 콘텐츠",
-        "기타·미분류",
-        "음악방송"
-      ],
-      "format": "video",
-      "thumbnail": "https://i.ytimg.com/vi/7MABiCyJAGg/hqdefault.jpg",
-      "durationLabel": "3m3s",
-      "contentTypes": [
-        "external"
-      ],
-      "memberTagging": {
-        "policy": "title-only-v1",
-        "source": "title",
-        "appearanceVerified": false
-      },
-      "appearanceLinks": [
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-ako",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 41,
-              "end": 44,
-              "text": "AKO",
-              "source": "title"
-            },
-            {
-              "start": 13,
-              "end": 15,
-              "text": "아코",
-              "source": "title"
-            }
-          ]
-        }
-      ],
-      "externalId": "7MABiCyJAGg",
-      "sourceUrl": "https://www.youtube.com/watch?v=7MABiCyJAGg",
       "externalType": "other",
       "contentTabs": [
         "broadcast"
@@ -19648,32 +19454,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 30,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 40,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-heekie",
           "state": "inferred",
@@ -19689,6 +19469,32 @@
               "start": 13,
               "end": 15,
               "text": "히키",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -19745,52 +19551,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 24,
-              "end": 31,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 34,
-              "end": 41,
-              "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 13,
-              "end": 16,
-              "text": "박예은",
-              "source": "title"
-            },
-            {
-              "start": 42,
-              "end": 47,
-              "text": "YEEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "ye-eun",
           "state": "needs_review",
           "reason": "shared-name",
@@ -19816,6 +19576,52 @@
               "source": "title"
             }
           ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 42,
+              "end": 47,
+              "text": "YEEUN",
+              "source": "title"
+            },
+            {
+              "start": 13,
+              "end": 16,
+              "text": "박예은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 24,
+              "end": 31,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 34,
+              "end": 41,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
         }
       ],
       "externalId": "DH99qT4826M",
@@ -19831,17 +19637,17 @@
       "musicBroadcast": true
     },
     {
-      "id": "youtube__SwPwiyUDQmo",
+      "id": "youtube__79Q0_a4XTlc",
       "platform": "youtube",
-      "platformId": "SwPwiyUDQmo",
+      "platformId": "79Q0_a4XTlc",
       "demo": false,
-      "title": "[MPD직캠] 언차일드 이본 직캠 4K 'UNCHILD' (UNCHILD EVON FanCam) | @MCOUNTDOWN_2026.4.23",
+      "title": "[MPD직캠] 언차일드 티나 직캠 4K 'UNCHILD' (UNCHILD TINA FanCam) | @MCOUNTDOWN_2026.4.23",
       "publishedAt": "2026-04-23T09:26:36Z",
       "groupIds": [
         "unchild"
       ],
       "memberIds": [
-        "unchild-evon"
+        "unchild-tina"
       ],
       "channelId": "m2",
       "channelName": "M2",
@@ -19856,7 +19662,7 @@
         "음악방송"
       ],
       "format": "video",
-      "thumbnail": "https://i.ytimg.com/vi/SwPwiyUDQmo/hqdefault.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/79Q0_a4XTlc/hqdefault.jpg",
       "durationLabel": "3m3s",
       "contentTypes": [
         "external"
@@ -19868,11 +19674,37 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-tina",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 41,
+              "end": 45,
+              "text": "TINA",
+              "source": "title"
+            },
+            {
+              "start": 13,
+              "end": 15,
+              "text": "티나",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
             {
               "start": 23,
               "end": 30,
@@ -19884,38 +19716,108 @@
               "end": 40,
               "text": "UNCHILD",
               "source": "title"
+            }
+          ]
+        }
+      ],
+      "externalId": "79Q0_a4XTlc",
+      "sourceUrl": "https://www.youtube.com/watch?v=79Q0_a4XTlc",
+      "externalType": "other",
+      "contentTabs": [
+        "broadcast"
+      ],
+      "musicType": "",
+      "teaserType": "",
+      "contentLength": "short",
+      "hierarchyVersion": 2,
+      "musicBroadcast": true
+    },
+    {
+      "id": "youtube__7MABiCyJAGg",
+      "platform": "youtube",
+      "platformId": "7MABiCyJAGg",
+      "demo": false,
+      "title": "[MPD직캠] 언차일드 아코 직캠 4K 'UNCHILD' (UNCHILD AKO FanCam) | @MCOUNTDOWN_2026.4.23",
+      "publishedAt": "2026-04-23T09:26:36Z",
+      "groupIds": [
+        "unchild"
+      ],
+      "memberIds": [
+        "unchild-ako"
+      ],
+      "channelId": "m2",
+      "channelName": "M2",
+      "category": "external",
+      "subtypes": [
+        "기타"
+      ],
+      "tags": [
+        "기타",
+        "외부 콘텐츠",
+        "기타·미분류",
+        "음악방송"
+      ],
+      "format": "video",
+      "thumbnail": "https://i.ytimg.com/vi/7MABiCyJAGg/hqdefault.jpg",
+      "durationLabel": "3m3s",
+      "contentTypes": [
+        "external"
+      ],
+      "memberTagging": {
+        "policy": "title-only-v1",
+        "source": "title",
+        "appearanceVerified": false
+      },
+      "appearanceLinks": [
+        {
+          "artistType": "person",
+          "artistId": "unchild-ako",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 41,
+              "end": 44,
+              "text": "AKO",
+              "source": "title"
             },
             {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
+              "start": 13,
+              "end": 15,
+              "text": "아코",
               "source": "title"
             }
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "unchild-evon",
+          "artistType": "group",
+          "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 13,
-              "end": 15,
-              "text": "이본",
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
               "source": "title"
             },
             {
-              "start": 41,
-              "end": 45,
-              "text": "EVON",
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
         }
       ],
-      "externalId": "SwPwiyUDQmo",
-      "sourceUrl": "https://www.youtube.com/watch?v=SwPwiyUDQmo",
+      "externalId": "7MABiCyJAGg",
+      "sourceUrl": "https://www.youtube.com/watch?v=7MABiCyJAGg",
       "externalType": "other",
       "contentTabs": [
         "broadcast"
@@ -19964,11 +19866,37 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 13,
+              "end": 16,
+              "text": "나하은",
+              "source": "title"
+            },
+            {
+              "start": 42,
+              "end": 47,
+              "text": "HAEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
             {
               "start": 24,
               "end": 31,
@@ -19980,38 +19908,108 @@
               "end": 41,
               "text": "UNCHILD",
               "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 42,
-              "end": 47,
-              "text": "HAEUN",
-              "source": "title"
-            },
-            {
-              "start": 13,
-              "end": 16,
-              "text": "나하은",
-              "source": "title"
             }
           ]
         }
       ],
       "externalId": "eD9DZjdIkVE",
       "sourceUrl": "https://www.youtube.com/watch?v=eD9DZjdIkVE",
+      "externalType": "other",
+      "contentTabs": [
+        "broadcast"
+      ],
+      "musicType": "",
+      "teaserType": "",
+      "contentLength": "short",
+      "hierarchyVersion": 2,
+      "musicBroadcast": true
+    },
+    {
+      "id": "youtube__SwPwiyUDQmo",
+      "platform": "youtube",
+      "platformId": "SwPwiyUDQmo",
+      "demo": false,
+      "title": "[MPD직캠] 언차일드 이본 직캠 4K 'UNCHILD' (UNCHILD EVON FanCam) | @MCOUNTDOWN_2026.4.23",
+      "publishedAt": "2026-04-23T09:26:36Z",
+      "groupIds": [
+        "unchild"
+      ],
+      "memberIds": [
+        "unchild-evon"
+      ],
+      "channelId": "m2",
+      "channelName": "M2",
+      "category": "external",
+      "subtypes": [
+        "기타"
+      ],
+      "tags": [
+        "기타",
+        "외부 콘텐츠",
+        "기타·미분류",
+        "음악방송"
+      ],
+      "format": "video",
+      "thumbnail": "https://i.ytimg.com/vi/SwPwiyUDQmo/hqdefault.jpg",
+      "durationLabel": "3m3s",
+      "contentTypes": [
+        "external"
+      ],
+      "memberTagging": {
+        "policy": "title-only-v1",
+        "source": "title",
+        "appearanceVerified": false
+      },
+      "appearanceLinks": [
+        {
+          "artistType": "person",
+          "artistId": "unchild-evon",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 13,
+              "end": 15,
+              "text": "이본",
+              "source": "title"
+            },
+            {
+              "start": 41,
+              "end": 45,
+              "text": "EVON",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 30,
+              "text": "UNCHILD",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        }
+      ],
+      "externalId": "SwPwiyUDQmo",
+      "sourceUrl": "https://www.youtube.com/watch?v=SwPwiyUDQmo",
       "externalType": "other",
       "contentTabs": [
         "broadcast"
@@ -20264,20 +20262,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-yeeun",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 18,
-              "end": 21,
-              "text": "박예은",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "unchild",
           "state": "inferred",
@@ -20287,6 +20271,20 @@
               "start": 13,
               "end": 17,
               "text": "언차일드",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-yeeun",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 18,
+              "end": 21,
+              "text": "박예은",
               "source": "title"
             }
           ]
@@ -20405,20 +20403,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "stayc",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 4,
-              "text": "스테이씨",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -20428,6 +20412,20 @@
               "start": 17,
               "end": 20,
               "text": "나하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "stayc",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 4,
+              "text": "스테이씨",
               "source": "title"
             }
           ]
@@ -20487,6 +20485,12 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 8,
+              "end": 12,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
               "start": 0,
               "end": 7,
               "text": "UNCHILD",
@@ -20496,12 +20500,6 @@
               "start": 15,
               "end": 22,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 12,
-              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -20629,6 +20627,12 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 17,
+              "end": 21,
+              "text": "언차일드",
+              "source": "title"
+            },
+            {
               "start": 9,
               "end": 16,
               "text": "UNCHILD",
@@ -20638,12 +20642,6 @@
               "start": 24,
               "end": 31,
               "text": "UNCHILD",
-              "source": "title"
-            },
-            {
-              "start": 17,
-              "end": 21,
-              "text": "언차일드",
               "source": "title"
             }
           ]
@@ -20832,20 +20830,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 73,
-              "end": 78,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "latency",
           "state": "inferred",
@@ -20861,6 +20845,20 @@
               "start": 59,
               "end": 66,
               "text": "LATENCY",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 73,
+              "end": 78,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -20934,34 +20932,14 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistId": "person-9d54365ec4e2eecc",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 22,
-              "end": 27,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "lapillus",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 6,
-              "end": 14,
-              "text": "Lapillus",
-              "source": "title"
-            },
-            {
-              "start": 16,
-              "end": 20,
-              "text": "라필루스",
+              "start": 29,
+              "end": 31,
+              "text": "하은",
               "source": "title"
             }
           ]
@@ -20982,7 +20960,21 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-9d54365ec4e2eecc",
+          "artistId": "person-e5df17e79810f07a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 29,
+              "end": 31,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-37adb59dc1d6779c",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -21009,29 +21001,35 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-37adb59dc1d6779c",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistType": "group",
+          "artistId": "lapillus",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 29,
-              "end": 31,
-              "text": "하은",
+              "start": 6,
+              "end": 14,
+              "text": "Lapillus",
+              "source": "title"
+            },
+            {
+              "start": 16,
+              "end": 20,
+              "text": "라필루스",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 29,
-              "end": 31,
-              "text": "하은",
+              "start": 22,
+              "end": 27,
+              "text": "Haeun",
               "source": "title"
             }
           ]
@@ -21090,105 +21088,21 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 48,
-              "end": 53,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "lapillus",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 30,
-              "end": 34,
-              "text": "라필루스",
-              "source": "title"
-            },
-            {
               "start": 20,
               "end": 28,
               "text": "Lapillus",
               "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-7ffe373271b7442a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
+            },
             {
-              "start": 55,
-              "end": 57,
-              "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-9d54365ec4e2eecc",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 55,
-              "end": 57,
-              "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-7cf2842d3b663d45",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 55,
-              "end": 57,
-              "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-37adb59dc1d6779c",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 55,
-              "end": 57,
-              "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 55,
-              "end": 57,
-              "text": "하은",
+              "start": 30,
+              "end": 34,
+              "text": "라필루스",
               "source": "title"
             }
           ]
@@ -21217,6 +21131,90 @@
               "start": 44,
               "end": 46,
               "text": "서원",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 48,
+              "end": 53,
+              "text": "Haeun",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-9d54365ec4e2eecc",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 55,
+              "end": 57,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-7ffe373271b7442a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 55,
+              "end": 57,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-e5df17e79810f07a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 55,
+              "end": 57,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-37adb59dc1d6779c",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 55,
+              "end": 57,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-7cf2842d3b663d45",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 55,
+              "end": 57,
+              "text": "하은",
               "source": "title"
             }
           ]
@@ -21275,34 +21273,14 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistId": "person-9d54365ec4e2eecc",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 27,
-              "end": 32,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "lapillus",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 11,
-              "end": 19,
-              "text": "Lapillus",
-              "source": "title"
-            },
-            {
-              "start": 21,
-              "end": 25,
-              "text": "라필루스",
+              "start": 34,
+              "end": 36,
+              "text": "하은",
               "source": "title"
             }
           ]
@@ -21323,7 +21301,21 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-9d54365ec4e2eecc",
+          "artistId": "person-e5df17e79810f07a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 34,
+              "end": 36,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-37adb59dc1d6779c",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -21350,29 +21342,35 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-37adb59dc1d6779c",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistType": "group",
+          "artistId": "lapillus",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 34,
-              "end": 36,
-              "text": "하은",
+              "start": 11,
+              "end": 19,
+              "text": "Lapillus",
+              "source": "title"
+            },
+            {
+              "start": 21,
+              "end": 25,
+              "text": "라필루스",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 34,
-              "end": 36,
-              "text": "하은",
+              "start": 27,
+              "end": 32,
+              "text": "Haeun",
               "source": "title"
             }
           ]
@@ -21431,34 +21429,14 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistId": "person-9d54365ec4e2eecc",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 24,
-              "end": 29,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "lapillus",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 8,
-              "end": 16,
-              "text": "Lapillus",
-              "source": "title"
-            },
-            {
-              "start": 18,
-              "end": 22,
-              "text": "라필루스",
+              "start": 31,
+              "end": 33,
+              "text": "하은",
               "source": "title"
             }
           ]
@@ -21479,7 +21457,21 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-9d54365ec4e2eecc",
+          "artistId": "person-e5df17e79810f07a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 31,
+              "end": 33,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-37adb59dc1d6779c",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -21506,29 +21498,35 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-37adb59dc1d6779c",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistType": "group",
+          "artistId": "lapillus",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 31,
-              "end": 33,
-              "text": "하은",
+              "start": 8,
+              "end": 16,
+              "text": "Lapillus",
+              "source": "title"
+            },
+            {
+              "start": 18,
+              "end": 22,
+              "text": "라필루스",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 31,
-              "end": 33,
-              "text": "하은",
+              "start": 24,
+              "end": 29,
+              "text": "Haeun",
               "source": "title"
             }
           ]
@@ -21585,26 +21583,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 21,
-              "end": 26,
-              "text": "HAEUN",
-              "source": "title"
-            },
-            {
-              "start": 64,
-              "end": 69,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
@@ -21620,6 +21598,26 @@
               "start": 35,
               "end": 38,
               "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 21,
+              "end": 26,
+              "text": "HAEUN",
+              "source": "title"
+            },
+            {
+              "start": 64,
+              "end": 69,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -21676,20 +21674,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 64,
-              "end": 69,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
@@ -21705,6 +21689,20 @@
               "start": 35,
               "end": 38,
               "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 64,
+              "end": 69,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -21761,20 +21759,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 63,
-              "end": 68,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
@@ -21790,6 +21774,20 @@
               "start": 34,
               "end": 37,
               "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 63,
+              "end": 68,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -21846,6 +21844,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 42,
+              "end": 45,
+              "text": "3YE",
+              "source": "title"
+            },
+            {
+              "start": 36,
+              "end": 40,
+              "text": "써드아이",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -21855,26 +21873,6 @@
               "start": 71,
               "end": 76,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 36,
-              "end": 40,
-              "text": "써드아이",
-              "source": "title"
-            },
-            {
-              "start": 42,
-              "end": 45,
-              "text": "3YE",
               "source": "title"
             }
           ]
@@ -21931,6 +21929,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 63,
+              "end": 66,
+              "text": "3YE",
+              "source": "title"
+            },
+            {
+              "start": 57,
+              "end": 61,
+              "text": "써드아이",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -21940,26 +21958,6 @@
               "start": 92,
               "end": 97,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 57,
-              "end": 61,
-              "text": "써드아이",
-              "source": "title"
-            },
-            {
-              "start": 63,
-              "end": 66,
-              "text": "3YE",
               "source": "title"
             }
           ]
@@ -22016,20 +22014,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 72,
-              "end": 77,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
@@ -22045,6 +22029,20 @@
               "start": 43,
               "end": 46,
               "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 72,
+              "end": 77,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -22101,20 +22099,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 55,
-              "end": 60,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
@@ -22130,6 +22114,20 @@
               "start": 26,
               "end": 29,
               "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 55,
+              "end": 60,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -22186,6 +22184,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 43,
+              "end": 47,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 32,
+              "end": 35,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22195,26 +22213,6 @@
               "start": 62,
               "end": 67,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 32,
-              "end": 35,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 43,
-              "end": 47,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22271,6 +22269,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 33,
+              "end": 37,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 22,
+              "end": 25,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22280,26 +22298,6 @@
               "start": 52,
               "end": 57,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 22,
-              "end": 25,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 37,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22355,6 +22353,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 46,
+              "end": 50,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 35,
+              "end": 38,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22364,26 +22382,6 @@
               "start": 65,
               "end": 70,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 35,
-              "end": 38,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 46,
-              "end": 50,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22525,6 +22523,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 41,
+              "end": 45,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 30,
+              "end": 33,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22534,26 +22552,6 @@
               "start": 60,
               "end": 65,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 30,
-              "end": 33,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 41,
-              "end": 45,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22610,6 +22608,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 40,
+              "end": 44,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 29,
+              "end": 32,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22619,26 +22637,6 @@
               "start": 59,
               "end": 64,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 29,
-              "end": 32,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 40,
-              "end": 44,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22695,6 +22693,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 42,
+              "end": 46,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 31,
+              "end": 34,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22704,26 +22722,6 @@
               "start": 61,
               "end": 66,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 31,
-              "end": 34,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 42,
-              "end": 46,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22780,6 +22778,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 33,
+              "end": 37,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 22,
+              "end": 25,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22789,26 +22807,6 @@
               "start": 45,
               "end": 50,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 22,
-              "end": 25,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 33,
-              "end": 37,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22865,6 +22863,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 57,
+              "end": 61,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 46,
+              "end": 49,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -22874,26 +22892,6 @@
               "start": 76,
               "end": 81,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 46,
-              "end": 49,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 57,
-              "end": 61,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -22993,6 +22991,26 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 53,
+              "end": 57,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 42,
+              "end": 45,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -23002,26 +23020,6 @@
               "start": 72,
               "end": 77,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 42,
-              "end": 45,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 53,
-              "end": 57,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -23078,6 +23076,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 35,
+              "end": 39,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 24,
+              "end": 27,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -23087,26 +23105,6 @@
               "start": 54,
               "end": 59,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 24,
-              "end": 27,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 35,
-              "end": 39,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -23163,6 +23161,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 27,
+              "end": 30,
+              "text": "3YE",
+              "source": "title"
+            },
+            {
+              "start": 38,
+              "end": 42,
+              "text": "써드아이",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -23172,40 +23190,6 @@
               "start": 57,
               "end": 62,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 38,
-              "end": 42,
-              "text": "써드아이",
-              "source": "title"
-            },
-            {
-              "start": 27,
-              "end": 30,
-              "text": "3YE",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-e202f1ad30e8b48a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 2,
-              "end": 4,
-              "text": "사랑",
               "source": "title"
             }
           ]
@@ -23227,6 +23211,20 @@
         {
           "artistType": "person",
           "artistId": "person-a0260b2bdfc6f22a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 2,
+              "end": 4,
+              "text": "사랑",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-e202f1ad30e8b48a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -23290,6 +23288,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 40,
+              "end": 44,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 29,
+              "end": 32,
+              "text": "3YE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
@@ -23299,26 +23317,6 @@
               "start": 59,
               "end": 64,
               "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 29,
-              "end": 32,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 40,
-              "end": 44,
-              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -23460,25 +23458,17 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 53,
-              "end": 58,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 4,
+              "end": 8,
+              "text": "써드아이",
+              "source": "title"
+            },
             {
               "start": 0,
               "end": 3,
@@ -23490,11 +23480,19 @@
               "end": 38,
               "text": "3YE",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
             {
-              "start": 4,
-              "end": 8,
-              "text": "써드아이",
+              "start": 53,
+              "end": 58,
+              "text": "Haeun",
               "source": "title"
             }
           ]
@@ -23551,25 +23549,17 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 63,
-              "end": 68,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 4,
+              "end": 8,
+              "text": "써드아이",
+              "source": "title"
+            },
             {
               "start": 0,
               "end": 3,
@@ -23581,11 +23571,19 @@
               "end": 48,
               "text": "3YE",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
             {
-              "start": 4,
-              "end": 8,
-              "text": "써드아이",
+              "start": 63,
+              "end": 68,
+              "text": "Haeun",
               "source": "title"
             }
           ]
@@ -23642,25 +23640,17 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 68,
-              "end": 73,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "3ye",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
+            {
+              "start": 4,
+              "end": 8,
+              "text": "써드아이",
+              "source": "title"
+            },
             {
               "start": 0,
               "end": 3,
@@ -23672,11 +23662,19 @@
               "end": 53,
               "text": "3YE",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
             {
-              "start": 4,
-              "end": 8,
-              "text": "써드아이",
+              "start": 68,
+              "end": 73,
+              "text": "Haeun",
               "source": "title"
             }
           ]
@@ -23736,6 +23734,34 @@
       "appearanceLinks": [
         {
           "artistType": "person",
+          "artistId": "person-905944af0ed05141",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 86,
+              "end": 88,
+              "text": "유지",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-0f8c819a53e4a7d2",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 86,
+              "end": 88,
+              "text": "유지",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
           "reason": "unambiguous-title-name",
@@ -23744,6 +23770,38 @@
               "start": 66,
               "end": 71,
               "text": "Haeun",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": "3YE",
+              "source": "title"
+            },
+            {
+              "start": 48,
+              "end": 51,
+              "text": "3YE",
+              "source": "title"
+            },
+            {
+              "start": 4,
+              "end": 8,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 80,
+              "end": 84,
+              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -23792,20 +23850,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-7ffe373271b7442a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 94,
-              "end": 96,
-              "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-9d54365ec4e2eecc",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -23820,7 +23864,21 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-7cf2842d3b663d45",
+          "artistId": "person-7ffe373271b7442a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 94,
+              "end": 96,
+              "text": "하은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-e5df17e79810f07a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -23848,7 +23906,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-e5df17e79810f07a",
+          "artistId": "person-7cf2842d3b663d45",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -23856,66 +23914,6 @@
               "start": 94,
               "end": 96,
               "text": "하은",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 4,
-              "end": 8,
-              "text": "써드아이",
-              "source": "title"
-            },
-            {
-              "start": 80,
-              "end": 84,
-              "text": "써드아이",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 3,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 48,
-              "end": 51,
-              "text": "3YE",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-905944af0ed05141",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 86,
-              "end": 88,
-              "text": "유지",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-0f8c819a53e4a7d2",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 86,
-              "end": 88,
-              "text": "유지",
               "source": "title"
             }
           ]
@@ -23975,6 +23973,34 @@
       "appearanceLinks": [
         {
           "artistType": "person",
+          "artistId": "person-905944af0ed05141",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 93,
+              "end": 95,
+              "text": "유지",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-0f8c819a53e4a7d2",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 93,
+              "end": 95,
+              "text": "유지",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "unchild-haeun",
           "state": "inferred",
           "reason": "unambiguous-title-name",
@@ -23983,6 +24009,38 @@
               "start": 61,
               "end": 66,
               "text": "Haeun",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "3ye",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": "3YE",
+              "source": "title"
+            },
+            {
+              "start": 43,
+              "end": 46,
+              "text": "3YE",
+              "source": "title"
+            },
+            {
+              "start": 4,
+              "end": 8,
+              "text": "써드아이",
+              "source": "title"
+            },
+            {
+              "start": 87,
+              "end": 91,
+              "text": "써드아이",
               "source": "title"
             }
           ]
@@ -24025,66 +24083,6 @@
               "start": 97,
               "end": 99,
               "text": "유림",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "3ye",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 4,
-              "end": 8,
-              "text": "써드아이",
-              "source": "title"
-            },
-            {
-              "start": 87,
-              "end": 91,
-              "text": "써드아이",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 3,
-              "text": "3YE",
-              "source": "title"
-            },
-            {
-              "start": 43,
-              "end": 46,
-              "text": "3YE",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-905944af0ed05141",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 93,
-              "end": 95,
-              "text": "유지",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-0f8c819a53e4a7d2",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 93,
-              "end": 95,
-              "text": "유지",
               "source": "title"
             }
           ]
@@ -24144,8 +24142,8 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "wonder-girls-yubin",
+          "artistType": "group",
+          "artistId": "yubin",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
@@ -24158,8 +24156,8 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "yubin",
+          "artistType": "person",
+          "artistId": "wonder-girls-yubin",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
@@ -24222,34 +24220,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 57,
-              "end": 62,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 20,
-              "end": 21,
-              "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "lapillus",
           "state": "inferred",
@@ -24277,6 +24247,34 @@
               "start": 92,
               "end": 96,
               "text": "라필루스",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 57,
+              "end": 62,
+              "text": "HAEUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 20,
+              "end": 21,
+              "text": "s",
               "source": "title"
             }
           ]
@@ -24332,20 +24330,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 45,
-              "end": 50,
-              "text": "Haeun",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "lapillus",
           "state": "inferred",
@@ -24361,6 +24345,20 @@
               "start": 9,
               "end": 13,
               "text": "라필루스",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 45,
+              "end": 50,
+              "text": "Haeun",
               "source": "title"
             }
           ]
@@ -24417,20 +24415,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 54,
-              "end": 59,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "lapillus",
           "state": "inferred",
@@ -24446,6 +24430,20 @@
               "start": 10,
               "end": 14,
               "text": "라필루스",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 54,
+              "end": 59,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -24502,20 +24500,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 74,
-              "end": 79,
-              "text": "HAEUN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "lapillus",
           "state": "inferred",
@@ -24531,6 +24515,20 @@
               "start": 16,
               "end": 20,
               "text": "라필루스",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 74,
+              "end": 79,
+              "text": "HAEUN",
               "source": "title"
             }
           ]
@@ -24587,20 +24585,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "unchild-haeun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 57,
-              "end": 62,
-              "text": "HaEun",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "q6ix",
           "state": "inferred",
@@ -24610,6 +24594,20 @@
               "start": 0,
               "end": 3,
               "text": "큐빅스",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "unchild-haeun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 57,
+              "end": 62,
+              "text": "HaEun",
               "source": "title"
             }
           ]
@@ -24818,14 +24816,14 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-81bbaccf6571de01",
+          "artistId": "unchild-haeun",
           "state": "inferred",
-          "reason": "group-or-channel-context",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 13,
-              "end": 15,
-              "text": "세리",
+              "start": 0,
+              "end": 3,
+              "text": "나하은",
               "source": "title"
             }
           ]
@@ -24846,14 +24844,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "unchild-haeun",
+          "artistId": "person-81bbaccf6571de01",
           "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 3,
-              "text": "나하은",
+              "start": 13,
+              "end": 15,
+              "text": "세리",
               "source": "title"
             }
           ]
@@ -24989,6 +24987,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "blady",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 21,
+              "end": 26,
+              "text": "blady",
+              "source": "title"
+            },
+            {
+              "start": 4,
+              "end": 8,
+              "text": "블레이디",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-tina",
           "state": "inferred",
@@ -24998,26 +25016,6 @@
               "start": 9,
               "end": 11,
               "text": "티나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "blady",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 4,
-              "end": 8,
-              "text": "블레이디",
-              "source": "title"
-            },
-            {
-              "start": 21,
-              "end": 26,
-              "text": "blady",
               "source": "title"
             }
           ]
