@@ -50,6 +50,26 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 75,
+          "end": 80,
+          "text": "I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 72,
+          "end": 80,
+          "text": "(G)I-DLE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "iu",
       "state": "inferred",
       "reason": "unambiguous-title-name",
@@ -64,26 +84,6 @@
           "start": 0,
           "end": 3,
           "text": "아이유",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 72,
-          "end": 80,
-          "text": "(G)I-DLE",
-          "source": "title"
-        },
-        {
-          "start": 75,
-          "end": 80,
-          "text": "I-DLE",
           "source": "title"
         }
       ]
@@ -117,15 +117,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "ioi-chungha",
+      "artistType": "group",
+      "artistId": "purple-kiss",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 61,
-          "end": 69,
-          "text": "CHUNG HA",
+          "start": 32,
+          "end": 43,
+          "text": "PURPLE KISS",
           "source": "title"
         }
       ]
@@ -145,15 +145,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "purple-kiss",
+      "artistType": "person",
+      "artistId": "ioi-chungha",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 32,
-          "end": 43,
-          "text": "PURPLE KISS",
+          "start": 61,
+          "end": 69,
+          "text": "CHUNG HA",
           "source": "title"
         }
       ]
