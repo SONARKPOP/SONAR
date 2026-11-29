@@ -32,7 +32,7 @@
   "actualEndTime": "2026-11-17T04:55:25Z",
   "scheduledStartTime": "2026-11-17T04:00:00Z",
   "source": {
-    "collectedAt": "2026-11-28T19:17:05.926715Z",
+    "collectedAt": "2026-11-29T01:34:53.986369Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,15 +46,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "kara-jy",
+      "artistType": "group",
+      "artistId": "itzy",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 45,
-          "end": 48,
-          "text": "강지영",
+          "start": 18,
+          "end": 22,
+          "text": "ITZY",
+          "source": "title"
+        },
+        {
+          "start": 77,
+          "end": 79,
+          "text": "있지",
           "source": "title"
         }
       ]
@@ -74,21 +80,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "itzy",
+      "artistType": "person",
+      "artistId": "kara-jy",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 77,
-          "end": 79,
-          "text": "있지",
-          "source": "title"
-        },
-        {
-          "start": 18,
-          "end": 22,
-          "text": "ITZY",
+          "start": 45,
+          "end": 48,
+          "text": "강지영",
           "source": "title"
         }
       ]

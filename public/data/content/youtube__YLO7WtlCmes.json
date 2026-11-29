@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-28T19:18:53.207445Z",
+    "collectedAt": "2026-11-29T01:36:39.526630Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -57,15 +57,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "nmixx-member-c8f92f89ce72",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "kard",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 45,
-          "end": 47,
-          "text": "지우",
+          "start": 12,
+          "end": 14,
+          "text": "카드",
+          "source": "title"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "text": "KARD",
           "source": "title"
         }
       ]
@@ -73,20 +79,6 @@
     {
       "artistType": "person",
       "artistId": "person-19d4669ff0a2009e",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 45,
-          "end": 47,
-          "text": "지우",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "hearts2hearts-jiwoo",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -127,21 +119,29 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "kard",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "nmixx-member-c8f92f89ce72",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 12,
-          "end": 14,
-          "text": "카드",
+          "start": 45,
+          "end": 47,
+          "text": "지우",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "hearts2hearts-jiwoo",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
-          "start": 7,
-          "end": 11,
-          "text": "KARD",
+          "start": 45,
+          "end": 47,
+          "text": "지우",
           "source": "title"
         }
       ]

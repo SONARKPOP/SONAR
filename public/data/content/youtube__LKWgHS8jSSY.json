@@ -38,7 +38,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-28T19:18:13.183801Z",
+    "collectedAt": "2026-11-29T01:35:59.398149Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -54,10 +54,10 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "lovelyz-yoo-ji-ae",
+      "artistType": "group",
+      "artistId": "yoo-ji-ae",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 32,
@@ -68,10 +68,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "yoo-ji-ae",
+      "artistType": "person",
+      "artistId": "lovelyz-yoo-ji-ae",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 32,
@@ -111,37 +111,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "girls-generation-taeyeon",
+      "artistId": "lovelyz-jeong-ye-in",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 18,
-          "end": 20,
-          "text": "태연",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "taeyeon",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 18,
-          "end": 20,
-          "text": "태연",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-110a6a07afa29cb8",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 27,
@@ -153,9 +125,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "lovelyz-jeong-ye-in",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-110a6a07afa29cb8",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 27,
@@ -189,6 +161,34 @@
           "start": 22,
           "end": 25,
           "text": "김지영",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "taeyeon",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 18,
+          "end": 20,
+          "text": "태연",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "girls-generation-taeyeon",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 18,
+          "end": 20,
+          "text": "태연",
           "source": "title"
         }
       ]

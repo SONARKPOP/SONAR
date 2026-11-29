@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-28T19:18:11.517323Z",
+    "collectedAt": "2026-11-29T01:35:57.051307Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -67,10 +67,16 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-5dd38a7b2da9157e",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "tuide-seah",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 35,
+          "end": 39,
+          "text": "SEAH",
+          "source": "title"
+        },
         {
           "start": 14,
           "end": 16,
@@ -81,20 +87,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "tuide-seah",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-5dd38a7b2da9157e",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 14,
           "end": 16,
           "text": "세아",
-          "source": "title"
-        },
-        {
-          "start": 35,
-          "end": 39,
-          "text": "SEAH",
           "source": "title"
         }
       ]

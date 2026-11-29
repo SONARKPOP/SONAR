@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-28T19:19:03.808463Z",
+    "collectedAt": "2026-11-29T01:36:50.651337Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,15 +47,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-a8d2c786d580bbbc",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "ive",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 42,
-          "end": 45,
-          "text": "안유진",
+          "start": 26,
+          "end": 29,
+          "text": "IVE",
+          "source": "title"
+        },
+        {
+          "start": 38,
+          "end": 41,
+          "text": "아이브",
           "source": "title"
         }
       ]
@@ -89,21 +95,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "ive",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-a8d2c786d580bbbc",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 26,
-          "end": 29,
-          "text": "IVE",
-          "source": "title"
-        },
-        {
-          "start": 38,
-          "end": 41,
-          "text": "아이브",
+          "start": 42,
+          "end": 45,
+          "text": "안유진",
           "source": "title"
         }
       ]
