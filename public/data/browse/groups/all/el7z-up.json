@@ -34,15 +34,21 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "person-8afd0dc999a5a3e5",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistType": "group",
+          "artistId": "wooah",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 31,
-              "end": 33,
-              "text": "나나",
+              "start": 14,
+              "end": 19,
+              "text": "WOOAH",
+              "source": "title"
+            },
+            {
+              "start": 21,
+              "end": 23,
+              "text": "우아",
               "source": "title"
             }
           ]
@@ -63,7 +69,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-ed0cab837e2af662",
+          "artistId": "person-8afd0dc999a5a3e5",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -76,21 +82,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "wooah",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "person",
+          "artistId": "person-ed0cab837e2af662",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 14,
-              "end": 19,
-              "text": "WOOAH",
-              "source": "title"
-            },
-            {
-              "start": 21,
-              "end": 23,
-              "text": "우아",
+              "start": 31,
+              "end": 33,
+              "text": "나나",
               "source": "title"
             }
           ]
@@ -282,20 +282,6 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-a3d469a9e79693d5",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 56,
-              "end": 59,
-              "text": "김신영",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "h1-key",
           "state": "inferred",
@@ -305,6 +291,20 @@
               "start": 61,
               "end": 64,
               "text": "하이키",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-a3d469a9e79693d5",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 56,
+              "end": 59,
+              "text": "김신영",
               "source": "title"
             }
           ]
@@ -367,10 +367,10 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "lovelyz-kei",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "kei",
+          "state": "needs_review",
+          "reason": "everyday-name",
           "matches": [
             {
               "start": 1,
@@ -381,10 +381,10 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kei",
-          "state": "needs_review",
-          "reason": "everyday-name",
+          "artistType": "person",
+          "artistId": "lovelyz-kei",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
               "start": 1,
@@ -458,10 +458,10 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "lovelyz-kei",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "kei",
+          "state": "needs_review",
+          "reason": "everyday-name",
           "matches": [
             {
               "start": 24,
@@ -478,10 +478,10 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kei",
-          "state": "needs_review",
-          "reason": "everyday-name",
+          "artistType": "person",
+          "artistId": "lovelyz-kei",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
               "start": 24,
@@ -555,41 +555,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "lovelyz-kei",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 13,
-              "end": 15,
-              "text": "케이",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 11,
-              "text": "Kei",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "kei",
           "state": "needs_review",
           "reason": "everyday-name",
           "matches": [
             {
+              "start": 8,
+              "end": 11,
+              "text": "Kei",
+              "source": "title"
+            },
+            {
               "start": 13,
               "end": 15,
               "text": "케이",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "lovelyz-kei",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
             {
               "start": 8,
               "end": 11,
               "text": "Kei",
+              "source": "title"
+            },
+            {
+              "start": 13,
+              "end": 15,
+              "text": "케이",
               "source": "title"
             }
           ]
