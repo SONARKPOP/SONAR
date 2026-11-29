@@ -48,20 +48,6 @@
   "appearanceLinks": [
     {
       "artistType": "person",
-      "artistId": "ive-rei",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 18,
-          "end": 20,
-          "text": "레이",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
       "artistId": "person-5c47ca1195ef2f82",
       "state": "needs_review",
       "reason": "shared-name",
@@ -76,9 +62,23 @@
     },
     {
       "artistType": "person",
-      "artistId": "bp-jennie",
+      "artistId": "ive-rei",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 18,
+          "end": 20,
+          "text": "레이",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "jennie",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 47,
@@ -89,10 +89,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "jennie",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "person",
+      "artistId": "bp-jennie",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 47,
