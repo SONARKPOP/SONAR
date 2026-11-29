@@ -43,20 +43,6 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "episode",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 35,
-          "end": 42,
-          "text": "Episode",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "wooah",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -67,6 +53,20 @@
           "text": "woo!ah!",
           "source": "title"
         },
+        {
+          "start": 23,
+          "end": 25,
+          "text": "우아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-b1ac6c92f40f08e6",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
           "start": 23,
           "end": 25,
@@ -90,15 +90,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-b1ac6c92f40f08e6",
+      "artistType": "group",
+      "artistId": "episode",
       "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 23,
-          "end": 25,
-          "text": "우아",
+          "start": 35,
+          "end": 42,
+          "text": "Episode",
           "source": "title"
         }
       ]
