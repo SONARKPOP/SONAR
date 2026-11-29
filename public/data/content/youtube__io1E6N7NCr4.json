@@ -32,7 +32,7 @@
   "actualEndTime": "2025-08-21T14:55:32Z",
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T01:37:15.565779Z",
+    "collectedAt": "2026-11-29T07:39:43.603256Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,7 +47,21 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "joy",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "키스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "red-velvet-joy",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -74,8 +88,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "red-velvet-joy",
+      "artistType": "group",
+      "artistId": "joy",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -83,20 +97,6 @@
           "start": 33,
           "end": 35,
           "text": "조이",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 5,
-          "end": 7,
-          "text": "키스",
           "source": "title"
         }
       ]

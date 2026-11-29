@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T01:37:41.550608Z",
+    "collectedAt": "2026-11-29T07:40:17.128560Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -54,6 +54,20 @@
           "start": 19,
           "end": 27,
           "text": "Daydream",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a0260b2bdfc6f22a",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 34,
+          "end": 36,
+          "text": "사랑",
           "source": "title"
         }
       ]
@@ -87,15 +101,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-a0260b2bdfc6f22a",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "wendy",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 34,
-          "end": 36,
-          "text": "사랑",
+          "start": 7,
+          "end": 9,
+          "text": "웬디",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "text": "WENDY",
           "source": "title"
         }
       ]
@@ -107,39 +127,27 @@
       "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 10,
-          "end": 15,
-          "text": "WENDY",
-          "source": "title"
-        },
-        {
           "start": 7,
           "end": 9,
           "text": "웬디",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "wendy",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
+        },
         {
           "start": 10,
           "end": 15,
           "text": "WENDY",
-          "source": "title"
-        },
-        {
-          "start": 7,
-          "end": 9,
-          "text": "웬디",
           "source": "title"
         }
       ]
     }
+  ],
+  "careerGroupIds": [
+    "got-the-beat",
+    "red-velvet"
+  ],
+  "displayCareerGroupIds": [
+    "got-the-beat",
+    "red-velvet"
   ],
   "externalId": "rAqdKNtCQzQ",
   "sourceUrl": "https://www.youtube.com/watch?v=rAqdKNtCQzQ",
@@ -152,13 +160,5 @@
   "teaserType": "content",
   "contentLength": "teaser",
   "hierarchyVersion": 2,
-  "musicBroadcast": false,
-  "careerGroupIds": [
-    "got-the-beat",
-    "red-velvet"
-  ],
-  "displayCareerGroupIds": [
-    "got-the-beat",
-    "red-velvet"
-  ]
+  "musicBroadcast": false
 }

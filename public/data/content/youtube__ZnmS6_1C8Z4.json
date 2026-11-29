@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T01:36:44.440202Z",
+    "collectedAt": "2026-11-29T07:39:02.899885Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,7 +43,21 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "jia",
+      "artistId": "episode",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 50,
+          "end": 57,
+          "text": "Episode",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a5cd317c1284220a",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -71,7 +85,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-413c533f79929770",
+      "artistId": "tuide-jia",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -98,43 +112,29 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-a5cd317c1284220a",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 13,
-          "end": 15,
-          "text": "지아",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "tuide-jia",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 13,
-          "end": 15,
-          "text": "지아",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
-      "artistId": "episode",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "jia",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 50,
-          "end": 57,
-          "text": "Episode",
+          "start": 13,
+          "end": 15,
+          "text": "지아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-413c533f79929770",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 13,
+          "end": 15,
+          "text": "지아",
           "source": "title"
         }
       ]
