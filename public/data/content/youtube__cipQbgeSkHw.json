@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T07:39:18.502731Z",
+    "collectedAt": "2026-11-29T19:20:18.936778Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,11 +46,17 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-f07a58ca3f31f17c",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "yuju",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 25,
+          "end": 29,
+          "text": "YUJU",
+          "source": "title"
+        },
         {
           "start": 30,
           "end": 32,
@@ -66,35 +72,15 @@
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 30,
-          "end": 32,
-          "text": "유주",
-          "source": "title"
-        },
-        {
           "start": 25,
           "end": 29,
           "text": "YUJU",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "yuju",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
+        },
         {
           "start": 30,
           "end": 32,
           "text": "유주",
-          "source": "title"
-        },
-        {
-          "start": 25,
-          "end": 29,
-          "text": "YUJU",
           "source": "title"
         }
       ]
@@ -109,6 +95,20 @@
           "start": 17,
           "end": 24,
           "text": "GFRIEND",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-f07a58ca3f31f17c",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 30,
+          "end": 32,
+          "text": "유주",
           "source": "title"
         }
       ]

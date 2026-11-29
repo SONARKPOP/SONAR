@@ -8,7 +8,8 @@
   "publishedAt": "2026-11-28T08:55:59Z",
   "groupIds": [
     "izna",
-    "min"
+    "min",
+    "miss-a"
   ],
   "memberIds": [
     "miss-a-min",
@@ -34,7 +35,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T07:40:46.099167Z",
+    "collectedAt": "2026-11-29T19:21:41.610601Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -42,25 +43,11 @@
   ],
   "externalType": "song",
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "min",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 22,
-          "end": 25,
-          "text": "MIN",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "person",
       "artistId": "miss-a-min",
@@ -76,15 +63,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-ad73a6c022a8838f",
+      "artistType": "group",
+      "artistId": "min",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 31,
-          "end": 34,
-          "text": "방지민",
+          "start": 22,
+          "end": 25,
+          "text": "MIN",
           "source": "title"
         }
       ]
@@ -96,15 +83,29 @@
       "reason": "group-or-channel-context",
       "matches": [
         {
+          "start": 27,
+          "end": 30,
+          "text": "이즈나",
+          "source": "title"
+        },
+        {
           "start": 8,
           "end": 12,
           "text": "izna",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-ad73a6c022a8838f",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
         {
-          "start": 27,
-          "end": 30,
-          "text": "이즈나",
+          "start": 31,
+          "end": 34,
+          "text": "방지민",
           "source": "title"
         }
       ]

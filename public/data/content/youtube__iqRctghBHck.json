@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T07:39:43.743844Z",
+    "collectedAt": "2026-11-29T19:20:40.963906Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -75,6 +75,20 @@
       ]
     },
     {
+      "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 6,
+          "end": 9,
+          "text": "아이들",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
       "artistId": "gidle-soyeon",
       "state": "inferred",
@@ -103,20 +117,6 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-3caf8650648aaf32",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 15,
-          "end": 17,
-          "text": "소연",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "soyeon",
       "state": "inferred",
@@ -131,15 +131,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-3caf8650648aaf32",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 6,
-          "end": 9,
-          "text": "아이들",
+          "start": 15,
+          "end": 17,
+          "text": "소연",
           "source": "title"
         }
       ]

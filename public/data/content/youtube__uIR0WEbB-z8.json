@@ -42,29 +42,9 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "twice",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 6,
-          "end": 11,
-          "text": "TWICE",
-          "source": "title"
-        },
-        {
-          "start": 13,
-          "end": 17,
-          "text": "트와이스",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "tw-nayeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "nayeon",
+      "state": "mention",
+      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 19,
@@ -81,10 +61,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "nayeon",
-      "state": "mention",
-      "reason": "official-owner-reference",
+      "artistType": "person",
+      "artistId": "tw-nayeon",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 19,
@@ -124,6 +104,26 @@
           "start": 27,
           "end": 29,
           "text": "나연",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "twice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 13,
+          "end": 17,
+          "text": "트와이스",
+          "source": "title"
+        },
+        {
+          "start": 6,
+          "end": 11,
+          "text": "TWICE",
           "source": "title"
         }
       ]

@@ -34,41 +34,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "girls-generation-taeyeon",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 7,
-              "text": "TAEYEON",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 10,
-              "text": "태연",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "taeyeon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 8,
+              "end": 10,
+              "text": "태연",
+              "source": "title"
+            },
+            {
               "start": 0,
               "end": 7,
               "text": "TAEYEON",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "girls-generation-taeyeon",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
             {
               "start": 8,
               "end": 10,
               "text": "태연",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 7,
+              "text": "TAEYEON",
               "source": "title"
             }
           ]
@@ -158,26 +158,28 @@
         },
         {
           "artistType": "person",
-          "artistId": "izone-jo-yuri",
+          "artistId": "girls-generation-yuri",
           "state": "inferred",
-          "reason": "group-or-channel-context",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 5,
+              "start": 8,
               "end": 12,
-              "text": "JO YURI",
+              "text": "YURI",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "yuri",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
             {
-              "start": 0,
-              "end": 3,
-              "text": "조유리",
-              "source": "title"
-            },
-            {
-              "start": 21,
-              "end": 24,
-              "text": "조유리",
+              "start": 8,
+              "end": 12,
+              "text": "YURI",
               "source": "title"
             }
           ]
@@ -209,29 +211,27 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "yuri",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 8,
-              "end": 12,
-              "text": "YURI",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
-          "artistId": "girls-generation-yuri",
+          "artistId": "izone-jo-yuri",
           "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 8,
+              "start": 5,
               "end": 12,
-              "text": "YURI",
+              "text": "JO YURI",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 3,
+              "text": "조유리",
+              "source": "title"
+            },
+            {
+              "start": 21,
+              "end": 24,
+              "text": "조유리",
               "source": "title"
             }
           ]
@@ -295,26 +295,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "kara",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 43,
-              "end": 45,
-              "text": "카라",
-              "source": "title"
-            },
-            {
-              "start": 55,
-              "end": 57,
-              "text": "카라",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "jy",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -337,6 +317,26 @@
               "start": 79,
               "end": 82,
               "text": "강지영",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kara",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 43,
+              "end": 45,
+              "text": "카라",
+              "source": "title"
+            },
+            {
+              "start": 55,
+              "end": 57,
+              "text": "카라",
               "source": "title"
             }
           ]
