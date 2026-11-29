@@ -285,15 +285,21 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "gidle-minnie",
+          "artistType": "group",
+          "artistId": "gidle",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 2,
-              "text": "민니",
+              "start": 67,
+              "end": 72,
+              "text": "i-dle",
+              "source": "title"
+            },
+            {
+              "start": 74,
+              "end": 77,
+              "text": "아이들",
               "source": "title"
             }
           ]
@@ -313,21 +319,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "gidle",
+          "artistType": "person",
+          "artistId": "gidle-minnie",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 67,
-              "end": 72,
-              "text": "i-dle",
-              "source": "title"
-            },
-            {
-              "start": 74,
-              "end": 77,
-              "text": "아이들",
+              "start": 0,
+              "end": 2,
+              "text": "민니",
               "source": "title"
             }
           ]
@@ -473,10 +473,10 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "gidle-minnie",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "group",
+          "artistId": "minnie",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
               "start": 0,
@@ -487,10 +487,10 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "minnie",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistType": "person",
+          "artistId": "gidle-minnie",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 0,
