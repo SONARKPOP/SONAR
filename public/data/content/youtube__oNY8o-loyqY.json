@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T01:49:55.111249Z",
+    "collectedAt": "2026-11-30T08:02:59.129069Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "gidle-miyeon",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 20,
+          "end": 22,
+          "text": "미연",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "miyeon",
@@ -62,28 +76,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "gidle-miyeon",
+      "artistId": "gidle-soyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 20,
-          "end": 22,
-          "text": "미연",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "gidle-member-99501869358a",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 19,
-          "text": "슈화",
+          "start": 23,
+          "end": 25,
+          "text": "소연",
           "source": "title"
         }
       ]
@@ -103,10 +103,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gidle-soyeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "soyeon",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 23,
@@ -131,15 +131,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "soyeon",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "person",
+      "artistId": "gidle-member-99501869358a",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 23,
-          "end": 25,
-          "text": "소연",
+          "start": 17,
+          "end": 19,
+          "text": "슈화",
           "source": "title"
         }
       ]

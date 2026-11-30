@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T01:46:19.556862Z",
+    "collectedAt": "2026-11-30T07:59:10.545608Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -74,15 +74,21 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "oh-my-girl",
+      "artistType": "person",
+      "artistId": "gidle-minnie",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 35,
-          "end": 39,
-          "text": "오마이걸",
+          "start": 14,
+          "end": 20,
+          "text": "MINNIE",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "text": "민니",
           "source": "title"
         }
       ]
@@ -94,35 +100,29 @@
       "reason": "everyday-name",
       "matches": [
         {
-          "start": 10,
-          "end": 12,
-          "text": "민니",
-          "source": "title"
-        },
-        {
           "start": 14,
           "end": 20,
           "text": "MINNIE",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "text": "민니",
           "source": "title"
         }
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gidle-minnie",
+      "artistType": "group",
+      "artistId": "oh-my-girl",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 10,
-          "end": 12,
-          "text": "민니",
-          "source": "title"
-        },
-        {
-          "start": 14,
-          "end": 20,
-          "text": "MINNIE",
+          "start": 35,
+          "end": 39,
+          "text": "오마이걸",
           "source": "title"
         }
       ]

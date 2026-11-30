@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T01:50:30.098638Z",
+    "collectedAt": "2026-11-30T08:03:34.201403Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,7 +49,21 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "yena",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 45,
+          "end": 51,
+          "text": "Secret",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "izone-yena",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -68,8 +82,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "izone-yena",
+      "artistType": "group",
+      "artistId": "yena",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -97,20 +111,6 @@
           "start": 17,
           "end": 23,
           "text": "IZ*ONE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 45,
-          "end": 51,
-          "text": "Secret",
           "source": "title"
         }
       ]
