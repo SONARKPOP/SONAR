@@ -33,7 +33,7 @@
   "actualEndTime": "2026-06-04T09:36:37Z",
   "scheduledStartTime": "2026-06-04T09:00:00Z",
   "source": {
-    "collectedAt": "2026-11-29T19:18:04.245249Z",
+    "collectedAt": "2026-11-30T01:46:06.261363Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-25dff8797c83a601",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 24,
+          "end": 25,
+          "text": "원",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "rescene-woni",
@@ -75,15 +89,29 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-25dff8797c83a601",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "group",
+      "artistId": "rescene",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 24,
-          "end": 25,
-          "text": "원",
+          "start": 20,
+          "end": 23,
+          "text": "리센느",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "rescene-minami",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 28,
+          "end": 31,
+          "text": "미나미",
           "source": "title"
         }
       ]
@@ -91,6 +119,20 @@
     {
       "artistType": "person",
       "artistId": "person-48c4cb964a0f4b98",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 33,
+          "end": 35,
+          "text": "제나",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-fd5f710fbd3fcb9b",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -118,20 +160,6 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-fd5f710fbd3fcb9b",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 33,
-          "end": 35,
-          "text": "제나",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
       "artistId": "person-845f9828c743c539",
       "state": "needs_review",
       "reason": "shared-name",
@@ -140,34 +168,6 @@
           "start": 33,
           "end": 35,
           "text": "제나",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "rescene-minami",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 28,
-          "end": 31,
-          "text": "미나미",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "rescene",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 20,
-          "end": 23,
-          "text": "리센느",
           "source": "title"
         }
       ]

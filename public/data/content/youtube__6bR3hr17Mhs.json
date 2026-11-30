@@ -33,30 +33,35 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-08T01:27:52.096676Z",
+    "collectedAt": "2026-11-30T01:46:30.640592Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
-  "contentTypes": [
-    "own"
-  ],
-  "ownType": "other",
-  "musicBroadcast": false,
-  "externalId": "6bR3hr17Mhs",
-  "sourceUrl": "https://www.youtube.com/watch?v=6bR3hr17Mhs",
-  "contentTabs": [
-    "shorts",
-    "own"
-  ],
-  "musicType": "",
-  "teaserType": "",
-  "contentLength": "short",
-  "hierarchyVersion": 2,
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "bewave",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 21,
+          "end": 25,
+          "text": "비웨이브",
+          "source": "title"
+        },
+        {
+          "start": 13,
+          "end": 19,
+          "text": "BEWAVE",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-0b8dd5fc1a515d3c",
@@ -73,10 +78,16 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-48c4cb964a0f4b98",
+      "artistId": "rescene-zena",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
+        {
+          "start": 37,
+          "end": 41,
+          "text": "ZENA",
+          "source": "title"
+        },
         {
           "start": 43,
           "end": 45,
@@ -87,7 +98,49 @@
     },
     {
       "artistType": "person",
-      "artistId": "rescene-zena",
+      "artistId": "person-f1b0d05fc7187872",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 56,
+          "end": 58,
+          "text": "고운",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-ad6857d8e7ba1048",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 56,
+          "end": 58,
+          "text": "고운",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-007243f188100e69",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 56,
+          "end": 58,
+          "text": "고운",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-48c4cb964a0f4b98",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -95,12 +148,6 @@
           "start": 43,
           "end": 45,
           "text": "제나",
-          "source": "title"
-        },
-        {
-          "start": 37,
-          "end": 41,
-          "text": "ZENA",
           "source": "title"
         }
       ]
@@ -132,68 +179,21 @@
           "source": "title"
         }
       ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-f1b0d05fc7187872",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 56,
-          "end": 58,
-          "text": "고운",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-007243f188100e69",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 56,
-          "end": 58,
-          "text": "고운",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-ad6857d8e7ba1048",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 56,
-          "end": 58,
-          "text": "고운",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "bewave",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 13,
-          "end": 19,
-          "text": "BEWAVE",
-          "source": "title"
-        },
-        {
-          "start": 21,
-          "end": 25,
-          "text": "비웨이브",
-          "source": "title"
-        }
-      ]
     }
-  ]
+  ],
+  "externalId": "6bR3hr17Mhs",
+  "sourceUrl": "https://www.youtube.com/watch?v=6bR3hr17Mhs",
+  "contentTypes": [
+    "own"
+  ],
+  "ownType": "other",
+  "contentTabs": [
+    "shorts",
+    "own"
+  ],
+  "musicType": "",
+  "teaserType": "",
+  "contentLength": "short",
+  "hierarchyVersion": 2,
+  "musicBroadcast": false
 }

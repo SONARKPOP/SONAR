@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T19:21:41.207345Z",
+    "collectedAt": "2026-11-30T01:50:41.608343Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -51,56 +51,40 @@
   "appearanceLinks": [
     {
       "artistType": "person",
-      "artistId": "girls-generation-yuri",
+      "artistId": "izone-jo-yuri",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 27,
+          "start": 24,
           "end": 31,
-          "text": "Yuri",
+          "text": "Jo Yuri",
+          "source": "title"
+        },
+        {
+          "start": 32,
+          "end": 35,
+          "text": "조유리",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "group",
-      "artistId": "yuri",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "jo-yuri",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 27,
+          "start": 24,
           "end": 31,
-          "text": "Yuri",
+          "text": "Jo Yuri",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "swan",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
+        },
         {
-          "start": 63,
-          "end": 67,
-          "text": "Swan",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "purple-kiss-swan",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 63,
-          "end": 67,
-          "text": "Swan",
+          "start": 32,
+          "end": 35,
+          "text": "조유리",
           "source": "title"
         }
       ]
@@ -135,40 +119,56 @@
     },
     {
       "artistType": "group",
-      "artistId": "jo-yuri",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "yuri",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 24,
+          "start": 27,
           "end": 31,
-          "text": "Jo Yuri",
-          "source": "title"
-        },
-        {
-          "start": 32,
-          "end": 35,
-          "text": "조유리",
+          "text": "Yuri",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "izone-jo-yuri",
+      "artistId": "girls-generation-yuri",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 24,
+          "start": 27,
           "end": 31,
-          "text": "Jo Yuri",
+          "text": "Yuri",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "swan",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
         {
-          "start": 32,
-          "end": 35,
-          "text": "조유리",
+          "start": 63,
+          "end": 67,
+          "text": "Swan",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "purple-kiss-swan",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 63,
+          "end": 67,
+          "text": "Swan",
           "source": "title"
         }
       ]

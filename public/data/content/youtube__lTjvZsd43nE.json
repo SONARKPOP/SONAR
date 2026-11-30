@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T19:20:50.734145Z",
+    "collectedAt": "2026-11-30T01:49:42.062817Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,15 +45,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-e15f2801873c3186",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "apink",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 16,
-          "end": 18,
-          "text": "이유",
+          "start": 1,
+          "end": 5,
+          "text": "에이핑크",
+          "source": "title"
+        },
+        {
+          "start": 27,
+          "end": 32,
+          "text": "apink",
           "source": "title"
         }
       ]
@@ -87,21 +93,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "apink",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-e15f2801873c3186",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 27,
-          "end": 32,
-          "text": "apink",
-          "source": "title"
-        },
-        {
-          "start": 1,
-          "end": 5,
-          "text": "에이핑크",
+          "start": 16,
+          "end": 18,
+          "text": "이유",
           "source": "title"
         }
       ]

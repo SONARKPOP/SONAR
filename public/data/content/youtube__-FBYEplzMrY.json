@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-29T19:17:57.672821Z",
+    "collectedAt": "2026-11-30T01:45:57.868444Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,34 +45,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "person",
-      "artistId": "person-5035c2dc85c0c21e",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 34,
-          "end": 35,
-          "text": "수",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-1d8f2875bcaa1bed",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 10,
-          "end": 12,
-          "text": "위시",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "purple-kiss",
@@ -94,15 +66,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "kiss",
+      "artistType": "person",
+      "artistId": "person-1d8f2875bcaa1bed",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 94,
-          "end": 98,
-          "text": "KISS",
+          "start": 10,
+          "end": 12,
+          "text": "위시",
           "source": "title"
         }
       ]
@@ -114,15 +86,15 @@
       "reason": "shared-name",
       "matches": [
         {
-          "start": 79,
-          "end": 84,
-          "text": "YERIN",
-          "source": "title"
-        },
-        {
           "start": 16,
           "end": 18,
           "text": "예린",
+          "source": "title"
+        },
+        {
+          "start": 79,
+          "end": 84,
+          "text": "YERIN",
           "source": "title"
         }
       ]
@@ -134,11 +106,25 @@
       "reason": "shared-name",
       "matches": [
         {
+          "start": 16,
+          "end": 18,
+          "text": "예린",
+          "source": "title"
+        },
+        {
           "start": 79,
           "end": 84,
           "text": "YERIN",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a4391fa6c57189cf",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
           "start": 16,
           "end": 18,
@@ -190,15 +176,29 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-a4391fa6c57189cf",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 16,
-          "end": 18,
-          "text": "예린",
+          "start": 94,
+          "end": 98,
+          "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-5035c2dc85c0c21e",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 34,
+          "end": 35,
+          "text": "수",
           "source": "title"
         }
       ]

@@ -31,49 +31,40 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-08T01:27:51.454048Z",
+    "collectedAt": "2026-11-30T01:46:26.969962Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
-  "contentTypes": [
-    "own"
-  ],
-  "ownType": "other",
-  "musicBroadcast": false,
-  "externalId": "5mKbz0ZtfnY",
-  "sourceUrl": "https://www.youtube.com/watch?v=5mKbz0ZtfnY",
-  "contentTabs": [
-    "shorts",
-    "own"
-  ],
-  "musicType": "",
-  "teaserType": "",
-  "contentLength": "short",
-  "hierarchyVersion": 2,
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-f1b0d05fc7187872",
+      "artistType": "group",
+      "artistId": "bewave",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 37,
-          "end": 39,
-          "text": "고운",
+          "start": 23,
+          "end": 27,
+          "text": "비웨이브",
+          "source": "title"
+        },
+        {
+          "start": 15,
+          "end": 21,
+          "text": "BEWAVE",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "person-007243f188100e69",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-f1b0d05fc7187872",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 37,
@@ -98,24 +89,33 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "bewave",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-007243f188100e69",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 15,
-          "end": 21,
-          "text": "BEWAVE",
-          "source": "title"
-        },
-        {
-          "start": 23,
-          "end": 27,
-          "text": "비웨이브",
+          "start": 37,
+          "end": 39,
+          "text": "고운",
           "source": "title"
         }
       ]
     }
-  ]
+  ],
+  "externalId": "5mKbz0ZtfnY",
+  "sourceUrl": "https://www.youtube.com/watch?v=5mKbz0ZtfnY",
+  "contentTypes": [
+    "own"
+  ],
+  "ownType": "other",
+  "contentTabs": [
+    "shorts",
+    "own"
+  ],
+  "musicType": "",
+  "teaserType": "",
+  "contentLength": "short",
+  "hierarchyVersion": 2,
+  "musicBroadcast": false
 }

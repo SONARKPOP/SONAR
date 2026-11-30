@@ -31,40 +31,31 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-08T01:28:04.326422Z",
+    "collectedAt": "2026-11-30T01:47:40.485821Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
-  "contentTypes": [
-    "own"
-  ],
-  "ownType": "other",
-  "musicBroadcast": false,
-  "externalId": "M1A3B6f8n04",
-  "sourceUrl": "https://www.youtube.com/watch?v=M1A3B6f8n04",
-  "contentTabs": [
-    "shorts",
-    "own"
-  ],
-  "musicType": "",
-  "teaserType": "",
-  "contentLength": "short",
-  "hierarchyVersion": 2,
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-48c4cb964a0f4b98",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "bewave",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 36,
-          "end": 38,
-          "text": "제나",
+          "start": 24,
+          "end": 28,
+          "text": "비웨이브",
+          "source": "title"
+        },
+        {
+          "start": 16,
+          "end": 22,
+          "text": "BEWAVE",
           "source": "title"
         }
       ]
@@ -76,15 +67,29 @@
       "reason": "shared-name",
       "matches": [
         {
+          "start": 30,
+          "end": 34,
+          "text": "ZENA",
+          "source": "title"
+        },
+        {
           "start": 36,
           "end": 38,
           "text": "제나",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-48c4cb964a0f4b98",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
-          "start": 30,
-          "end": 34,
-          "text": "ZENA",
+          "start": 36,
+          "end": 38,
+          "text": "제나",
           "source": "title"
         }
       ]
@@ -116,26 +121,21 @@
           "source": "title"
         }
       ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "bewave",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 16,
-          "end": 22,
-          "text": "BEWAVE",
-          "source": "title"
-        },
-        {
-          "start": 24,
-          "end": 28,
-          "text": "비웨이브",
-          "source": "title"
-        }
-      ]
     }
-  ]
+  ],
+  "externalId": "M1A3B6f8n04",
+  "sourceUrl": "https://www.youtube.com/watch?v=M1A3B6f8n04",
+  "contentTypes": [
+    "own"
+  ],
+  "ownType": "other",
+  "contentTabs": [
+    "shorts",
+    "own"
+  ],
+  "musicType": "",
+  "teaserType": "",
+  "contentLength": "short",
+  "hierarchyVersion": 2,
+  "musicBroadcast": false
 }

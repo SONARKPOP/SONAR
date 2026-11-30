@@ -36,47 +36,94 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-08T01:28:29.667990Z",
+    "collectedAt": "2026-11-30T01:50:09.963531Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
-  "contentTypes": [
-    "own"
-  ],
-  "ownType": "other",
-  "musicBroadcast": false,
-  "externalId": "rYxAvIs48UA",
-  "sourceUrl": "https://www.youtube.com/watch?v=rYxAvIs48UA",
-  "contentTabs": [
-    "shorts",
-    "own"
-  ],
-  "musicType": "",
-  "teaserType": "",
-  "contentLength": "short",
-  "hierarchyVersion": 2,
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-6cc039187a94de45",
+      "artistType": "group",
+      "artistId": "bewave",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 7,
-          "end": 9,
-          "text": "미리",
+          "start": 29,
+          "end": 33,
+          "text": "비웨이브",
+          "source": "title"
+        },
+        {
+          "start": 21,
+          "end": 27,
+          "text": "BEWAVE",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "person-02b4ee9ec5cd6bed",
+      "artistId": "person-f1b0d05fc7187872",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 52,
+          "end": 54,
+          "text": "고운",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-ad6857d8e7ba1048",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 52,
+          "end": 54,
+          "text": "고운",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-007243f188100e69",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 52,
+          "end": 54,
+          "text": "고운",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-734160b5341170d5",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 10,
+          "end": 12,
+          "text": "메리",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-bc6741b17d2dd8ea",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -90,21 +137,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-685610d8998fe154",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 40,
-          "end": 42,
-          "text": "레나",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-48778ed82d8715ef",
+      "artistId": "person-02b4ee9ec5cd6bed",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -132,9 +165,23 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-bc6741b17d2dd8ea",
+      "artistId": "person-48778ed82d8715ef",
       "state": "needs_review",
       "reason": "shared-name",
+      "matches": [
+        {
+          "start": 40,
+          "end": 42,
+          "text": "레나",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-685610d8998fe154",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 40,
@@ -160,79 +207,32 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-734160b5341170d5",
+      "artistId": "person-6cc039187a94de45",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 10,
-          "end": 12,
-          "text": "메리",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-f1b0d05fc7187872",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 52,
-          "end": 54,
-          "text": "고운",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-007243f188100e69",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 52,
-          "end": 54,
-          "text": "고운",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-ad6857d8e7ba1048",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 52,
-          "end": 54,
-          "text": "고운",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "bewave",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 21,
-          "end": 27,
-          "text": "BEWAVE",
-          "source": "title"
-        },
-        {
-          "start": 29,
-          "end": 33,
-          "text": "비웨이브",
+          "start": 7,
+          "end": 9,
+          "text": "미리",
           "source": "title"
         }
       ]
     }
-  ]
+  ],
+  "externalId": "rYxAvIs48UA",
+  "sourceUrl": "https://www.youtube.com/watch?v=rYxAvIs48UA",
+  "contentTypes": [
+    "own"
+  ],
+  "ownType": "other",
+  "contentTabs": [
+    "shorts",
+    "own"
+  ],
+  "musicType": "",
+  "teaserType": "",
+  "contentLength": "short",
+  "hierarchyVersion": 2,
+  "musicBroadcast": false
 }
