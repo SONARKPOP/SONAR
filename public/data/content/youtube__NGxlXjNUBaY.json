@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T08:00:45.516035Z",
+    "collectedAt": "2026-11-30T19:30:45.239283Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,24 +44,16 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 4,
-          "end": 5,
-          "text": "s",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "kep1er",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 19,
+          "end": 22,
+          "text": "케플러",
+          "source": "title"
+        },
         {
           "start": 12,
           "end": 18,
@@ -73,11 +65,19 @@
           "end": 72,
           "text": "Kep1er",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "kep1er-member-10930741a88e",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
-          "start": 19,
-          "end": 22,
-          "text": "케플러",
+          "start": 47,
+          "end": 50,
+          "text": "최유진",
           "source": "title"
         }
       ]
@@ -97,15 +97,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "kep1er-member-10930741a88e",
+      "artistType": "group",
+      "artistId": "gg-3ea891caaee2e6ac",
       "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 47,
-          "end": 50,
-          "text": "최유진",
+          "start": 4,
+          "end": 5,
+          "text": "s",
           "source": "title"
         }
       ]

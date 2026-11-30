@@ -29,7 +29,7 @@
   "actualEndTime": "2022-09-16T08:07:32Z",
   "scheduledStartTime": "2022-09-16T08:00:00Z",
   "source": {
-    "collectedAt": "2026-11-30T08:00:39.935768Z",
+    "collectedAt": "2026-11-30T19:30:42.358734Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,14 +44,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "rocket-punch",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 78,
-          "end": 79,
-          "text": "s",
+          "start": 5,
+          "end": 9,
+          "text": "로켓펀치",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 22,
+          "text": "Rocket Punch",
           "source": "title"
         }
       ]
@@ -72,20 +78,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "rocket-punch",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 5,
-          "end": 9,
-          "text": "로켓펀치",
-          "source": "title"
-        },
-        {
-          "start": 10,
-          "end": 22,
-          "text": "Rocket Punch",
+          "start": 78,
+          "end": 79,
+          "text": "s",
           "source": "title"
         }
       ]

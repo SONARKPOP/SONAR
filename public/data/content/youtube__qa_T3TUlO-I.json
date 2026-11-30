@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T08:03:09.941658Z",
+    "collectedAt": "2026-11-30T19:32:08.849841Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "twice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 3,
+          "end": 8,
+          "text": "TWICE",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "kiss",
@@ -61,38 +75,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "nayeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 0,
-          "end": 2,
-          "text": "나연",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "tw-nayeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 0,
-          "end": 2,
-          "text": "나연",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-b7086b233a866c09",
-      "state": "needs_review",
-      "reason": "shared-name",
       "matches": [
         {
           "start": 0,
@@ -117,15 +103,29 @@
       ]
     },
     {
+      "artistType": "person",
+      "artistId": "person-b7086b233a866c09",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "나연",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "group",
-      "artistId": "twice",
+      "artistId": "nayeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 3,
-          "end": 8,
-          "text": "TWICE",
+          "start": 0,
+          "end": 2,
+          "text": "나연",
           "source": "title"
         }
       ]

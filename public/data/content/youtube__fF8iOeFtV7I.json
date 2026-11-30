@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T08:02:16.998780Z",
+    "collectedAt": "2026-11-30T19:31:37.254841Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,7 +45,21 @@
   "appearanceLinks": [
     {
       "artistType": "person",
-      "artistId": "person-740b582fc9cc1cf0",
+      "artistId": "lsf-kazuha",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 23,
+          "end": 26,
+          "text": "카즈하",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a0260b2bdfc6f22a",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -59,7 +73,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-a0260b2bdfc6f22a",
+      "artistId": "person-740b582fc9cc1cf0",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -87,20 +101,34 @@
     },
     {
       "artistType": "group",
-      "artistId": "lesserafim",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "iu",
+      "state": "mention",
+      "reason": "original-artist-or-comparison",
       "matches": [
         {
-          "start": 68,
-          "end": 72,
-          "text": "르세라핌",
+          "start": 50,
+          "end": 53,
+          "text": "아이유",
           "source": "title"
         },
         {
-          "start": 7,
-          "end": 18,
-          "text": "LE SSERAFIM",
+          "start": 55,
+          "end": 57,
+          "text": "IU",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-fde141675e2b215a",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 19,
+          "end": 22,
+          "text": "김채원",
           "source": "title"
         }
       ]
@@ -108,34 +136,6 @@
     {
       "artistType": "person",
       "artistId": "lsf-chaewon",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 19,
-          "end": 22,
-          "text": "김채원",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-4a1008c1ee4010af",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 19,
-          "end": 22,
-          "text": "김채원",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-a669d6c62ed7fcb9",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -163,7 +163,21 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-fde141675e2b215a",
+      "artistId": "person-a669d6c62ed7fcb9",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 19,
+          "end": 22,
+          "text": "김채원",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-4a1008c1ee4010af",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -177,34 +191,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "iu",
-      "state": "mention",
-      "reason": "original-artist-or-comparison",
-      "matches": [
-        {
-          "start": 50,
-          "end": 53,
-          "text": "아이유",
-          "source": "title"
-        },
-        {
-          "start": 55,
-          "end": 57,
-          "text": "IU",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "lsf-kazuha",
+      "artistId": "lesserafim",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 23,
-          "end": 26,
-          "text": "카즈하",
+          "start": 68,
+          "end": 72,
+          "text": "르세라핌",
+          "source": "title"
+        },
+        {
+          "start": 7,
+          "end": 18,
+          "text": "LE SSERAFIM",
           "source": "title"
         }
       ]

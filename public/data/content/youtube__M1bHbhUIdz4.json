@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T08:00:39.366212Z",
+    "collectedAt": "2026-11-30T19:30:42.019890Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -66,21 +66,41 @@
       ]
     },
     {
+      "artistType": "person",
+      "artistId": "red-velvet-joy",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 43,
+          "end": 46,
+          "text": "JOY",
+          "source": "title"
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "text": "조이",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "group",
       "artistId": "joy",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 13,
-          "end": 15,
-          "text": "조이",
-          "source": "title"
-        },
-        {
           "start": 43,
           "end": 46,
           "text": "JOY",
+          "source": "title"
+        },
+        {
+          "start": 13,
+          "end": 15,
+          "text": "조이",
           "source": "title"
         }
       ]
@@ -95,26 +115,6 @@
           "start": 13,
           "end": 15,
           "text": "조이",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "red-velvet-joy",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 13,
-          "end": 15,
-          "text": "조이",
-          "source": "title"
-        },
-        {
-          "start": 43,
-          "end": 46,
-          "text": "JOY",
           "source": "title"
         }
       ]
