@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T06:37:37.938154Z",
+  "updatedAt": "2026-12-01T06:57:09.717722Z",
   "items": [
     {
       "id": "youtube__uGhdywaoAsc",
@@ -54,6 +54,20 @@
         },
         {
           "artistType": "group",
+          "artistId": "ily1",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 56,
+              "end": 61,
+              "text": "ILY:1",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "kiss",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -76,20 +90,6 @@
               "start": 36,
               "end": 45,
               "text": "ARTBEAT v",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "ily1",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 56,
-              "end": 61,
-              "text": "ILY:1",
               "source": "title"
             }
           ]
@@ -324,20 +324,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "wonder-girls-yubin",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "person-4a92114ac3b0fc73",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 13,
               "end": 15,
               "text": "유빈",
-              "source": "title"
-            },
-            {
-              "start": 38,
-              "end": 43,
-              "text": "Yubin",
               "source": "title"
             }
           ]
@@ -358,14 +352,20 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-4a92114ac3b0fc73",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "wonder-girls-yubin",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
               "start": 13,
               "end": 15,
               "text": "유빈",
+              "source": "title"
+            },
+            {
+              "start": 38,
+              "end": 43,
+              "text": "Yubin",
               "source": "title"
             }
           ]
