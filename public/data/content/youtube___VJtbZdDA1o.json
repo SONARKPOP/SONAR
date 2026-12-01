@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:52:31.578557Z",
+    "collectedAt": "2026-12-01T20:28:53.421585Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -62,7 +62,21 @@
     },
     {
       "artistType": "group",
-      "artistId": "taeyeon",
+      "artistId": "girls-generation",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 0,
+          "end": 4,
+          "text": "소녀시대",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "girls-generation-taeyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -75,8 +89,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "girls-generation-taeyeon",
+      "artistType": "group",
+      "artistId": "taeyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -104,20 +118,6 @@
           "start": 69,
           "end": 78,
           "text": "mimiirose",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "girls-generation",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 0,
-          "end": 4,
-          "text": "소녀시대",
           "source": "title"
         }
       ]

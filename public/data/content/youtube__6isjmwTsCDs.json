@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:50:13.636601Z",
+    "collectedAt": "2026-12-01T20:26:24.571439Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,15 +47,29 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "person",
+      "artistId": "purple-kiss-swan",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 50,
-          "end": 56,
-          "text": "Secret",
+          "start": 70,
+          "end": 74,
+          "text": "Swan",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "swan",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 70,
+          "end": 74,
+          "text": "Swan",
           "source": "title"
         }
       ]
@@ -76,28 +90,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "swan",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 70,
-          "end": 74,
-          "text": "Swan",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "purple-kiss-swan",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 70,
-          "end": 74,
-          "text": "Swan",
+          "start": 50,
+          "end": 56,
+          "text": "Secret",
           "source": "title"
         }
       ]

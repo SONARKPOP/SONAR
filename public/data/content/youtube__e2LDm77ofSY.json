@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:52:51.019166Z",
+    "collectedAt": "2026-12-01T20:29:16.355603Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,10 +46,24 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "kara-nicole",
+      "artistType": "group",
+      "artistId": "rescene",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 8,
+          "end": 11,
+          "text": "리센느",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-927c0c918aeefa67",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 31,
@@ -67,9 +81,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-927c0c918aeefa67",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "kara-nicole",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 31,
@@ -115,20 +129,6 @@
           "start": 21,
           "end": 23,
           "text": "카라",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "rescene",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 8,
-          "end": 11,
-          "text": "리센느",
           "source": "title"
         }
       ]

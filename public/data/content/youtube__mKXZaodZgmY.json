@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:53:27.682964Z",
+    "collectedAt": "2026-12-01T20:29:58.001198Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -50,7 +50,41 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "lisa",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 20,
+          "end": 25,
+          "text": "I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 17,
+          "end": 25,
+          "text": "(G)I-DLE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "ichillin",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 43,
+          "end": 47,
+          "text": "아이칠린",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "bp-lisa",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -63,8 +97,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "bp-lisa",
+      "artistType": "group",
+      "artistId": "lisa",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -86,26 +120,6 @@
           "start": 0,
           "end": 9,
           "text": "BLACKPINK",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 25,
-          "text": "(G)I-DLE",
-          "source": "title"
-        },
-        {
-          "start": 20,
-          "end": 25,
-          "text": "I-DLE",
           "source": "title"
         }
       ]
@@ -134,20 +148,6 @@
           "start": 26,
           "end": 29,
           "text": "전소연",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "ichillin",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 43,
-          "end": 47,
-          "text": "아이칠린",
           "source": "title"
         }
       ]

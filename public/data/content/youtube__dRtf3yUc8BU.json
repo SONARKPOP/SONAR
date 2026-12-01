@@ -8,7 +8,8 @@
   "publishedAt": "2026-11-30T09:11:24Z",
   "groupIds": [
     "izna",
-    "min"
+    "min",
+    "miss-a"
   ],
   "memberIds": [
     "miss-a-min",
@@ -34,7 +35,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:52:48.769224Z",
+    "collectedAt": "2026-12-01T20:29:13.624293Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -42,11 +43,31 @@
   ],
   "externalType": "song",
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "izna",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 27,
+          "end": 30,
+          "text": "이즈나",
+          "source": "title"
+        },
+        {
+          "start": 8,
+          "end": 12,
+          "text": "izna",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-ad73a6c022a8838f",
@@ -85,26 +106,6 @@
           "start": 22,
           "end": 25,
           "text": "MIN",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "izna",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 27,
-          "end": 30,
-          "text": "이즈나",
-          "source": "title"
-        },
-        {
-          "start": 8,
-          "end": 12,
-          "text": "izna",
           "source": "title"
         }
       ]

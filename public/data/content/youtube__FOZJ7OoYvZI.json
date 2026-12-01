@@ -8,7 +8,8 @@
   "publishedAt": "2026-06-15T04:00:06Z",
   "groupIds": [
     "izna",
-    "min"
+    "min",
+    "miss-a"
   ],
   "memberIds": [
     "miss-a-min",
@@ -34,18 +35,38 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:50:54.395838Z",
+    "collectedAt": "2026-12-01T20:27:07.407667Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
     "external"
   ],
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "izna",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 31,
+          "end": 35,
+          "text": "izna",
+          "source": "title"
+        },
+        {
+          "start": 7,
+          "end": 10,
+          "text": "이즈나",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-ad73a6c022a8838f",
@@ -56,26 +77,6 @@
           "start": 11,
           "end": 14,
           "text": "방지민",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "izna",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 7,
-          "end": 10,
-          "text": "이즈나",
-          "source": "title"
-        },
-        {
-          "start": 31,
-          "end": 35,
-          "text": "izna",
           "source": "title"
         }
       ]

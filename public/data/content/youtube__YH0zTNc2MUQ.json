@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:52:21.933253Z",
+    "collectedAt": "2026-12-01T20:28:42.886487Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -76,22 +76,28 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-6ec59eddfafab2fd",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "blackpink",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 23,
-          "end": 25,
-          "text": "제니",
+          "start": 12,
+          "end": 21,
+          "text": "BLACKPINK",
+          "source": "title"
+        },
+        {
+          "start": 7,
+          "end": 11,
+          "text": "블랙핑크",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "person-b2cb44ebb8cd28b7",
+      "artistId": "person-6ec59eddfafab2fd",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -146,21 +152,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "blackpink",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-b2cb44ebb8cd28b7",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 12,
-          "end": 21,
-          "text": "BLACKPINK",
-          "source": "title"
-        },
-        {
-          "start": 7,
-          "end": 11,
-          "text": "블랙핑크",
+          "start": 23,
+          "end": 25,
+          "text": "제니",
           "source": "title"
         }
       ]

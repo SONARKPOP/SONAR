@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:52:26.145959Z",
+    "collectedAt": "2026-12-01T20:28:47.084989Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,20 +47,34 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 40,
+          "end": 42,
+          "text": "키스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "csr",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 17,
-          "end": 20,
-          "text": "CSR",
-          "source": "title"
-        },
-        {
           "start": 13,
           "end": 16,
           "text": "첫사랑",
+          "source": "title"
+        },
+        {
+          "start": 17,
+          "end": 20,
+          "text": "CSR",
           "source": "title"
         }
       ]
@@ -75,20 +89,6 @@
           "start": 0,
           "end": 2,
           "text": "루키",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 40,
-          "end": 42,
-          "text": "키스",
           "source": "title"
         }
       ]

@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:51:27.464648Z",
+    "collectedAt": "2026-12-01T20:27:41.282547Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,17 +45,31 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "rescene-may",
+      "artistType": "group",
+      "artistId": "rescene",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 34,
-          "end": 37,
-          "text": "MAY",
+          "start": 11,
+          "end": 14,
+          "text": "리센느",
           "source": "title"
         },
+        {
+          "start": 26,
+          "end": 33,
+          "text": "RESCENE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-dbe1e024b60849a5",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
           "start": 15,
           "end": 17,
@@ -80,14 +94,20 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-dbe1e024b60849a5",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "rescene-may",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 15,
           "end": 17,
           "text": "메이",
+          "source": "title"
+        },
+        {
+          "start": 34,
+          "end": 37,
+          "text": "MAY",
           "source": "title"
         }
       ]
@@ -102,26 +122,6 @@
           "start": 15,
           "end": 17,
           "text": "메이",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "rescene",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 26,
-          "end": 33,
-          "text": "RESCENE",
-          "source": "title"
-        },
-        {
-          "start": 11,
-          "end": 14,
-          "text": "리센느",
           "source": "title"
         }
       ]

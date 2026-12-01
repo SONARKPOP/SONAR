@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:53:45.601666Z",
+    "collectedAt": "2026-12-01T20:30:19.792926Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,31 +45,11 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "rescene",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 24,
-          "text": "RESCENE",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
-      "artistId": "rescene-may",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-dbe1e024b60849a5",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
-        {
-          "start": 25,
-          "end": 28,
-          "text": "MAY",
-          "source": "title"
-        },
         {
           "start": 29,
           "end": 31,
@@ -94,14 +74,20 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-dbe1e024b60849a5",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "rescene-may",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 29,
           "end": 31,
           "text": "메이",
+          "source": "title"
+        },
+        {
+          "start": 25,
+          "end": 28,
+          "text": "MAY",
           "source": "title"
         }
       ]
@@ -116,6 +102,20 @@
           "start": 29,
           "end": 31,
           "text": "메이",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "rescene",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 17,
+          "end": 24,
+          "text": "RESCENE",
           "source": "title"
         }
       ]

@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T08:52:12.599689Z",
+    "collectedAt": "2026-12-01T20:28:30.801869Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,26 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 6,
+          "end": 11,
+          "text": "I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 3,
+          "end": 11,
+          "text": "(G)I-DLE",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "kiss",
@@ -61,28 +81,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 3,
-          "end": 11,
-          "text": "(G)I-DLE",
-          "source": "title"
-        },
-        {
-          "start": 6,
-          "end": 11,
-          "text": "I-DLE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "miyeon",
+      "artistType": "person",
+      "artistId": "gidle-miyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -95,8 +95,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gidle-miyeon",
+      "artistType": "group",
+      "artistId": "miyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
