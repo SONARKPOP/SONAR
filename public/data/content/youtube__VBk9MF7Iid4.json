@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T19:31:06.602795Z",
+    "collectedAt": "2026-12-01T02:18:34.907245Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,40 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "alice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 5,
+          "end": 10,
+          "text": "ALICE",
+          "source": "title"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "text": "앨리스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-4b927123d0b53a6e",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 34,
+          "end": 35,
+          "text": "안",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-e431bf31c4a3ed87",
@@ -82,40 +116,6 @@
           "start": 11,
           "end": 14,
           "text": "앨리스",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "alice",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 11,
-          "end": 14,
-          "text": "앨리스",
-          "source": "title"
-        },
-        {
-          "start": 5,
-          "end": 10,
-          "text": "ALICE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-4b927123d0b53a6e",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 34,
-          "end": 35,
-          "text": "안",
           "source": "title"
         }
       ]

@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-30T19:29:46.825398Z",
+    "collectedAt": "2026-12-01T02:16:19.108720Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -41,20 +41,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "saturday",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 33,
-          "end": 41,
-          "text": "Saturday",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "secret",
@@ -76,15 +62,29 @@
       "reason": "group-or-channel-context",
       "matches": [
         {
+          "start": 19,
+          "end": 24,
+          "text": "시크릿넘버",
+          "source": "title"
+        },
+        {
           "start": 5,
           "end": 18,
           "text": "SECRET NUMBER",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "saturday",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
         {
-          "start": 19,
-          "end": 24,
-          "text": "시크릿넘버",
+          "start": 33,
+          "end": 41,
+          "text": "Saturday",
           "source": "title"
         }
       ]
