@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:20:35.487515Z",
+    "collectedAt": "2026-12-01T08:53:57.198430Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -61,6 +61,20 @@
     },
     {
       "artistType": "group",
+      "artistId": "twice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 18,
+          "end": 22,
+          "text": "트와이스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "heize",
       "state": "inferred",
       "reason": "unambiguous-title-name",
@@ -83,20 +97,6 @@
           "start": 23,
           "end": 25,
           "text": "사나",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "twice",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 18,
-          "end": 22,
-          "text": "트와이스",
           "source": "title"
         }
       ]

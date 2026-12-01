@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:19:08.842223Z",
+    "collectedAt": "2026-12-01T08:52:38.802266Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 22,
+          "end": 28,
+          "text": "SECRET",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "csr",
@@ -60,14 +74,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 22,
-          "end": 28,
-          "text": "SECRET",
+          "end": 35,
+          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]
@@ -96,20 +110,6 @@
           "start": 72,
           "end": 82,
           "text": "Queenz Eye",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 22,
-          "end": 35,
-          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]

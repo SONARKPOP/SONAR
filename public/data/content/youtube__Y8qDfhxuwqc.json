@@ -28,7 +28,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:18:49.697304Z",
+    "collectedAt": "2026-12-01T08:52:21.198263Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -57,20 +57,6 @@
     },
     {
       "artistType": "group",
-      "artistId": "episode",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 32,
-          "end": 39,
-          "text": "Episode",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "pixy",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -85,6 +71,20 @@
           "start": 15,
           "end": 19,
           "text": "PIXY",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "episode",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 32,
+          "end": 39,
+          "text": "Episode",
           "source": "title"
         }
       ]

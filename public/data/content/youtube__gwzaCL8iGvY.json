@@ -30,7 +30,7 @@
   "actualEndTime": "2023-06-04T16:38:01Z",
   "scheduledStartTime": "2023-06-04T16:00:00Z",
   "source": {
-    "collectedAt": "2026-12-01T02:19:35.682049Z",
+    "collectedAt": "2026-12-01T08:53:03.707632Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,6 +43,26 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 27,
+          "end": 35,
+          "text": "(G)I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 30,
+          "end": 35,
+          "text": "I-DLE",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "seola",
@@ -59,7 +79,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "wjsn-seola",
+      "artistId": "person-13d1f132703629ae",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -87,7 +107,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-13d1f132703629ae",
+      "artistId": "wjsn-seola",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -95,40 +115,6 @@
           "start": 41,
           "end": 43,
           "text": "설아",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kard",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 44,
-          "end": 48,
-          "text": "KARD",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 27,
-          "end": 35,
-          "text": "(G)I-DLE",
-          "source": "title"
-        },
-        {
-          "start": 30,
-          "end": 35,
-          "text": "I-DLE",
           "source": "title"
         }
       ]
@@ -143,6 +129,20 @@
           "start": 49,
           "end": 52,
           "text": "에스파",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "kard",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 44,
+          "end": 48,
+          "text": "KARD",
           "source": "title"
         }
       ]

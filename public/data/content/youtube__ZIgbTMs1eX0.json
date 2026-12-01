@@ -37,7 +37,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:18:55.710888Z",
+    "collectedAt": "2026-12-01T08:52:26.955452Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -80,6 +80,20 @@
     },
     {
       "artistType": "group",
+      "artistId": "ioi",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 12,
+          "end": 17,
+          "text": "아이오아이",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "izna",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -88,6 +102,20 @@
           "start": 34,
           "end": 38,
           "text": "izna",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-edc40ed2d801e4fe",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 23,
+          "end": 25,
+          "text": "유정",
           "source": "title"
         }
       ]
@@ -109,20 +137,6 @@
     {
       "artistType": "person",
       "artistId": "person-af43bcf3ce0e980c",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 23,
-          "end": 25,
-          "text": "유정",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-edc40ed2d801e4fe",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -158,20 +172,6 @@
           "start": 23,
           "end": 25,
           "text": "유정",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "ioi",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 12,
-          "end": 17,
-          "text": "아이오아이",
           "source": "title"
         }
       ]

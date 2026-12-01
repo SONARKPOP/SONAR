@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:20:32.344660Z",
+    "collectedAt": "2026-12-01T08:53:54.101292Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,10 +47,24 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-9828603cd5c416c6",
+      "artistType": "group",
+      "artistId": "bbgirls",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 12,
+          "end": 15,
+          "text": "브브걸",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-5172baf874763f50",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 19,
@@ -62,9 +76,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-e81a4ab1fcee94cc",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-9828603cd5c416c6",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 19,
@@ -90,7 +104,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-5172baf874763f50",
+      "artistId": "person-e81a4ab1fcee94cc",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -112,20 +126,6 @@
           "start": 16,
           "end": 18,
           "text": "민영",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "bbgirls",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 12,
-          "end": 15,
-          "text": "브브걸",
           "source": "title"
         }
       ]

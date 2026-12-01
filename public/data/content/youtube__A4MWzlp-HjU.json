@@ -28,7 +28,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:16:55.454762Z",
+    "collectedAt": "2026-12-01T08:50:28.292018Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,29 +48,35 @@
       "reason": "shared-name",
       "matches": [
         {
-          "start": 44,
-          "end": 46,
-          "text": "엘라",
-          "source": "title"
-        },
-        {
           "start": 38,
           "end": 42,
           "text": "Ella",
+          "source": "title"
+        },
+        {
+          "start": 44,
+          "end": 46,
+          "text": "엘라",
           "source": "title"
         }
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-fab608e59cd10ae9",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "pixy",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 44,
-          "end": 46,
-          "text": "엘라",
+          "start": 7,
+          "end": 9,
+          "text": "픽시",
+          "source": "title"
+        },
+        {
+          "start": 1,
+          "end": 5,
+          "text": "PIXY",
           "source": "title"
         }
       ]
@@ -104,21 +110,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "pixy",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-fab608e59cd10ae9",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 1,
-          "end": 5,
-          "text": "PIXY",
-          "source": "title"
-        },
-        {
-          "start": 7,
-          "end": 9,
-          "text": "픽시",
+          "start": 44,
+          "end": 46,
+          "text": "엘라",
           "source": "title"
         }
       ]

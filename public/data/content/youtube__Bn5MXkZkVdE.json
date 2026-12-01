@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:17:03.851546Z",
+    "collectedAt": "2026-12-01T08:50:37.520006Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,7 +47,21 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "jennie",
+      "artistId": "highteen",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 24,
+          "end": 27,
+          "text": "하이틴",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-bccf8f3118491142",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -74,22 +88,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "bp-jennie",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 3,
-          "end": 5,
-          "text": "제니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-bccf8f3118491142",
+      "artistType": "group",
+      "artistId": "jennie",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -104,6 +104,20 @@
     {
       "artistType": "person",
       "artistId": "person-b2cb44ebb8cd28b7",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 3,
+          "end": 5,
+          "text": "제니",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "bp-jennie",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -139,20 +153,6 @@
           "start": 19,
           "end": 22,
           "text": "전소미",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "highteen",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 24,
-          "end": 27,
-          "text": "하이틴",
           "source": "title"
         }
       ]

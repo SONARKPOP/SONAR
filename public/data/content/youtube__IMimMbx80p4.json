@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:17:34.260355Z",
+    "collectedAt": "2026-12-01T08:51:08.491488Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,15 +47,49 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "person",
+      "artistId": "person-44afb3064eb078cb",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 4,
-          "end": 5,
-          "text": "s",
+          "start": 76,
+          "end": 78,
+          "text": "승주",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-1712f18532cd5da0",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 76,
+          "end": 78,
+          "text": "승주",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "say-my-name",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 24,
+          "end": 30,
+          "text": "세이마이네임",
+          "source": "title"
+        },
+        {
+          "start": 12,
+          "end": 23,
+          "text": "SAY MY NAME",
           "source": "title"
         }
       ]
@@ -76,20 +110,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "say-my-name",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 12,
-          "end": 23,
-          "text": "SAY MY NAME",
-          "source": "title"
-        },
-        {
-          "start": 24,
-          "end": 30,
-          "text": "세이마이네임",
+          "start": 4,
+          "end": 5,
+          "text": "s",
           "source": "title"
         }
       ]
@@ -104,34 +132,6 @@
           "start": 51,
           "end": 52,
           "text": "별",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-1712f18532cd5da0",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 76,
-          "end": 78,
-          "text": "승주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-44afb3064eb078cb",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 76,
-          "end": 78,
-          "text": "승주",
           "source": "title"
         }
       ]

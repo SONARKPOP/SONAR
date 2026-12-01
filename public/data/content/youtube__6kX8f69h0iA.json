@@ -31,30 +31,35 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-08T01:27:52.240105Z",
+    "collectedAt": "2026-12-01T08:50:13.715687Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
-  "contentTypes": [
-    "own"
-  ],
-  "ownType": "other",
-  "musicBroadcast": false,
-  "externalId": "6kX8f69h0iA",
-  "sourceUrl": "https://www.youtube.com/watch?v=6kX8f69h0iA",
-  "contentTabs": [
-    "shorts",
-    "own"
-  ],
-  "musicType": "",
-  "teaserType": "",
-  "contentLength": "short",
-  "hierarchyVersion": 2,
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "ablume",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 48,
+          "end": 54,
+          "text": "ablume",
+          "source": "title"
+        },
+        {
+          "start": 56,
+          "end": 59,
+          "text": "어블룸",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "gg-3ea891caaee2e6ac",
@@ -65,26 +70,6 @@
           "start": 4,
           "end": 5,
           "text": "s",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "ablume",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 56,
-          "end": 59,
-          "text": "어블룸",
-          "source": "title"
-        },
-        {
-          "start": 48,
-          "end": 54,
-          "text": "ablume",
           "source": "title"
         }
       ]
@@ -103,5 +88,20 @@
         }
       ]
     }
-  ]
+  ],
+  "externalId": "6kX8f69h0iA",
+  "sourceUrl": "https://www.youtube.com/watch?v=6kX8f69h0iA",
+  "contentTypes": [
+    "own"
+  ],
+  "ownType": "other",
+  "contentTabs": [
+    "shorts",
+    "own"
+  ],
+  "musicType": "",
+  "teaserType": "",
+  "contentLength": "short",
+  "hierarchyVersion": 2,
+  "musicBroadcast": false
 }

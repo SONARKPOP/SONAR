@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:18:41.494797Z",
+    "collectedAt": "2026-12-01T08:52:15.129127Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,40 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "alice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 9,
+          "end": 14,
+          "text": "ALICE",
+          "source": "title"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "text": "앨리스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-4b927123d0b53a6e",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 38,
+          "end": 39,
+          "text": "안",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-9dda2eae88d9d10c",
@@ -73,26 +107,6 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "alice",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 15,
-          "end": 18,
-          "text": "앨리스",
-          "source": "title"
-        },
-        {
-          "start": 9,
-          "end": 14,
-          "text": "ALICE",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "person-e431bf31c4a3ed87",
       "state": "inferred",
@@ -102,20 +116,6 @@
           "start": 41,
           "end": 43,
           "text": "우주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-4b927123d0b53a6e",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 38,
-          "end": 39,
-          "text": "안",
           "source": "title"
         }
       ]

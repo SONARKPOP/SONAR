@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T02:16:39.559315Z",
+    "collectedAt": "2026-12-01T08:50:13.941928Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-f4bcb0cb5c425e5e",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 11,
+          "end": 14,
+          "text": "케이지",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-55aca1823bded05b",
@@ -62,23 +76,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-f4bcb0cb5c425e5e",
+      "artistId": "lovelyz-kei",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 11,
-          "end": 14,
-          "text": "케이지",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kei",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 5,
@@ -89,10 +89,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "lovelyz-kei",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "kei",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 5,
