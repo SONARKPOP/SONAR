@@ -7,7 +7,6 @@
   "description": "",
   "publishedAt": "2026-09-19T08:00:34Z",
   "groupIds": [
-    "gidle",
     "kwon-eun-bi"
   ],
   "memberIds": [
@@ -41,20 +40,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 1,
-          "end": 4,
-          "text": "아이들",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "person",
       "artistId": "izone-kwon-eun-bi",
@@ -152,6 +137,20 @@
           "source": "title"
         }
       ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "gidle",
+      "state": "mention",
+      "reason": "official-owner-reference",
+      "matches": [
+        {
+          "start": 1,
+          "end": 4,
+          "text": "아이들",
+          "source": "title"
+        }
+      ]
     }
   ],
   "externalId": "r3qCnubldAc",
@@ -168,5 +167,11 @@
   "teaserType": "",
   "contentLength": "short",
   "hierarchyVersion": 2,
-  "musicBroadcast": false
+  "musicBroadcast": false,
+  "individualActivity": {
+    "artistId": "kwon-eun-bi",
+    "groupIds": [],
+    "kind": "individual",
+    "evidence": "official-solo-channel"
+  }
 }
