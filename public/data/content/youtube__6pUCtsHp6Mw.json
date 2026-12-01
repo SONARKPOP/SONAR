@@ -43,6 +43,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "sis",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 50,
+          "end": 55,
+          "text": "S.I.S",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "wendy",
       "state": "mention",
       "reason": "official-owner-reference",
@@ -70,26 +84,6 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 50,
-          "end": 51,
-          "text": "S",
-          "source": "title"
-        },
-        {
-          "start": 54,
-          "end": 55,
-          "text": "S",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "person-b832aad57724cb63",
       "state": "inferred",
@@ -105,14 +99,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "sis",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 50,
+          "end": 51,
+          "text": "S",
+          "source": "title"
+        },
+        {
+          "start": 54,
           "end": 55,
-          "text": "S.I.S",
+          "text": "S",
           "source": "title"
         }
       ]
