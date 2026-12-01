@@ -154,6 +154,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "person-55aca1823bded05b",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 10,
+              "end": 13,
+              "text": "Jin",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "kwon-jin-ah",
           "state": "needs_review",
@@ -183,20 +197,6 @@
               "start": 17,
               "end": 20,
               "text": "권진아",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-55aca1823bded05b",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 10,
-              "end": 13,
-              "text": "Jin",
               "source": "title"
             }
           ]
@@ -256,25 +256,11 @@
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 21,
-              "end": 24,
-              "text": "권은비",
-              "source": "title"
-            },
-            {
               "start": 9,
               "end": 20,
               "text": "KWON EUN BI",
               "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-eb73497ae0cc470f",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
+            },
             {
               "start": 21,
               "end": 24,
@@ -290,15 +276,29 @@
           "reason": "shared-name",
           "matches": [
             {
+              "start": 9,
+              "end": 20,
+              "text": "KWON EUN BI",
+              "source": "title"
+            },
+            {
               "start": 21,
               "end": 24,
               "text": "권은비",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-eb73497ae0cc470f",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
             {
-              "start": 9,
-              "end": 20,
-              "text": "KWON EUN BI",
+              "start": 21,
+              "end": 24,
+              "text": "권은비",
               "source": "title"
             }
           ]
@@ -691,21 +691,27 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "miss-a-suzy",
+          "artistType": "group",
+          "artistId": "majors",
           "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 7,
-              "end": 11,
-              "text": "SUZY",
+              "start": 35,
+              "end": 39,
+              "text": "메이져스",
               "source": "title"
             },
             {
-              "start": 81,
-              "end": 85,
-              "text": "Suzy",
+              "start": 0,
+              "end": 6,
+              "text": "MAJORS",
+              "source": "title"
+            },
+            {
+              "start": 27,
+              "end": 33,
+              "text": "MAJORS",
               "source": "title"
             }
           ]
@@ -731,27 +737,21 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "majors",
+          "artistType": "person",
+          "artistId": "miss-a-suzy",
           "state": "inferred",
-          "reason": "group-or-channel-context",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 35,
-              "end": 39,
-              "text": "메이져스",
+              "start": 7,
+              "end": 11,
+              "text": "SUZY",
               "source": "title"
             },
             {
-              "start": 0,
-              "end": 6,
-              "text": "MAJORS",
-              "source": "title"
-            },
-            {
-              "start": 27,
-              "end": 33,
-              "text": "MAJORS",
+              "start": 81,
+              "end": 85,
+              "text": "Suzy",
               "source": "title"
             }
           ]
@@ -807,34 +807,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "miss-a-suzy",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 80,
-              "end": 84,
-              "text": "Suzy",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "suzy",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 80,
-              "end": 84,
-              "text": "Suzy",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "majors",
           "state": "inferred",
@@ -856,6 +828,34 @@
               "start": 27,
               "end": 33,
               "text": "MAJORS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "suzy",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 80,
+              "end": 84,
+              "text": "Suzy",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "miss-a-suzy",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 80,
+              "end": 84,
+              "text": "Suzy",
               "source": "title"
             }
           ]
@@ -911,34 +911,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "miss-a-suzy",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 82,
-              "end": 86,
-              "text": "Suzy",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "suzy",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 82,
-              "end": 86,
-              "text": "Suzy",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "majors",
           "state": "inferred",
@@ -960,6 +932,34 @@
               "start": 29,
               "end": 35,
               "text": "MAJORS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "suzy",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 82,
+              "end": 86,
+              "text": "Suzy",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "miss-a-suzy",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 82,
+              "end": 86,
+              "text": "Suzy",
               "source": "title"
             }
           ]
@@ -1015,34 +1015,6 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "miss-a-suzy",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 79,
-              "end": 83,
-              "text": "Suzy",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "suzy",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 79,
-              "end": 83,
-              "text": "Suzy",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "majors",
           "state": "inferred",
@@ -1064,6 +1036,34 @@
               "start": 26,
               "end": 32,
               "text": "MAJORS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "suzy",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 79,
+              "end": 83,
+              "text": "Suzy",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "miss-a-suzy",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 79,
+              "end": 83,
+              "text": "Suzy",
               "source": "title"
             }
           ]
@@ -1270,20 +1270,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "oh-my-girl",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 27,
-              "end": 31,
-              "text": "오마이걸",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-37598e798d5836fd",
           "state": "needs_review",
@@ -1307,6 +1293,20 @@
               "start": 32,
               "end": 34,
               "text": "미미",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "oh-my-girl",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 27,
+              "end": 31,
+              "text": "오마이걸",
               "source": "title"
             }
           ]
@@ -1360,20 +1360,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "oh-my-girl",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 42,
-              "end": 46,
-              "text": "오마이걸",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-37598e798d5836fd",
           "state": "needs_review",
@@ -1397,6 +1383,20 @@
               "start": 47,
               "end": 49,
               "text": "미미",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "oh-my-girl",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 42,
+              "end": 46,
+              "text": "오마이걸",
               "source": "title"
             }
           ]
@@ -1540,20 +1540,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "oh-my-girl",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 50,
-              "end": 54,
-              "text": "오마이걸",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-37598e798d5836fd",
           "state": "needs_review",
@@ -1589,6 +1575,20 @@
               "start": 55,
               "end": 57,
               "text": "미미",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "oh-my-girl",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 50,
+              "end": 54,
+              "text": "오마이걸",
               "source": "title"
             }
           ]
@@ -1726,6 +1726,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "person-55aca1823bded05b",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 14,
+              "end": 17,
+              "text": "Jin",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "kwon-jin-ah",
           "state": "needs_review",
@@ -1755,20 +1769,6 @@
               "start": 21,
               "end": 24,
               "text": "권진아",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-55aca1823bded05b",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 14,
-              "end": 17,
-              "text": "Jin",
               "source": "title"
             }
           ]
@@ -1962,6 +1962,20 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 12,
+              "end": 16,
+              "text": "KISS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "purple-kiss",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -1976,20 +1990,6 @@
               "start": 5,
               "end": 16,
               "text": "PURPLE KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 12,
-              "end": 16,
-              "text": "KISS",
               "source": "title"
             }
           ]
@@ -2049,25 +2049,11 @@
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 21,
-              "end": 24,
-              "text": "권은비",
-              "source": "title"
-            },
-            {
               "start": 9,
               "end": 20,
               "text": "KWON EUN BI",
               "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-eb73497ae0cc470f",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
+            },
             {
               "start": 21,
               "end": 24,
@@ -2083,15 +2069,29 @@
           "reason": "shared-name",
           "matches": [
             {
+              "start": 9,
+              "end": 20,
+              "text": "KWON EUN BI",
+              "source": "title"
+            },
+            {
               "start": 21,
               "end": 24,
               "text": "권은비",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-eb73497ae0cc470f",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
             {
-              "start": 9,
-              "end": 20,
-              "text": "KWON EUN BI",
+              "start": 21,
+              "end": 24,
+              "text": "권은비",
               "source": "title"
             }
           ]
@@ -2146,20 +2146,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "episode",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 21,
-              "end": 28,
-              "text": "Episode",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-0cc7ddcf6df9145a",
           "state": "inferred",
@@ -2169,6 +2155,20 @@
               "start": 10,
               "end": 12,
               "text": "승민",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "episode",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 21,
+              "end": 28,
+              "text": "Episode",
               "source": "title"
             }
           ]
@@ -2223,14 +2223,14 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-0cc7ddcf6df9145a",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistId": "girls-generation-taeyeon",
+          "state": "mention",
+          "reason": "original-artist-or-comparison",
           "matches": [
             {
-              "start": 10,
-              "end": 12,
-              "text": "승민",
+              "start": 51,
+              "end": 58,
+              "text": "TAEYEON",
               "source": "title"
             }
           ]
@@ -2251,14 +2251,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "girls-generation-taeyeon",
-          "state": "mention",
-          "reason": "original-artist-or-comparison",
+          "artistId": "person-0cc7ddcf6df9145a",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 51,
-              "end": 58,
-              "text": "TAEYEON",
+              "start": 10,
+              "end": 12,
+              "text": "승민",
               "source": "title"
             }
           ]
@@ -2376,10 +2376,10 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "miss-a-min",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "min",
+          "state": "needs_review",
+          "reason": "everyday-name",
           "matches": [
             {
               "start": 9,
@@ -2390,10 +2390,10 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "min",
-          "state": "needs_review",
-          "reason": "everyday-name",
+          "artistType": "person",
+          "artistId": "miss-a-min",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
               "start": 9,
@@ -2905,6 +2905,20 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 17,
+              "end": 21,
+              "text": "KISS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "purple-kiss",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -2919,20 +2933,6 @@
               "start": 10,
               "end": 21,
               "text": "PURPLE KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 17,
-              "end": 21,
-              "text": "KISS",
               "source": "title"
             }
           ]
@@ -3067,9 +3067,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-107bc4f5371ff8f7",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "person-e6e94b8b5bcbf3f1",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
               "start": 16,
@@ -3081,9 +3081,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-e6e94b8b5bcbf3f1",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "person-107bc4f5371ff8f7",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 16,
@@ -3147,9 +3147,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 25,
+              "start": 29,
               "end": 32,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -3159,15 +3159,15 @@
               "source": "title"
             },
             {
-              "start": 18,
-              "end": 23,
-              "text": "I-DLE",
+              "start": 25,
+              "end": 32,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 29,
-              "end": 32,
-              "text": "아이들",
+              "start": 18,
+              "end": 23,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -3237,63 +3237,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-cac40b695d7c9bce",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 24,
-              "end": 26,
-              "text": "유나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-4c1f370ecf67ad8a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 24,
-              "end": 26,
-              "text": "유나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "itzy-member-b14664ea78a4",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 24,
-              "end": 26,
-              "text": "유나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-14a857e226563c0c",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 24,
-              "end": 26,
-              "text": "유나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-3bfae019956d672e",
+          "artistId": "person-7e35929de859f8b1",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -3321,7 +3265,63 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-7e35929de859f8b1",
+          "artistId": "person-4c1f370ecf67ad8a",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 24,
+              "end": 26,
+              "text": "유나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-3bfae019956d672e",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 24,
+              "end": 26,
+              "text": "유나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-14a857e226563c0c",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 24,
+              "end": 26,
+              "text": "유나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "itzy-member-b14664ea78a4",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 24,
+              "end": 26,
+              "text": "유나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-cac40b695d7c9bce",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -3387,15 +3387,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 11,
-              "end": 14,
-              "text": "엔믹스",
-              "source": "title"
-            },
-            {
               "start": 5,
               "end": 10,
               "text": "NMIXX",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 14,
+              "text": "엔믹스",
               "source": "title"
             }
           ]
@@ -3800,20 +3800,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "episode",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 25,
-              "end": 32,
-              "text": "Episode",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-55aca1823bded05b",
           "state": "inferred",
@@ -3823,6 +3809,20 @@
               "start": 3,
               "end": 6,
               "text": "JIN",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "episode",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 25,
+              "end": 32,
+              "text": "Episode",
               "source": "title"
             }
           ]
@@ -4342,15 +4342,15 @@
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 7,
-              "end": 10,
-              "text": "아도라",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 5,
               "text": "ADORA",
+              "source": "title"
+            },
+            {
+              "start": 7,
+              "end": 10,
+              "text": "아도라",
               "source": "title"
             }
           ]
@@ -4506,21 +4506,35 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-a0260b2bdfc6f22a",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "weeekly-member-0a2f9dd400ad",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 64,
-              "end": 66,
-              "text": "사랑",
+              "start": 11,
+              "end": 13,
+              "text": "지한",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "person-e202f1ad30e8b48a",
+          "artistId": "weeekly-member-898ddc778d04",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 35,
+              "end": 38,
+              "text": "박소은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-a0260b2bdfc6f22a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4548,28 +4562,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "weeekly-member-0a2f9dd400ad",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "person-e202f1ad30e8b48a",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 11,
-              "end": 13,
-              "text": "지한",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "weeekly-member-898ddc778d04",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 35,
-              "end": 38,
-              "text": "박소은",
+              "start": 64,
+              "end": 66,
+              "text": "사랑",
               "source": "title"
             }
           ]
@@ -4629,15 +4629,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 3,
-              "text": "크랙시",
-              "source": "title"
-            },
-            {
               "start": 4,
               "end": 9,
               "text": "CRAXY",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 3,
+              "text": "크랙시",
               "source": "title"
             }
           ]
@@ -4692,6 +4692,26 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "craxy",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 4,
+              "end": 9,
+              "text": "CRAXY",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 3,
+              "text": "크랙시",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "wooah",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -4700,26 +4720,6 @@
               "start": 45,
               "end": 50,
               "text": "WOOAH",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "craxy",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 3,
-              "text": "크랙시",
-              "source": "title"
-            },
-            {
-              "start": 4,
-              "end": 9,
-              "text": "CRAXY",
               "source": "title"
             }
           ]
@@ -4809,15 +4809,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 3,
-              "text": "크랙시",
-              "source": "title"
-            },
-            {
               "start": 4,
               "end": 9,
               "text": "CRAXY",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 3,
+              "text": "크랙시",
               "source": "title"
             }
           ]
@@ -4872,64 +4872,22 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "person-cac40b695d7c9bce",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistType": "group",
+          "artistId": "gidle",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 31,
-              "end": 33,
-              "text": "유나",
+              "start": 56,
+              "end": 59,
+              "text": "아이들",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "person-4c1f370ecf67ad8a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 31,
-              "end": 33,
-              "text": "유나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "itzy-member-b14664ea78a4",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 31,
-              "end": 33,
-              "text": "유나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-14a857e226563c0c",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 31,
-              "end": 33,
-              "text": "유나",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-3bfae019956d672e",
+          "artistId": "person-7e35929de859f8b1",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4957,7 +4915,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-7e35929de859f8b1",
+          "artistId": "person-4c1f370ecf67ad8a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4970,15 +4928,57 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "gidle",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "person",
+          "artistId": "person-3bfae019956d672e",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 56,
-              "end": 59,
-              "text": "아이들",
+              "start": 31,
+              "end": 33,
+              "text": "유나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-14a857e226563c0c",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 31,
+              "end": 33,
+              "text": "유나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "itzy-member-b14664ea78a4",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 31,
+              "end": 33,
+              "text": "유나",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-cac40b695d7c9bce",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 31,
+              "end": 33,
+              "text": "유나",
               "source": "title"
             }
           ]
@@ -5135,15 +5135,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 11,
-              "end": 13,
-              "text": "라붐",
-              "source": "title"
-            },
-            {
               "start": 14,
               "end": 20,
               "text": "LABOUM",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 13,
+              "text": "라붐",
               "source": "title"
             }
           ]
@@ -5191,15 +5191,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 9,
-              "end": 11,
-              "text": "빌리",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 7,
               "text": "Billlie",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "text": "빌리",
               "source": "title"
             }
           ]
@@ -5323,20 +5323,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "oh-my-girl",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 48,
-              "end": 52,
-              "text": "오마이걸",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-37598e798d5836fd",
           "state": "needs_review",
@@ -5372,6 +5358,20 @@
               "start": 53,
               "end": 55,
               "text": "미미",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "oh-my-girl",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 48,
+              "end": 52,
+              "text": "오마이걸",
               "source": "title"
             }
           ]
@@ -5903,15 +5903,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 33,
-              "end": 35,
-              "text": "소연",
-              "source": "title"
-            },
-            {
               "start": 26,
               "end": 32,
               "text": "SOYEON",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 35,
+              "text": "소연",
               "source": "title"
             }
           ]
@@ -5923,15 +5923,35 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 26,
+              "end": 32,
+              "text": "SOYEON",
+              "source": "title"
+            },
+            {
               "start": 33,
               "end": 35,
               "text": "소연",
               "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gidle",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 17,
+              "end": 25,
+              "text": "(G)I-DLE",
+              "source": "title"
             },
             {
-              "start": 26,
-              "end": 32,
-              "text": "SOYEON",
+              "start": 20,
+              "end": 25,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -5960,26 +5980,6 @@
               "start": 33,
               "end": 35,
               "text": "소연",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "gidle",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 17,
-              "end": 25,
-              "text": "(G)I-DLE",
-              "source": "title"
-            },
-            {
-              "start": 20,
-              "end": 25,
-              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -6042,15 +6042,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 26,
-              "end": 32,
-              "text": "MINNIE",
-              "source": "title"
-            },
-            {
               "start": 33,
               "end": 35,
               "text": "민니",
+              "source": "title"
+            },
+            {
+              "start": 26,
+              "end": 32,
+              "text": "MINNIE",
               "source": "title"
             }
           ]
@@ -6062,15 +6062,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 26,
-              "end": 32,
-              "text": "MINNIE",
-              "source": "title"
-            },
-            {
               "start": 33,
               "end": 35,
               "text": "민니",
+              "source": "title"
+            },
+            {
+              "start": 26,
+              "end": 32,
+              "text": "MINNIE",
               "source": "title"
             }
           ]
@@ -6257,26 +6257,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "gidle",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 20,
-              "end": 25,
-              "text": "I-DLE",
-              "source": "title"
-            },
-            {
-              "start": 17,
-              "end": 25,
-              "text": "(G)I-DLE",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "gidle-member-99501869358a",
           "state": "inferred",
@@ -6286,6 +6266,26 @@
               "start": 33,
               "end": 35,
               "text": "슈화",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gidle",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 17,
+              "end": 25,
+              "text": "(G)I-DLE",
+              "source": "title"
+            },
+            {
+              "start": 20,
+              "end": 25,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -6342,8 +6342,8 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "gidle-yuqi",
+          "artistType": "group",
+          "artistId": "yuqi",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -6362,8 +6362,8 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "yuqi",
+          "artistType": "person",
+          "artistId": "gidle-yuqi",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -6724,20 +6724,6 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-380422f40cf8c964",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 16,
-              "end": 18,
-              "text": "솔지",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-5ee9cac67b459167",
           "state": "inferred",
           "reason": "unambiguous-title-name",
@@ -6746,6 +6732,20 @@
               "start": 12,
               "end": 14,
               "text": "노을",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-380422f40cf8c964",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 16,
+              "end": 18,
+              "text": "솔지",
               "source": "title"
             }
           ]
@@ -6923,6 +6923,20 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 16,
+              "end": 20,
+              "text": "KISS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "purple-kiss",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -6937,20 +6951,6 @@
               "start": 9,
               "end": 20,
               "text": "PURPLE KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 16,
-              "end": 20,
-              "text": "KISS",
               "source": "title"
             }
           ]
@@ -7006,20 +7006,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "nature",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 22,
-              "end": 28,
-              "text": "NATURE",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "craxy",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -7028,6 +7014,20 @@
               "start": 39,
               "end": 44,
               "text": "CRAXY",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "nature",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 22,
+              "end": 28,
+              "text": "NATURE",
               "source": "title"
             }
           ]
@@ -7311,9 +7311,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 12,
+              "start": 16,
               "end": 19,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -7323,15 +7323,15 @@
               "source": "title"
             },
             {
-              "start": 23,
-              "end": 28,
-              "text": "I-DLE",
+              "start": 12,
+              "end": 19,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 16,
-              "end": 19,
-              "text": "아이들",
+              "start": 23,
+              "end": 28,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -7405,9 +7405,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 10,
+              "start": 14,
               "end": 17,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -7417,15 +7417,15 @@
               "source": "title"
             },
             {
-              "start": 21,
-              "end": 26,
-              "text": "I-DLE",
+              "start": 10,
+              "end": 17,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 14,
-              "end": 17,
-              "text": "아이들",
+              "start": 21,
+              "end": 26,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -7500,9 +7500,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
+              "start": 4,
               "end": 7,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -7512,15 +7512,15 @@
               "source": "title"
             },
             {
-              "start": 11,
-              "end": 16,
-              "text": "I-DLE",
+              "start": 0,
+              "end": 7,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 4,
-              "end": 7,
-              "text": "아이들",
+              "start": 11,
+              "end": 16,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -7594,9 +7594,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 7,
+              "start": 11,
               "end": 14,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -7606,15 +7606,15 @@
               "source": "title"
             },
             {
-              "start": 18,
-              "end": 23,
-              "text": "I-DLE",
+              "start": 7,
+              "end": 14,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 11,
-              "end": 14,
-              "text": "아이들",
+              "start": 18,
+              "end": 23,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -7687,9 +7687,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
+              "start": 4,
               "end": 7,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -7699,15 +7699,15 @@
               "source": "title"
             },
             {
-              "start": 11,
-              "end": 16,
-              "text": "I-DLE",
+              "start": 0,
+              "end": 7,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 4,
-              "end": 7,
-              "text": "아이들",
+              "start": 11,
+              "end": 16,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -7766,9 +7766,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 24,
+              "start": 28,
               "end": 31,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -7778,15 +7778,15 @@
               "source": "title"
             },
             {
-              "start": 17,
-              "end": 22,
-              "text": "I-DLE",
+              "start": 24,
+              "end": 31,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 28,
-              "end": 31,
-              "text": "아이들",
+              "start": 17,
+              "end": 22,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -7915,12 +7915,6 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 9,
-              "end": 16,
-              "text": "WEEEKLY",
-              "source": "title"
-            },
-            {
               "start": 5,
               "end": 8,
               "text": "위클리",
@@ -7931,19 +7925,11 @@
               "end": 72,
               "text": "위클리",
               "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "iu",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
+            },
             {
-              "start": 39,
-              "end": 41,
-              "text": "IU",
+              "start": 9,
+              "end": 16,
+              "text": "WEEEKLY",
               "source": "title"
             }
           ]
@@ -7958,6 +7944,20 @@
               "start": 81,
               "end": 82,
               "text": "s",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "iu",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 39,
+              "end": 41,
+              "text": "IU",
               "source": "title"
             }
           ]
@@ -8204,21 +8204,21 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "mamamoo",
+          "artistType": "person",
+          "artistId": "mamamoo-solar",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 75,
-              "end": 82,
-              "text": "MAMAMOO",
+              "start": 0,
+              "end": 2,
+              "text": "솔라",
               "source": "title"
             },
             {
-              "start": 69,
-              "end": 72,
-              "text": "마마무",
+              "start": 4,
+              "end": 9,
+              "text": "Solar",
               "source": "title"
             }
           ]
@@ -8230,35 +8230,35 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 4,
-              "end": 9,
-              "text": "Solar",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 2,
               "text": "솔라",
+              "source": "title"
+            },
+            {
+              "start": 4,
+              "end": 9,
+              "text": "Solar",
               "source": "title"
             }
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "mamamoo-solar",
+          "artistType": "group",
+          "artistId": "mamamoo",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 4,
-              "end": 9,
-              "text": "Solar",
+              "start": 69,
+              "end": 72,
+              "text": "마마무",
               "source": "title"
             },
             {
-              "start": 0,
-              "end": 2,
-              "text": "솔라",
+              "start": 75,
+              "end": 82,
+              "text": "MAMAMOO",
               "source": "title"
             }
           ]
@@ -8317,34 +8317,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 77,
-              "end": 78,
-              "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "punch",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 17,
-              "end": 22,
-              "text": "Punch",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "rocket-punch",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -8359,6 +8331,20 @@
               "start": 5,
               "end": 9,
               "text": "로켓펀치",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 77,
+              "end": 78,
+              "text": "s",
               "source": "title"
             }
           ]
@@ -8379,6 +8365,20 @@
               "start": 63,
               "end": 66,
               "text": "치키타",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "punch",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 17,
+              "end": 22,
+              "text": "Punch",
               "source": "title"
             }
           ]
@@ -8605,9 +8605,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 33,
+              "start": 37,
               "end": 40,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -8617,15 +8617,15 @@
               "source": "title"
             },
             {
-              "start": 26,
-              "end": 31,
-              "text": "I-DLE",
+              "start": 33,
+              "end": 40,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 37,
-              "end": 40,
-              "text": "아이들",
+              "start": 26,
+              "end": 31,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -8809,6 +8809,46 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "mamamoo-solar",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "솔라",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 38,
+              "text": "Solar",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "solar",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "솔라",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 38,
+              "text": "Solar",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "mamamoo",
           "state": "inferred",
@@ -8824,46 +8864,6 @@
               "start": 40,
               "end": 47,
               "text": "MAMAMOO",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "solar",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 33,
-              "end": 38,
-              "text": "Solar",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 2,
-              "text": "솔라",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "mamamoo-solar",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 33,
-              "end": 38,
-              "text": "Solar",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 2,
-              "text": "솔라",
               "source": "title"
             }
           ]
@@ -8920,41 +8920,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "solar",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 5,
-              "end": 10,
-              "text": "Solar",
-              "source": "title"
-            },
-            {
-              "start": 11,
-              "end": 13,
-              "text": "솔라",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "mamamoo-solar",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 11,
+              "end": 13,
+              "text": "솔라",
+              "source": "title"
+            },
+            {
               "start": 5,
               "end": 10,
               "text": "Solar",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "solar",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
             {
               "start": 11,
               "end": 13,
               "text": "솔라",
+              "source": "title"
+            },
+            {
+              "start": 5,
+              "end": 10,
+              "text": "Solar",
               "source": "title"
             }
           ]
@@ -9032,71 +9032,29 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "gidle-yuqi",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 95,
-              "end": 97,
-              "text": "우기",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
-          "artistId": "yuqi",
+          "artistId": "miyeon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 95,
-              "end": 97,
-              "text": "우기",
+              "start": 89,
+              "end": 91,
+              "text": "미연",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "gidle-member-99501869358a",
+          "artistId": "gidle-miyeon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 98,
-              "end": 100,
-              "text": "슈화",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "gidle-soyeon",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 85,
-              "end": 88,
-              "text": "전소연",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "soyeon",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 85,
-              "end": 88,
-              "text": "전소연",
+              "start": 89,
+              "end": 91,
+              "text": "미연",
               "source": "title"
             }
           ]
@@ -9131,28 +9089,42 @@
         },
         {
           "artistType": "group",
-          "artistId": "miyeon",
+          "artistId": "yuqi",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 89,
-              "end": 91,
-              "text": "미연",
+              "start": 95,
+              "end": 97,
+              "text": "우기",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "gidle-miyeon",
+          "artistId": "gidle-yuqi",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 89,
-              "end": 91,
-              "text": "미연",
+              "start": 95,
+              "end": 97,
+              "text": "우기",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "gidle-member-99501869358a",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 98,
+              "end": 100,
+              "text": "슈화",
               "source": "title"
             }
           ]
@@ -9164,24 +9136,6 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 39,
-              "end": 46,
-              "text": "(여자)아이들",
-              "source": "title"
-            },
-            {
-              "start": 49,
-              "end": 57,
-              "text": "(G)I-DLE",
-              "source": "title"
-            },
-            {
-              "start": 52,
-              "end": 57,
-              "text": "I-DLE",
-              "source": "title"
-            },
-            {
               "start": 22,
               "end": 25,
               "text": "아이들",
@@ -9191,6 +9145,52 @@
               "start": 43,
               "end": 46,
               "text": "아이들",
+              "source": "title"
+            },
+            {
+              "start": 49,
+              "end": 57,
+              "text": "(G)I-DLE",
+              "source": "title"
+            },
+            {
+              "start": 39,
+              "end": 46,
+              "text": "(여자)아이들",
+              "source": "title"
+            },
+            {
+              "start": 52,
+              "end": 57,
+              "text": "I-DLE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "gidle-soyeon",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 85,
+              "end": 88,
+              "text": "전소연",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "soyeon",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 85,
+              "end": 88,
+              "text": "전소연",
               "source": "title"
             }
           ]
@@ -9245,20 +9245,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "gg-d9c8a6f16468991b",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 23,
-              "end": 29,
-              "text": "브레이브걸스",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "3piece",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -9267,6 +9253,20 @@
               "start": 3,
               "end": 7,
               "text": "쓰리피스",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-d9c8a6f16468991b",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 23,
+              "end": 29,
+              "text": "브레이브걸스",
               "source": "title"
             }
           ]
@@ -9405,15 +9405,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 11,
-              "end": 13,
-              "text": "라붐",
-              "source": "title"
-            },
-            {
               "start": 14,
               "end": 20,
               "text": "LABOUM",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 13,
+              "text": "라붐",
               "source": "title"
             }
           ]
@@ -9461,15 +9461,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 9,
-              "end": 11,
-              "text": "빌리",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 7,
               "text": "Billlie",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "text": "빌리",
               "source": "title"
             }
           ]
@@ -9524,6 +9524,26 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "billlie",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 7,
+              "text": "Billlie",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "text": "빌리",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "billlie-tsuki",
           "state": "inferred",
@@ -9533,26 +9553,6 @@
               "start": 64,
               "end": 69,
               "text": "TSUKI",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "billlie",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 9,
-              "end": 11,
-              "text": "빌리",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 7,
-              "text": "Billlie",
               "source": "title"
             }
           ]
@@ -9611,15 +9611,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 9,
-              "end": 11,
-              "text": "빌리",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 7,
               "text": "Billlie",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "text": "빌리",
               "source": "title"
             }
           ]
@@ -9675,41 +9675,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "solar",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 10,
-              "end": 15,
-              "text": "Solar",
-              "source": "title"
-            },
-            {
-              "start": 16,
-              "end": 18,
-              "text": "솔라",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "mamamoo-solar",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 16,
+              "end": 18,
+              "text": "솔라",
+              "source": "title"
+            },
+            {
               "start": 10,
               "end": 15,
               "text": "Solar",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "solar",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
             {
               "start": 16,
               "end": 18,
               "text": "솔라",
+              "source": "title"
+            },
+            {
+              "start": 10,
+              "end": 15,
+              "text": "Solar",
               "source": "title"
             }
           ]
@@ -9795,14 +9795,34 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "taeyeon",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistId": "bugaboo",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 61,
-              "end": 63,
-              "text": "태연",
+              "start": 0,
+              "end": 7,
+              "text": "bugAboo",
+              "source": "title"
+            },
+            {
+              "start": 8,
+              "end": 11,
+              "text": "버가부",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-6727d331e72e79f0",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 15,
+              "end": 17,
+              "text": "초연",
               "source": "title"
             }
           ]
@@ -9823,34 +9843,14 @@
         },
         {
           "artistType": "group",
-          "artistId": "bugaboo",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "taeyeon",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
-              "start": 8,
-              "end": 11,
-              "text": "버가부",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 7,
-              "text": "bugAboo",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-6727d331e72e79f0",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 15,
-              "end": 17,
-              "text": "초연",
+              "start": 61,
+              "end": 63,
+              "text": "태연",
               "source": "title"
             }
           ]
@@ -9898,15 +9898,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 9,
-              "end": 11,
-              "text": "빌리",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 7,
               "text": "Billlie",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "text": "빌리",
               "source": "title"
             }
           ]
@@ -9959,6 +9959,26 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "billlie",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 7,
+              "text": "Billlie",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 11,
+              "text": "빌리",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "episode",
           "state": "needs_review",
           "reason": "everyday-name",
@@ -9967,26 +9987,6 @@
               "start": 20,
               "end": 27,
               "text": "Episode",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "billlie",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 9,
-              "end": 11,
-              "text": "빌리",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 7,
-              "text": "Billlie",
               "source": "title"
             }
           ]
@@ -10044,15 +10044,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 7,
-              "end": 10,
-              "text": "크랙시",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 5,
               "text": "CRAXY",
+              "source": "title"
+            },
+            {
+              "start": 7,
+              "end": 10,
+              "text": "크랙시",
               "source": "title"
             }
           ]
@@ -10110,15 +10110,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 7,
-              "end": 10,
-              "text": "크랙시",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 5,
               "text": "CRAXY",
+              "source": "title"
+            },
+            {
+              "start": 7,
+              "end": 10,
+              "text": "크랙시",
               "source": "title"
             }
           ]
@@ -10171,6 +10171,26 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "craxy",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 5,
+              "text": "CRAXY",
+              "source": "title"
+            },
+            {
+              "start": 7,
+              "end": 10,
+              "text": "크랙시",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "episode",
           "state": "needs_review",
           "reason": "everyday-name",
@@ -10179,26 +10199,6 @@
               "start": 19,
               "end": 26,
               "text": "Episode",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "craxy",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 7,
-              "end": 10,
-              "text": "크랙시",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 5,
-              "text": "CRAXY",
               "source": "title"
             }
           ]
@@ -10379,9 +10379,9 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
+              "start": 4,
               "end": 7,
-              "text": "(여자)아이들",
+              "text": "아이들",
               "source": "title"
             },
             {
@@ -10391,15 +10391,15 @@
               "source": "title"
             },
             {
-              "start": 27,
-              "end": 32,
-              "text": "I-DLE",
+              "start": 0,
+              "end": 7,
+              "text": "(여자)아이들",
               "source": "title"
             },
             {
-              "start": 4,
-              "end": 7,
-              "text": "아이들",
+              "start": 27,
+              "end": 32,
+              "text": "I-DLE",
               "source": "title"
             }
           ]
@@ -10454,20 +10454,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "secret",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 5,
-              "end": 11,
-              "text": "SECRET",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "secret-number",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -10482,6 +10468,20 @@
               "start": 19,
               "end": 24,
               "text": "시크릿넘버",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "secret",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 5,
+              "end": 11,
+              "text": "SECRET",
               "source": "title"
             }
           ]
@@ -10544,15 +10544,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 23,
-              "end": 31,
-              "text": "SULLYOON",
-              "source": "title"
-            },
-            {
               "start": 32,
               "end": 34,
               "text": "설윤",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 31,
+              "text": "SULLYOON",
               "source": "title"
             }
           ]
@@ -10628,15 +10628,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 23,
-              "end": 29,
-              "text": "HAEWON",
-              "source": "title"
-            },
-            {
               "start": 30,
               "end": 32,
               "text": "해원",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 29,
+              "text": "HAEWON",
               "source": "title"
             }
           ]
@@ -10796,15 +10796,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 23,
-              "end": 29,
-              "text": "KYUJIN",
-              "source": "title"
-            },
-            {
               "start": 30,
               "end": 32,
               "text": "규진",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 29,
+              "text": "KYUJIN",
               "source": "title"
             }
           ]
@@ -10875,7 +10875,7 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-20a90019d88c2eb1",
+          "artistId": "person-765a82e4db18a01c",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -10903,7 +10903,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-765a82e4db18a01c",
+          "artistId": "person-20a90019d88c2eb1",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -10995,34 +10995,20 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-922af2015e8a4066",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 29,
-              "end": 31,
-              "text": "지우",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "hearts2hearts-jiwoo",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
             {
-              "start": 29,
-              "end": 31,
-              "text": "지우",
-              "source": "title"
-            },
-            {
               "start": 23,
               "end": 28,
               "text": "JIWOO",
+              "source": "title"
+            },
+            {
+              "start": 29,
+              "end": 31,
+              "text": "지우",
               "source": "title"
             }
           ]
@@ -11034,15 +11020,29 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 23,
+              "end": 28,
+              "text": "JIWOO",
+              "source": "title"
+            },
+            {
               "start": 29,
               "end": 31,
               "text": "지우",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "nmixx",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
             {
-              "start": 23,
-              "end": 28,
-              "text": "JIWOO",
+              "start": 17,
+              "end": 22,
+              "text": "NMIXX",
               "source": "title"
             }
           ]
@@ -11076,15 +11076,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "nmixx",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "person",
+          "artistId": "person-922af2015e8a4066",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 17,
-              "end": 22,
-              "text": "NMIXX",
+              "start": 29,
+              "end": 31,
+              "text": "지우",
               "source": "title"
             }
           ]
@@ -11146,15 +11146,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 28,
-              "end": 30,
-              "text": "릴리",
-              "source": "title"
-            },
-            {
               "start": 23,
               "end": 27,
               "text": "LILY",
+              "source": "title"
+            },
+            {
+              "start": 28,
+              "end": 30,
+              "text": "릴리",
               "source": "title"
             }
           ]
@@ -11587,8 +11587,36 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "rose",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 27,
+              "end": 29,
+              "text": "로제",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
-          "artistId": "bp-jennie",
+          "artistId": "bp-rose",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 27,
+              "end": 29,
+              "text": "로제",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "jennie",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -11601,10 +11629,10 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "jennie",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "person",
+          "artistId": "person-b2cb44ebb8cd28b7",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
               "start": 23,
@@ -11630,6 +11658,20 @@
         },
         {
           "artistType": "person",
+          "artistId": "bp-jennie",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 23,
+              "end": 25,
+              "text": "제니",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-6ec59eddfafab2fd",
           "state": "needs_review",
           "reason": "shared-name",
@@ -11638,48 +11680,6 @@
               "start": 23,
               "end": 25,
               "text": "제니",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-b2cb44ebb8cd28b7",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 23,
-              "end": 25,
-              "text": "제니",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "rose",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 27,
-              "end": 29,
-              "text": "로제",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "bp-rose",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 27,
-              "end": 29,
-              "text": "로제",
               "source": "title"
             }
           ]
@@ -11736,8 +11736,8 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "tiffany-young",
+          "artistType": "person",
+          "artistId": "girls-generation-tiffany-young",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -11756,8 +11756,8 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "girls-generation-tiffany-young",
+          "artistType": "group",
+          "artistId": "tiffany-young",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -11852,30 +11852,10 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "skyle",
+          "artistType": "person",
+          "artistId": "person-765a82e4db18a01c",
           "state": "inferred",
           "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 5,
-              "text": "SKYLE",
-              "source": "title"
-            },
-            {
-              "start": 16,
-              "end": 20,
-              "text": "스카이리",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-20a90019d88c2eb1",
-          "state": "needs_review",
-          "reason": "shared-name",
           "matches": [
             {
               "start": 30,
@@ -11901,9 +11881,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-765a82e4db18a01c",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "person-20a90019d88c2eb1",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
               "start": 30,
@@ -11923,6 +11903,26 @@
               "start": 30,
               "end": 32,
               "text": "지니",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "skyle",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 5,
+              "text": "SKYLE",
+              "source": "title"
+            },
+            {
+              "start": 16,
+              "end": 20,
+              "text": "스카이리",
               "source": "title"
             }
           ]
@@ -11966,16 +11966,24 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 72,
+              "end": 73,
+              "text": "s",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "weeekly",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
-            {
-              "start": 9,
-              "end": 16,
-              "text": "WEEEKLY",
-              "source": "title"
-            },
             {
               "start": 5,
               "end": 8,
@@ -11987,19 +11995,11 @@
               "end": 54,
               "text": "위클리",
               "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
+            },
             {
-              "start": 72,
-              "end": 73,
-              "text": "s",
+              "start": 9,
+              "end": 16,
+              "text": "WEEEKLY",
               "source": "title"
             }
           ]
@@ -12116,6 +12116,20 @@
       "appearanceLinks": [
         {
           "artistType": "person",
+          "artistId": "babymonster-member-5d0635122ece",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 53,
+              "end": 61,
+              "text": "CHIQUITA",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-c2d4b96fb638486a",
           "state": "needs_review",
           "reason": "shared-name",
@@ -12166,20 +12180,6 @@
               "start": 27,
               "end": 31,
               "text": "로켓펀치",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "babymonster-member-5d0635122ece",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 53,
-              "end": 61,
-              "text": "CHIQUITA",
               "source": "title"
             }
           ]
@@ -12234,41 +12234,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "solar",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 9,
-              "end": 14,
-              "text": "Solar",
-              "source": "title"
-            },
-            {
-              "start": 15,
-              "end": 17,
-              "text": "솔라",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "mamamoo-solar",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 15,
+              "end": 17,
+              "text": "솔라",
+              "source": "title"
+            },
+            {
               "start": 9,
               "end": 14,
               "text": "Solar",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "solar",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
             {
               "start": 15,
               "end": 17,
               "text": "솔라",
+              "source": "title"
+            },
+            {
+              "start": 9,
+              "end": 14,
+              "text": "Solar",
               "source": "title"
             }
           ]
@@ -12597,20 +12597,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "punch",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 12,
-              "end": 17,
-              "text": "Punch",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "rocket-punch",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -12625,6 +12611,20 @@
               "start": 0,
               "end": 4,
               "text": "로켓펀치",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "punch",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 12,
+              "end": 17,
+              "text": "Punch",
               "source": "title"
             }
           ]
@@ -12678,20 +12678,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "punch",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 12,
-              "end": 17,
-              "text": "Punch",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "rocket-punch",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -12706,6 +12692,20 @@
               "start": 0,
               "end": 4,
               "text": "로켓펀치",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "punch",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 12,
+              "end": 17,
+              "text": "Punch",
               "source": "title"
             }
           ]
@@ -12759,20 +12759,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "punch",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 12,
-              "end": 17,
-              "text": "Punch",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "rocket-punch",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -12787,6 +12773,20 @@
               "start": 0,
               "end": 4,
               "text": "로켓펀치",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "punch",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 12,
+              "end": 17,
+              "text": "Punch",
               "source": "title"
             }
           ]
@@ -12842,6 +12842,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "tw-dahyun",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 49,
+              "end": 55,
+              "text": "DAHYUN",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "rocket-punch",
           "state": "inferred",
@@ -12857,20 +12871,6 @@
               "start": 0,
               "end": 4,
               "text": "로켓펀치",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "tw-dahyun",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 49,
-              "end": 55,
-              "text": "DAHYUN",
               "source": "title"
             }
           ]
@@ -12954,6 +12954,26 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "bugaboo",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 7,
+              "text": "bugAboo",
+              "source": "title"
+            },
+            {
+              "start": 8,
+              "end": 11,
+              "text": "버가부",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "person-a15644dd7969fec5",
           "state": "inferred",
@@ -12963,40 +12983,6 @@
               "start": 64,
               "end": 67,
               "text": "백예린",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "bugaboo",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 8,
-              "end": 11,
-              "text": "버가부",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 7,
-              "text": "bugAboo",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-6aa5bec617d891a9",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 15,
-              "end": 17,
-              "text": "지인",
               "source": "title"
             }
           ]
@@ -13020,6 +13006,20 @@
           "artistId": "person-718996b8171cebba",
           "state": "needs_review",
           "reason": "shared-name",
+          "matches": [
+            {
+              "start": 15,
+              "end": 17,
+              "text": "지인",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-6aa5bec617d891a9",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 15,
@@ -13135,20 +13135,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "punch",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 7,
-              "end": 12,
-              "text": "Punch",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "episode",
           "state": "needs_review",
           "reason": "everyday-name",
@@ -13168,15 +13154,29 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 14,
+              "end": 18,
+              "text": "로켓펀치",
+              "source": "title"
+            },
+            {
               "start": 0,
               "end": 12,
               "text": "Rocket Punch",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "punch",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
             {
-              "start": 14,
-              "end": 18,
-              "text": "로켓펀치",
+              "start": 7,
+              "end": 12,
+              "text": "Punch",
               "source": "title"
             }
           ]
@@ -13237,15 +13237,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 12,
-              "text": "Rocket Punch",
-              "source": "title"
-            },
-            {
               "start": 14,
               "end": 18,
               "text": "로켓펀치",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 12,
+              "text": "Rocket Punch",
               "source": "title"
             }
           ]
@@ -13331,12 +13331,6 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 33,
-              "end": 40,
-              "text": "Weeekly",
-              "source": "title"
-            },
-            {
               "start": 11,
               "end": 14,
               "text": "위클리",
@@ -13346,6 +13340,12 @@
               "start": 28,
               "end": 31,
               "text": "위클리",
+              "source": "title"
+            },
+            {
+              "start": 33,
+              "end": 40,
+              "text": "Weeekly",
               "source": "title"
             }
           ]
@@ -13446,7 +13446,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-53ee2593aa290b5e",
+          "artistId": "person-063170759f7d7110",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -13460,7 +13460,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-063170759f7d7110",
+          "artistId": "person-53ee2593aa290b5e",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -13542,7 +13542,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-53ee2593aa290b5e",
+          "artistId": "person-063170759f7d7110",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -13556,7 +13556,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-063170759f7d7110",
+          "artistId": "person-53ee2593aa290b5e",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -13611,15 +13611,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 6,
-              "end": 19,
-              "text": "Cherry Bullet",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "체리블렛",
+              "source": "title"
+            },
+            {
+              "start": 6,
+              "end": 19,
+              "text": "Cherry Bullet",
               "source": "title"
             }
           ]
@@ -13806,20 +13806,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "person-57790a5de504d70c",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 25,
-              "end": 27,
-              "text": "지애",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "lovelyz",
           "state": "inferred",
@@ -13829,6 +13815,20 @@
               "start": 20,
               "end": 24,
               "text": "러블리즈",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-57790a5de504d70c",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 25,
+              "end": 27,
+              "text": "지애",
               "source": "title"
             }
           ]
@@ -13914,7 +13914,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-53ee2593aa290b5e",
+          "artistId": "person-063170759f7d7110",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -13928,7 +13928,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-063170759f7d7110",
+          "artistId": "person-53ee2593aa290b5e",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -13984,15 +13984,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 25,
-              "end": 32,
-              "text": "Weeekly",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 3,
               "text": "위클리",
+              "source": "title"
+            },
+            {
+              "start": 25,
+              "end": 32,
+              "text": "Weeekly",
               "source": "title"
             }
           ]
@@ -14053,15 +14053,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 28,
-              "end": 41,
-              "text": "Cherry Bullet",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "체리블렛",
+              "source": "title"
+            },
+            {
+              "start": 28,
+              "end": 41,
+              "text": "Cherry Bullet",
               "source": "title"
             }
           ]
@@ -14174,15 +14174,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 1,
-              "end": 5,
-              "text": "스테이씨",
-              "source": "title"
-            },
-            {
               "start": 25,
               "end": 30,
               "text": "STAYC",
+              "source": "title"
+            },
+            {
+              "start": 1,
+              "end": 5,
+              "text": "스테이씨",
               "source": "title"
             }
           ]
@@ -14239,41 +14239,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "taeyeon",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 22,
-              "end": 24,
-              "text": "태연",
-              "source": "title"
-            },
-            {
-              "start": 14,
-              "end": 21,
-              "text": "TAEYEON",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "girls-generation-taeyeon",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
             {
+              "start": 14,
+              "end": 21,
+              "text": "TAEYEON",
+              "source": "title"
+            },
+            {
               "start": 22,
               "end": 24,
               "text": "태연",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "taeyeon",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
             {
               "start": 14,
               "end": 21,
               "text": "TAEYEON",
+              "source": "title"
+            },
+            {
+              "start": 22,
+              "end": 24,
+              "text": "태연",
               "source": "title"
             }
           ]
@@ -14397,15 +14397,15 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "punch",
-          "state": "needs_review",
-          "reason": "everyday-name",
+          "artistType": "person",
+          "artistId": "babymonster-member-5d0635122ece",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 12,
-              "end": 17,
-              "text": "Punch",
+              "start": 21,
+              "end": 29,
+              "text": "CHIQUITA",
               "source": "title"
             }
           ]
@@ -14431,15 +14431,15 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "babymonster-member-5d0635122ece",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "punch",
+          "state": "needs_review",
+          "reason": "everyday-name",
           "matches": [
             {
-              "start": 21,
-              "end": 29,
-              "text": "CHIQUITA",
+              "start": 12,
+              "end": 17,
+              "text": "Punch",
               "source": "title"
             }
           ]
@@ -14507,6 +14507,48 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "person-7da9645dbbe91d89",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "예슬",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-4e9da9f550e17fe4",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "예슬",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-60558b40e96dfdcf",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "예슬",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "floria",
           "state": "inferred",
@@ -14536,20 +14578,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-e202f1ad30e8b48a",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 12,
-              "end": 14,
-              "text": "사랑",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-740b582fc9cc1cf0",
           "state": "needs_review",
           "reason": "shared-name",
@@ -14564,42 +14592,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-4e9da9f550e17fe4",
+          "artistId": "person-e202f1ad30e8b48a",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
             {
-              "start": 0,
-              "end": 2,
-              "text": "예슬",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-7da9645dbbe91d89",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 2,
-              "text": "예슬",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-60558b40e96dfdcf",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 0,
-              "end": 2,
-              "text": "예슬",
+              "start": 12,
+              "end": 14,
+              "text": "사랑",
               "source": "title"
             }
           ]
@@ -14647,15 +14647,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 24,
-              "end": 28,
-              "text": "스테이씨",
-              "source": "title"
-            },
-            {
               "start": 29,
               "end": 34,
               "text": "STAYC",
+              "source": "title"
+            },
+            {
+              "start": 24,
+              "end": 28,
+              "text": "스테이씨",
               "source": "title"
             }
           ]
@@ -14780,15 +14780,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 4,
-              "text": "스테이씨",
-              "source": "title"
-            },
-            {
               "start": 21,
               "end": 26,
               "text": "STAYC",
+              "source": "title"
+            },
+            {
+              "start": 0,
+              "end": 4,
+              "text": "스테이씨",
               "source": "title"
             }
           ]
@@ -14904,20 +14904,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "punch",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 35,
-              "end": 40,
-              "text": "Punch",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "rocket-punch",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -14932,6 +14918,20 @@
               "start": 0,
               "end": 4,
               "text": "로켓펀치",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "punch",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 35,
+              "end": 40,
+              "text": "Punch",
               "source": "title"
             }
           ]
@@ -15127,15 +15127,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 6,
-              "end": 19,
-              "text": "Cherry Bullet",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "체리블렛",
+              "source": "title"
+            },
+            {
+              "start": 6,
+              "end": 19,
+              "text": "Cherry Bullet",
               "source": "title"
             }
           ]
@@ -15259,8 +15259,8 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "girls-generation-hyo",
+          "artistType": "group",
+          "artistId": "hyo",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
@@ -15273,8 +15273,8 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "hyo",
+          "artistType": "person",
+          "artistId": "girls-generation-hyo",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
@@ -15365,20 +15365,6 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-f2b3b1f9c8c1a08a",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 33,
-              "end": 35,
-              "text": "봄이",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "loona",
           "state": "inferred",
@@ -15388,6 +15374,20 @@
               "start": 24,
               "end": 30,
               "text": "이달의 소녀",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-f2b3b1f9c8c1a08a",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 33,
+              "end": 35,
+              "text": "봄이",
               "source": "title"
             }
           ]
@@ -15435,15 +15435,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 6,
-              "end": 19,
-              "text": "Cherry Bullet",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "체리블렛",
+              "source": "title"
+            },
+            {
+              "start": 6,
+              "end": 19,
+              "text": "Cherry Bullet",
               "source": "title"
             }
           ]
@@ -15505,15 +15505,15 @@
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 11,
-              "end": 13,
-              "text": "소유",
-              "source": "title"
-            },
-            {
               "start": 5,
               "end": 10,
               "text": "SOYOU",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 13,
+              "text": "소유",
               "source": "title"
             }
           ]
@@ -15525,15 +15525,15 @@
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 11,
-              "end": 13,
-              "text": "소유",
-              "source": "title"
-            },
-            {
               "start": 5,
               "end": 10,
               "text": "SOYOU",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 13,
+              "text": "소유",
               "source": "title"
             }
           ]
@@ -15589,8 +15589,8 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "lunedi",
+          "artistType": "person",
+          "artistId": "weeekly-lunedi",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
@@ -15603,8 +15603,8 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "weeekly-lunedi",
+          "artistType": "group",
+          "artistId": "lunedi",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [

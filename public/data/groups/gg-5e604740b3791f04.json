@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T13:48:04.611310Z",
+  "updatedAt": "2026-12-01T15:51:28.101917Z",
   "items": [
     {
       "id": "youtube__hsASRHR--Mw",
@@ -117,20 +117,6 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-5035c2dc85c0c21e",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 8,
-              "end": 9,
-              "text": "수",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-ad935aaa23b4d453",
           "state": "inferred",
           "reason": "unambiguous-title-name",
@@ -139,6 +125,20 @@
               "start": 0,
               "end": 2,
               "text": "우린",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-5035c2dc85c0c21e",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 8,
+              "end": 9,
+              "text": "수",
               "source": "title"
             }
           ]
@@ -437,21 +437,15 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "owis",
+          "artistType": "person",
+          "artistId": "person-ad935aaa23b4d453",
           "state": "inferred",
-          "reason": "group-or-channel-context",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 54,
-              "end": 58,
-              "text": "OWIS",
-              "source": "title"
-            },
-            {
-              "start": 60,
-              "end": 63,
-              "text": "오위스",
+              "start": 3,
+              "end": 5,
+              "text": "우린",
               "source": "title"
             }
           ]
@@ -471,15 +465,21 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-ad935aaa23b4d453",
+          "artistType": "group",
+          "artistId": "owis",
           "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 3,
-              "end": 5,
-              "text": "우린",
+              "start": 54,
+              "end": 58,
+              "text": "OWIS",
+              "source": "title"
+            },
+            {
+              "start": 60,
+              "end": 63,
+              "text": "오위스",
               "source": "title"
             }
           ]
