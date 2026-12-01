@@ -49,20 +49,6 @@
         },
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 1,
-              "end": 8,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "izna",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -71,6 +57,20 @@
               "start": 34,
               "end": 38,
               "text": "izna",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 1,
+              "end": 8,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -106,7 +106,6 @@
       "title": "#KIIRAS #링링 독개구리라이팅 성공",
       "publishedAt": "2026-12-01T11:00:13Z",
       "groupIds": [
-        "kiiras",
         "unchild"
       ],
       "memberIds": [
@@ -127,25 +126,11 @@
       "thumbnail": "https://i.ytimg.com/vi/MwjofgkX3Zw/hqdefault.jpg",
       "durationLabel": "23s",
       "memberTagging": {
-        "policy": "title-only-v1",
+        "policy": "title-context-v2",
         "source": "unclassified",
         "appearanceVerified": false
       },
       "appearanceLinks": [
-        {
-          "artistType": "group",
-          "artistId": "kiiras",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 1,
-              "end": 7,
-              "text": "KIIRAS",
-              "source": "title"
-            }
-          ]
-        },
         {
           "artistType": "person",
           "artistId": "person-64c3dad6097bcfbe",
@@ -159,13 +144,21 @@
               "source": "title"
             }
           ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiiras",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 1,
+              "end": 7,
+              "text": "KIIRAS",
+              "source": "title"
+            }
+          ]
         }
-      ],
-      "careerGroupIds": [
-        "kiiras"
-      ],
-      "displayCareerGroupIds": [
-        "kiiras"
       ],
       "externalId": "MwjofgkX3Zw",
       "sourceUrl": "https://www.youtube.com/watch?v=MwjofgkX3Zw",
@@ -181,7 +174,13 @@
       "teaserType": "",
       "contentLength": "short",
       "hierarchyVersion": 2,
-      "musicBroadcast": false
+      "musicBroadcast": false,
+      "careerGroupIds": [
+        "kiiras"
+      ],
+      "displayCareerGroupIds": [
+        "kiiras"
+      ]
     },
     {
       "id": "youtube__MF_KAkwylmw",
@@ -191,6 +190,7 @@
       "title": "#izna #코코 독개구리라이팅 성공",
       "publishedAt": "2026-12-01T07:00:21Z",
       "groupIds": [
+        "izna",
         "unchild"
       ],
       "memberIds": [
@@ -217,6 +217,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "izna",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 1,
+              "end": 5,
+              "text": "izna",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "person-6c4d44181ac46756",
           "state": "inferred",
@@ -240,20 +254,6 @@
               "start": 7,
               "end": 9,
               "text": "코코",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "izna",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 1,
-              "end": 5,
-              "text": "izna",
               "source": "title"
             }
           ]
@@ -289,7 +289,8 @@
       "title": "#UNCHILD #EVON 님과 장난 섞인 𝒑𝒐𝒔𝒆 ₊˚⊹♡ @official_unchild  #KIIRAS #OVER_U #KIIRAS_OVER_U",
       "publishedAt": "2026-12-01T06:00:07Z",
       "groupIds": [
-        "kiiras"
+        "kiiras",
+        "unchild"
       ],
       "memberIds": [
         "unchild-evon"
@@ -315,6 +316,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 1,
+              "end": 8,
+              "text": "UNCHILD",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "unchild-evon",
           "state": "inferred",
@@ -324,20 +339,6 @@
               "start": 10,
               "end": 14,
               "text": "EVON",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "unchild",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 1,
-              "end": 8,
-              "text": "UNCHILD",
               "source": "title"
             }
           ]
