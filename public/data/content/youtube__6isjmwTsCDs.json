@@ -48,20 +48,6 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "izone",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 23,
-          "text": "IZ*ONE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "secret",
       "state": "needs_review",
       "reason": "everyday-name",
@@ -76,14 +62,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "swan",
+      "artistId": "izone",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 70,
-          "end": 74,
-          "text": "Swan",
+          "start": 17,
+          "end": 23,
+          "text": "IZ*ONE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-e1af7225bc25a779",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 36,
+          "end": 42,
+          "text": "야부키 나코",
           "source": "title"
         }
       ]
@@ -103,15 +103,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-e1af7225bc25a779",
+      "artistType": "group",
+      "artistId": "swan",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 36,
-          "end": 42,
-          "text": "야부키 나코",
+          "start": 70,
+          "end": 74,
+          "text": "Swan",
           "source": "title"
         }
       ]
