@@ -7,6 +7,7 @@
   "description": "@IVEstarship",
   "publishedAt": "2026-10-30T14:47:40Z",
   "groupIds": [
+    "ive",
     "yves"
   ],
   "memberIds": [
@@ -37,13 +38,27 @@
   },
   "memberTagging": {
     "policy": "title-context-v2",
-    "source": "unclassified",
+    "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "yves",
+      "artistId": "ive",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 36,
+          "end": 39,
+          "text": "IVE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "loona-yves",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -56,8 +71,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "loona-yves",
+      "artistType": "group",
+      "artistId": "yves",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -79,20 +94,6 @@
           "start": 24,
           "end": 30,
           "text": "LEESEO",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "ive",
-      "state": "mention",
-      "reason": "official-owner-reference",
-      "matches": [
-        {
-          "start": 36,
-          "end": 39,
-          "text": "IVE",
           "source": "title"
         }
       ]

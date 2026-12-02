@@ -43,7 +43,35 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "jia",
+      "artistId": "episode",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 50,
+          "end": 57,
+          "text": "Episode",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "tuide-jia",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 13,
+          "end": 15,
+          "text": "지아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "miss-a-jia",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -70,8 +98,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "tuide-jia",
+      "artistType": "group",
+      "artistId": "jia",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -107,34 +135,6 @@
           "start": 13,
           "end": 15,
           "text": "지아",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "miss-a-jia",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 13,
-          "end": 15,
-          "text": "지아",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "episode",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 50,
-          "end": 57,
-          "text": "Episode",
           "source": "title"
         }
       ]
