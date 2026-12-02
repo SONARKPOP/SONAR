@@ -196,8 +196,7 @@
       "title": "#UNCHILD #박예은 님의 오늘이 사랑으로 남길 🏹💘😘 #izna #KOKO",
       "publishedAt": "2026-12-01T11:00:20Z",
       "groupIds": [
-        "izna",
-        "unchild"
+        "izna"
       ],
       "memberIds": [
         "unchild-yeeun"
@@ -224,20 +223,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 1,
-              "end": 8,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "izna",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -260,6 +245,20 @@
               "start": 10,
               "end": 13,
               "text": "박예은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 1,
+              "end": 8,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]

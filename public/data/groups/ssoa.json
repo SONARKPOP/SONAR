@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T12:26:29.900663Z",
+  "updatedAt": "2026-12-02T12:40:25.018681Z",
   "items": [
     {
       "id": "youtube__o89YcKhvjVs",
@@ -179,21 +179,7 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-b085c85dbb862ce6",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 2,
-              "end": 4,
-              "text": "하루",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-dfc8c250fa8ac988",
+          "artistId": "person-a380d0436e0914d6",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -221,9 +207,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-0605b9a5570b7f5d",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "person-dfc8c250fa8ac988",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
               "start": 2,
@@ -235,9 +221,23 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-a380d0436e0914d6",
+          "artistId": "person-b085c85dbb862ce6",
           "state": "needs_review",
           "reason": "shared-name",
+          "matches": [
+            {
+              "start": 2,
+              "end": 4,
+              "text": "하루",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-0605b9a5570b7f5d",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 2,
@@ -798,15 +798,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 35,
-              "end": 38,
-              "text": "에스파",
-              "source": "title"
-            },
-            {
               "start": 7,
               "end": 12,
               "text": "aespa",
+              "source": "title"
+            },
+            {
+              "start": 35,
+              "end": 38,
+              "text": "에스파",
               "source": "title"
             }
           ]
@@ -988,15 +988,15 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 30,
-              "end": 33,
-              "text": "오위스",
-              "source": "title"
-            },
-            {
               "start": 7,
               "end": 11,
               "text": "OWIS",
+              "source": "title"
+            },
+            {
+              "start": 30,
+              "end": 33,
+              "text": "오위스",
               "source": "title"
             }
           ]
@@ -1067,28 +1067,42 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "person-a8d2c786d580bbbc",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistType": "group",
+          "artistId": "ive",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 11,
-              "end": 14,
-              "text": "안유진",
+              "start": 7,
+              "end": 10,
+              "text": "IVE",
               "source": "title"
             },
             {
-              "start": 37,
-              "end": 40,
-              "text": "안유진",
+              "start": 33,
+              "end": 36,
+              "text": "아이브",
               "source": "title"
             }
           ]
         },
         {
           "artistType": "person",
-          "artistId": "person-0f7db83541a0c03e",
+          "artistId": "person-d91802c80d2b1122",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 19,
+              "end": 21,
+              "text": "모아",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-a8d2c786d580bbbc",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -1127,35 +1141,21 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "ive",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "person",
+          "artistId": "person-0f7db83541a0c03e",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 7,
-              "end": 10,
-              "text": "IVE",
+              "start": 11,
+              "end": 14,
+              "text": "안유진",
               "source": "title"
             },
             {
-              "start": 33,
-              "end": 36,
-              "text": "아이브",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-d91802c80d2b1122",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 19,
-              "end": 21,
-              "text": "모아",
+              "start": 37,
+              "end": 40,
+              "text": "안유진",
               "source": "title"
             }
           ]
@@ -1227,10 +1227,10 @@
       "hierarchyVersion": 2,
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "mamamoo-wheein",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "wheein",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
               "start": 23,
@@ -1241,10 +1241,10 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "wheein",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistType": "person",
+          "artistId": "mamamoo-wheein",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
               "start": 23,
@@ -1311,6 +1311,20 @@
       "appearanceLinks": [
         {
           "artistType": "person",
+          "artistId": "ive-leeseo",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 14,
+              "end": 16,
+              "text": "이서",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-85a74b9d1650b4e3",
           "state": "needs_review",
           "reason": "shared-name",
@@ -1325,14 +1339,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "ive-leeseo",
+          "artistId": "ive-liz",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 14,
-              "end": 16,
-              "text": "이서",
+              "start": 11,
+              "end": 13,
+              "text": "리즈",
               "source": "title"
             }
           ]
@@ -1353,20 +1367,6 @@
               "start": 35,
               "end": 38,
               "text": "아이브",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "ive-liz",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 11,
-              "end": 13,
-              "text": "리즈",
               "source": "title"
             }
           ]
@@ -1526,6 +1526,48 @@
         },
         {
           "artistType": "person",
+          "artistId": "kiss-of-life-member-da7f28bccc9c",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 20,
+              "end": 21,
+              "text": "벨",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-dff6b18b1d4d3a3c",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 20,
+              "end": 21,
+              "text": "벨",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-ecfa150b92cf2ae4",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 20,
+              "end": 21,
+              "text": "벨",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-c29ac6506908865e",
           "state": "needs_review",
           "reason": "shared-name",
@@ -1576,48 +1618,6 @@
               "start": 29,
               "end": 31,
               "text": "모아",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-ecfa150b92cf2ae4",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 20,
-              "end": 21,
-              "text": "벨",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-dff6b18b1d4d3a3c",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 20,
-              "end": 21,
-              "text": "벨",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "kiss-of-life-member-da7f28bccc9c",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 20,
-              "end": 21,
-              "text": "벨",
               "source": "title"
             }
           ]
@@ -1676,84 +1676,8 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "stayc",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 38,
-              "end": 42,
-              "text": "스테이씨",
-              "source": "title"
-            },
-            {
-              "start": 7,
-              "end": 12,
-              "text": "STAYC",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
-          "artistId": "person-69ab7128797187a3",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 16,
-              "end": 19,
-              "text": "아이사",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "stayc-member-ffefe1cc94d5",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 16,
-              "end": 19,
-              "text": "아이사",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-31c954563f42ea7d",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 13,
-              "end": 15,
-              "text": "수민",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "stayc-member-225ce3eee6ba",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 13,
-              "end": 15,
-              "text": "수민",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-7b7e9578a23b8bca",
+          "artistId": "person-6f35f4c7f066da97",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -1781,7 +1705,21 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-6f35f4c7f066da97",
+          "artistId": "stayc-member-225ce3eee6ba",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 13,
+              "end": 15,
+              "text": "수민",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-31c954563f42ea7d",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -1789,6 +1727,68 @@
               "start": 13,
               "end": 15,
               "text": "수민",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-7b7e9578a23b8bca",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 13,
+              "end": 15,
+              "text": "수민",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "stayc-member-ffefe1cc94d5",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 16,
+              "end": 19,
+              "text": "아이사",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-69ab7128797187a3",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 16,
+              "end": 19,
+              "text": "아이사",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "stayc",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 7,
+              "end": 12,
+              "text": "STAYC",
+              "source": "title"
+            },
+            {
+              "start": 38,
+              "end": 42,
+              "text": "스테이씨",
               "source": "title"
             }
           ]
@@ -1857,20 +1857,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "sorn",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 3,
-              "end": 4,
-              "text": "손",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "clc-sorn",
           "state": "needs_review",
@@ -1885,21 +1871,15 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "lovelyz-kei",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "group",
+          "artistId": "sorn",
+          "state": "needs_review",
+          "reason": "everyday-name",
           "matches": [
             {
-              "start": 23,
-              "end": 26,
-              "text": "kei",
-              "source": "title"
-            },
-            {
-              "start": 19,
-              "end": 21,
-              "text": "케이",
+              "start": 3,
+              "end": 4,
+              "text": "손",
               "source": "title"
             }
           ]
@@ -1911,15 +1891,35 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 19,
+              "end": 21,
+              "text": "케이",
+              "source": "title"
+            },
+            {
               "start": 23,
               "end": 26,
               "text": "kei",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "lovelyz-kei",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
             {
               "start": 19,
               "end": 21,
               "text": "케이",
+              "source": "title"
+            },
+            {
+              "start": 23,
+              "end": 26,
+              "text": "kei",
               "source": "title"
             }
           ]
@@ -1993,20 +1993,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "person-d91802c80d2b1122",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 43,
-              "end": 45,
-              "text": "모아",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
           "artistId": "nmixx",
           "state": "inferred",
@@ -2016,6 +2002,20 @@
               "start": 23,
               "end": 28,
               "text": "NMIXX",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-d91802c80d2b1122",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 43,
+              "end": 45,
+              "text": "모아",
               "source": "title"
             }
           ]

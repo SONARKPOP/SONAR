@@ -149,8 +149,7 @@
       "title": "#UNCHILD #박예은 님의 오늘이 사랑으로 남길 🏹💘😘 #izna #KOKO",
       "publishedAt": "2026-12-01T11:00:20Z",
       "groupIds": [
-        "izna",
-        "unchild"
+        "izna"
       ],
       "memberIds": [
         "unchild-yeeun"
@@ -177,20 +176,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "unchild",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 1,
-              "end": 8,
-              "text": "UNCHILD",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "izna",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -213,6 +198,20 @@
               "start": 10,
               "end": 13,
               "text": "박예은",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "unchild",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 1,
+              "end": 8,
+              "text": "UNCHILD",
               "source": "title"
             }
           ]
@@ -332,6 +331,7 @@
       "title": "#izna #코코 독개구리라이팅 성공",
       "publishedAt": "2026-12-01T07:00:21Z",
       "groupIds": [
+        "izna",
         "unchild"
       ],
       "memberIds": [
@@ -358,15 +358,15 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "person-6c4d44181ac46756",
+          "artistType": "group",
+          "artistId": "izna",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 7,
-              "end": 9,
-              "text": "코코",
+              "start": 1,
+              "end": 5,
+              "text": "izna",
               "source": "title"
             }
           ]
@@ -386,15 +386,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "izna",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistType": "person",
+          "artistId": "person-6c4d44181ac46756",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 1,
-              "end": 5,
-              "text": "izna",
+              "start": 7,
+              "end": 9,
+              "text": "코코",
               "source": "title"
             }
           ]
