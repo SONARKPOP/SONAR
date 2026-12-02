@@ -30,7 +30,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T02:38:23.763474Z",
+    "collectedAt": "2026-12-02T08:52:37.030291Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,15 +44,35 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "person",
+      "artistId": "person-55aca1823bded05b",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 32,
-          "end": 33,
-          "text": "s",
+          "start": 19,
+          "end": 22,
+          "text": "Jin",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "kwon-jin-ah",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 14,
+          "end": 25,
+          "text": "Kwon Jin Ah",
+          "source": "title"
+        },
+        {
+          "start": 27,
+          "end": 30,
+          "text": "권진아",
           "source": "title"
         }
       ]
@@ -73,34 +93,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "kwon-jin-ah",
+      "artistId": "gg-3ea891caaee2e6ac",
       "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 27,
-          "end": 30,
-          "text": "권진아",
-          "source": "title"
-        },
-        {
-          "start": 14,
-          "end": 25,
-          "text": "Kwon Jin Ah",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-55aca1823bded05b",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 19,
-          "end": 22,
-          "text": "Jin",
+          "start": 32,
+          "end": 33,
+          "text": "s",
           "source": "title"
         }
       ]

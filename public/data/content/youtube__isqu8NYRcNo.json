@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T02:40:15.712839Z",
+    "collectedAt": "2026-12-02T08:53:49.595598Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -42,7 +42,7 @@
   ],
   "externalType": "variety",
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "unclassified",
     "appearanceVerified": false
   },
@@ -68,15 +68,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "kiss-of-life-member-272247fb290a",
+      "artistType": "group",
+      "artistId": "natty",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 9,
-          "end": 11,
-          "text": "쥴리",
+          "start": 6,
+          "end": 8,
+          "text": "나띠",
           "source": "title"
         }
       ]
@@ -97,20 +97,6 @@
     },
     {
       "artistType": "group",
-      "artistId": "natty",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 6,
-          "end": 8,
-          "text": "나띠",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "kiss",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -119,6 +105,20 @@
           "start": 13,
           "end": 17,
           "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "kiss-of-life-member-272247fb290a",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 9,
+          "end": 11,
+          "text": "쥴리",
           "source": "title"
         }
       ]

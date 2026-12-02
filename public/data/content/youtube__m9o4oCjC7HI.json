@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T02:40:30.132016Z",
+    "collectedAt": "2026-12-02T08:53:59.891658Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,20 +47,40 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 43,
+          "end": 48,
+          "text": "i-dle",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 13,
+          "text": "아이들",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "yuqi",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 14,
-          "end": 16,
-          "text": "우기",
-          "source": "title"
-        },
-        {
           "start": 49,
           "end": 53,
           "text": "YUQI",
+          "source": "title"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "text": "우기",
           "source": "title"
         }
       ]
@@ -72,35 +92,15 @@
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 14,
-          "end": 16,
-          "text": "우기",
-          "source": "title"
-        },
-        {
           "start": 49,
           "end": 53,
           "text": "YUQI",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 10,
-          "end": 13,
-          "text": "아이들",
-          "source": "title"
         },
         {
-          "start": 43,
-          "end": 48,
-          "text": "i-dle",
+          "start": 14,
+          "end": 16,
+          "text": "우기",
           "source": "title"
         }
       ]

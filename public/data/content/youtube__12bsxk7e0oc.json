@@ -7,6 +7,7 @@
   "description": "",
   "publishedAt": "2026-05-03T03:01:06Z",
   "groupIds": [
+    "lesserafim",
     "taeyeon"
   ],
   "memberIds": [
@@ -37,10 +38,24 @@
   },
   "memberTagging": {
     "policy": "title-context-v2",
-    "source": "unclassified",
+    "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "girls-generation",
+      "state": "mention",
+      "reason": "official-owner-reference",
+      "matches": [
+        {
+          "start": 44,
+          "end": 48,
+          "text": "소녀시대",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "taeyeon",
@@ -82,24 +97,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "lsf-eunchae",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 63,
-          "end": 66,
-          "text": "홍은채",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "lesserafim",
-      "state": "mention",
-      "reason": "official-owner-reference",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 81,
@@ -110,15 +111,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "girls-generation",
-      "state": "mention",
-      "reason": "official-owner-reference",
+      "artistType": "person",
+      "artistId": "lsf-eunchae",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 44,
-          "end": 48,
-          "text": "소녀시대",
+          "start": 63,
+          "end": 66,
+          "text": "홍은채",
           "source": "title"
         }
       ]

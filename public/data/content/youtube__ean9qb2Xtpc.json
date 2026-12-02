@@ -33,7 +33,7 @@
   "actualEndTime": "2021-12-20T08:08:39Z",
   "scheduledStartTime": "2021-12-20T08:00:00Z",
   "source": {
-    "collectedAt": "2026-12-02T02:39:53.657197Z",
+    "collectedAt": "2026-12-02T08:53:37.360191Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,20 +48,28 @@
   "appearanceLinks": [
     {
       "artistType": "person",
-      "artistId": "izone-jo-yuri",
+      "artistId": "girls-generation-yuri",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 5,
-          "end": 8,
-          "text": "조유리",
-          "source": "title"
-        },
-        {
-          "start": 9,
+          "start": 12,
           "end": 16,
-          "text": "JO YURI",
+          "text": "YURI",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "yuri",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 12,
+          "end": 16,
+          "text": "YURI",
           "source": "title"
         }
       ]
@@ -73,15 +81,35 @@
       "reason": "unambiguous-title-name",
       "matches": [
         {
+          "start": 9,
+          "end": 16,
+          "text": "JO YURI",
+          "source": "title"
+        },
+        {
           "start": 5,
           "end": 8,
           "text": "조유리",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "izone-jo-yuri",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
         {
           "start": 9,
           "end": 16,
           "text": "JO YURI",
+          "source": "title"
+        },
+        {
+          "start": 5,
+          "end": 8,
+          "text": "조유리",
           "source": "title"
         }
       ]
@@ -110,34 +138,6 @@
           "start": 27,
           "end": 29,
           "text": "핑클",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "girls-generation-yuri",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 12,
-          "end": 16,
-          "text": "YURI",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "yuri",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 12,
-          "end": 16,
-          "text": "YURI",
           "source": "title"
         }
       ]

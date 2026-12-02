@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T02:36:59.696353Z",
+    "collectedAt": "2026-12-02T08:51:41.534263Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -62,29 +62,27 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-c3c326d43c8fd030",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 57,
-          "end": 59,
-          "text": "우정",
+          "start": 28,
+          "end": 33,
+          "text": "I-DLE",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-f6d6c3db927998e1",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
+        },
         {
-          "start": 57,
-          "end": 59,
-          "text": "우정",
+          "start": 25,
+          "end": 33,
+          "text": "(G)I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 53,
+          "end": 56,
+          "text": "아이들",
           "source": "title"
         }
       ]
@@ -118,27 +116,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "gidle",
+      "artistType": "person",
+      "artistId": "gidle-miyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 25,
-          "end": 33,
-          "text": "(G)I-DLE",
-          "source": "title"
-        },
-        {
-          "start": 53,
-          "end": 56,
-          "text": "아이들",
-          "source": "title"
-        },
-        {
-          "start": 28,
-          "end": 33,
-          "text": "I-DLE",
+          "start": 18,
+          "end": 20,
+          "text": "미연",
           "source": "title"
         }
       ]
@@ -159,14 +145,28 @@
     },
     {
       "artistType": "person",
-      "artistId": "gidle-miyeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-f6d6c3db927998e1",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 18,
-          "end": 20,
-          "text": "미연",
+          "start": 57,
+          "end": 59,
+          "text": "우정",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-c3c326d43c8fd030",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 57,
+          "end": 59,
+          "text": "우정",
           "source": "title"
         }
       ]

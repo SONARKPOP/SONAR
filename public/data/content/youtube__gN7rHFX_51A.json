@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T02:40:02.760419Z",
+    "collectedAt": "2026-12-02T08:53:42.818112Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,8 +47,28 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "kiss-of-life-natty",
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 11,
+          "end": 13,
+          "text": "키스",
+          "source": "title"
+        },
+        {
+          "start": 49,
+          "end": 53,
+          "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "natty",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
@@ -67,8 +87,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "natty",
+      "artistType": "person",
+      "artistId": "kiss-of-life-natty",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
@@ -96,26 +116,6 @@
           "start": 49,
           "end": 61,
           "text": "KISS OF LIFE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 11,
-          "end": 13,
-          "text": "키스",
-          "source": "title"
-        },
-        {
-          "start": 49,
-          "end": 53,
-          "text": "KISS",
           "source": "title"
         }
       ]

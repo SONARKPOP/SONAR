@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-11-23T13:48:26.763951Z",
+    "collectedAt": "2026-12-02T08:54:36.146695Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
@@ -44,14 +44,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "itzy",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 53,
-          "end": 54,
-          "text": "s",
+          "start": 1,
+          "end": 5,
+          "text": "ITZY",
+          "source": "title"
+        },
+        {
+          "start": 6,
+          "end": 10,
+          "text": "ITZY",
           "source": "title"
         }
       ]
@@ -85,26 +91,6 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "itzy",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 1,
-          "end": 5,
-          "text": "ITZY",
-          "source": "title"
-        },
-        {
-          "start": 6,
-          "end": 10,
-          "text": "ITZY",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "itzy-member-608992372543",
       "state": "inferred",
@@ -114,6 +100,20 @@
           "start": 22,
           "end": 32,
           "text": "Chaeryeong",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 53,
+          "end": 54,
+          "text": "s",
           "source": "title"
         }
       ]

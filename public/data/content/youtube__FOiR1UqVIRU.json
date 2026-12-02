@@ -33,7 +33,7 @@
   "actualEndTime": "2025-03-10T04:55:02Z",
   "scheduledStartTime": "2025-03-10T03:00:00Z",
   "source": {
-    "collectedAt": "2026-12-02T02:37:49.248982Z",
+    "collectedAt": "2026-12-02T08:52:14.528006Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,15 +47,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-de82aea2a3fc5ac7",
+      "artistType": "group",
+      "artistId": "young-posse",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 15,
-          "end": 18,
-          "text": "이소정",
+          "start": 30,
+          "end": 33,
+          "text": "영파씨",
+          "source": "title"
+        },
+        {
+          "start": 35,
+          "end": 46,
+          "text": "YOUNG POSSE",
           "source": "title"
         }
       ]
@@ -75,21 +81,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "young-posse",
+      "artistType": "person",
+      "artistId": "person-de82aea2a3fc5ac7",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 30,
-          "end": 33,
-          "text": "영파씨",
-          "source": "title"
-        },
-        {
-          "start": 35,
-          "end": 46,
-          "text": "YOUNG POSSE",
+          "start": 15,
+          "end": 18,
+          "text": "이소정",
           "source": "title"
         }
       ]

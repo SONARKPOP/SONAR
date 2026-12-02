@@ -30,7 +30,7 @@
   "actualEndTime": "2023-06-04T16:38:01Z",
   "scheduledStartTime": "2023-06-04T16:00:00Z",
   "source": {
-    "collectedAt": "2026-12-02T02:40:05.385532Z",
+    "collectedAt": "2026-12-02T08:53:44.395758Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,21 +45,27 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "kard",
+      "artistId": "gidle",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 44,
-          "end": 48,
-          "text": "KARD",
+          "start": 30,
+          "end": 35,
+          "text": "I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 27,
+          "end": 35,
+          "text": "(G)I-DLE",
           "source": "title"
         }
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "wjsn-seola",
+      "artistType": "group",
+      "artistId": "seola",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -72,8 +78,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "seola",
+      "artistType": "person",
+      "artistId": "wjsn-seola",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -115,6 +121,20 @@
     },
     {
       "artistType": "group",
+      "artistId": "kard",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 44,
+          "end": 48,
+          "text": "KARD",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "aespa",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -123,26 +143,6 @@
           "start": 49,
           "end": 52,
           "text": "에스파",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 27,
-          "end": 35,
-          "text": "(G)I-DLE",
-          "source": "title"
-        },
-        {
-          "start": 30,
-          "end": 35,
-          "text": "I-DLE",
           "source": "title"
         }
       ]

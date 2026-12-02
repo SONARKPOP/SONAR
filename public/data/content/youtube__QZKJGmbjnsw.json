@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T02:38:42.157187Z",
+    "collectedAt": "2026-12-02T08:52:49.057620Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,20 +49,6 @@
       "artistId": "person-dbe1e024b60849a5",
       "state": "needs_review",
       "reason": "shared-name",
-      "matches": [
-        {
-          "start": 12,
-          "end": 14,
-          "text": "메이",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "rescene-may",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 12,
@@ -101,21 +87,35 @@
       ]
     },
     {
+      "artistType": "person",
+      "artistId": "rescene-may",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 12,
+          "end": 14,
+          "text": "메이",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "group",
       "artistId": "rescene",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 46,
-          "end": 53,
-          "text": "rescene",
-          "source": "title"
-        },
-        {
           "start": 56,
           "end": 59,
           "text": "리센느",
+          "source": "title"
+        },
+        {
+          "start": 46,
+          "end": 53,
+          "text": "rescene",
           "source": "title"
         }
       ]
