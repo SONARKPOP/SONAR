@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:52:27.794472Z",
+    "collectedAt": "2026-12-02T20:22:10.606987Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,21 +46,15 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "lsf-chaewon",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "swan",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 24,
-          "end": 35,
-          "text": "Kim Chaewon",
-          "source": "title"
-        },
-        {
-          "start": 36,
-          "end": 39,
-          "text": "김채원",
+          "start": 67,
+          "end": 71,
+          "text": "Swan",
           "source": "title"
         }
       ]
@@ -81,42 +75,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "swan",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 67,
-          "end": 71,
-          "text": "Swan",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "izone",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 23,
-          "text": "IZ*ONE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-fde141675e2b215a",
+      "artistId": "secret",
       "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 36,
-          "end": 39,
-          "text": "김채원",
+          "start": 47,
+          "end": 53,
+          "text": "Secret",
           "source": "title"
         }
       ]
@@ -137,7 +103,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-4a1008c1ee4010af",
+      "artistId": "person-fde141675e2b215a",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -164,15 +130,49 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "secret",
+      "artistType": "person",
+      "artistId": "lsf-chaewon",
       "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 47,
-          "end": 53,
-          "text": "Secret",
+          "start": 36,
+          "end": 39,
+          "text": "김채원",
+          "source": "title"
+        },
+        {
+          "start": 24,
+          "end": 35,
+          "text": "Kim Chaewon",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-4a1008c1ee4010af",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 36,
+          "end": 39,
+          "text": "김채원",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "izone",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 17,
+          "end": 23,
+          "text": "IZ*ONE",
           "source": "title"
         }
       ]

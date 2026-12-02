@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:52:11.142752Z",
+    "collectedAt": "2026-12-02T20:21:45.829743Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -50,14 +50,34 @@
   "appearanceLinks": [
     {
       "artistType": "person",
-      "artistId": "person-55aca1823bded05b",
+      "artistId": "stayc-member-c5adbcd89db8",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 58,
-          "end": 61,
-          "text": "JIN",
+          "start": 26,
+          "end": 28,
+          "text": "세은",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "stayc",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 37,
+          "end": 42,
+          "text": "STAYC",
+          "source": "title"
+        },
+        {
+          "start": 21,
+          "end": 25,
+          "text": "스테이씨",
           "source": "title"
         }
       ]
@@ -105,35 +125,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "stayc",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 21,
-          "end": 25,
-          "text": "스테이씨",
-          "source": "title"
-        },
-        {
-          "start": 37,
-          "end": 42,
-          "text": "STAYC",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
-      "artistId": "stayc-member-c5adbcd89db8",
+      "artistId": "person-55aca1823bded05b",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 26,
-          "end": 28,
-          "text": "세은",
+          "start": 58,
+          "end": 61,
+          "text": "JIN",
           "source": "title"
         }
       ]

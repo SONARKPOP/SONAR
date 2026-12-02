@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:52:39.206018Z",
+    "collectedAt": "2026-12-02T20:22:27.664965Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,8 +46,22 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "yuju",
+      "artistType": "person",
+      "artistId": "person-b85f6d89ec9c02a0",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 18,
+          "end": 20,
+          "text": "루다",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "gfriend-yuju",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -74,8 +88,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gfriend-yuju",
+      "artistType": "group",
+      "artistId": "yuju",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -83,20 +97,6 @@
           "start": 27,
           "end": 29,
           "text": "유주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-b85f6d89ec9c02a0",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 18,
-          "end": 20,
-          "text": "루다",
           "source": "title"
         }
       ]

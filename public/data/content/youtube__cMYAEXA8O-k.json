@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:53:30.475739Z",
+    "collectedAt": "2026-12-02T20:23:40.416498Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,14 +48,34 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "yubin",
+      "artistId": "triples",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 52,
-          "end": 57,
-          "text": "YuBin",
+          "start": 11,
+          "end": 16,
+          "text": "트리플에스",
+          "source": "title"
+        },
+        {
+          "start": 39,
+          "end": 46,
+          "text": "tripleS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-9a2532edd98ee02d",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 17,
+          "end": 20,
+          "text": "공유빈",
           "source": "title"
         }
       ]
@@ -76,34 +96,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "triples",
+      "artistId": "yubin",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 39,
-          "end": 46,
-          "text": "tripleS",
-          "source": "title"
-        },
-        {
-          "start": 11,
-          "end": 16,
-          "text": "트리플에스",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-9a2532edd98ee02d",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 20,
-          "text": "공유빈",
+          "start": 52,
+          "end": 57,
+          "text": "YuBin",
           "source": "title"
         }
       ]

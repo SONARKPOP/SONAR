@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:52:48.772895Z",
+    "collectedAt": "2026-12-02T20:22:41.512040Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -68,6 +68,20 @@
     },
     {
       "artistType": "group",
+      "artistId": "oh-my-girl",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 7,
+          "end": 11,
+          "text": "오마이걸",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "jung-eun-ji",
       "state": "inferred",
       "reason": "unambiguous-title-name",
@@ -90,20 +104,6 @@
           "start": 55,
           "end": 58,
           "text": "정은지",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "oh-my-girl",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 7,
-          "end": 11,
-          "text": "오마이걸",
           "source": "title"
         }
       ]

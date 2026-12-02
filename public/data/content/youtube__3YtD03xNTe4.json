@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:51:37.794998Z",
+    "collectedAt": "2026-12-02T20:20:56.970132Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -58,11 +58,17 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "youha",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "person",
+      "artistId": "hearts2hearts-yuha",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 30,
+          "end": 34,
+          "text": "YUHA",
+          "source": "title"
+        },
         {
           "start": 35,
           "end": 37,
@@ -72,21 +78,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "hearts2hearts-yuha",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "youha",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 35,
           "end": 37,
           "text": "유하",
-          "source": "title"
-        },
-        {
-          "start": 30,
-          "end": 34,
-          "text": "YUHA",
           "source": "title"
         }
       ]

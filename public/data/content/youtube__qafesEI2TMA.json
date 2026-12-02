@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:54:15.449474Z",
+    "collectedAt": "2026-12-02T20:24:46.144012Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,26 +45,6 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "rescene-may",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 25,
-          "end": 28,
-          "text": "MAY",
-          "source": "title"
-        },
-        {
-          "start": 29,
-          "end": 31,
-          "text": "메이",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "rescene",
       "state": "inferred",
@@ -74,6 +54,20 @@
           "start": 17,
           "end": 24,
           "text": "RESCENE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-dbe1e024b60849a5",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 29,
+          "end": 31,
+          "text": "메이",
           "source": "title"
         }
       ]
@@ -94,14 +88,20 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-dbe1e024b60849a5",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "rescene-may",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 29,
           "end": 31,
           "text": "메이",
+          "source": "title"
+        },
+        {
+          "start": 25,
+          "end": 28,
+          "text": "MAY",
           "source": "title"
         }
       ]

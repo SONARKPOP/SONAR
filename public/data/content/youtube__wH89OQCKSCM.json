@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:54:34.744040Z",
+    "collectedAt": "2026-12-02T20:25:11.734195Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,6 +45,26 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "laboum",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 8,
+          "end": 14,
+          "text": "LABOUM",
+          "source": "title"
+        },
+        {
+          "start": 5,
+          "end": 7,
+          "text": "라붐",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "kiss",
@@ -66,20 +86,6 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gidle-soyeon",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 63,
-          "end": 69,
-          "text": "SOYEON",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "soyeon",
       "state": "inferred",
@@ -94,21 +100,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "laboum",
+      "artistType": "person",
+      "artistId": "gidle-soyeon",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 5,
-          "end": 7,
-          "text": "라붐",
-          "source": "title"
-        },
-        {
-          "start": 8,
-          "end": 14,
-          "text": "LABOUM",
+          "start": 63,
+          "end": 69,
+          "text": "SOYEON",
           "source": "title"
         }
       ]

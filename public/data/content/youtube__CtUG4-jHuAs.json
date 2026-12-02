@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:52:06.616090Z",
+    "collectedAt": "2026-12-02T20:21:39.414800Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,35 +45,35 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-701d4293d0cfe028",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 57,
-          "end": 59,
-          "text": "디타",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "secret-number",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
+          "start": 15,
+          "end": 20,
+          "text": "시크릿넘버",
+          "source": "title"
+        },
+        {
           "start": 0,
           "end": 13,
           "text": "SECRET NUMBER",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "saturday",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
         {
-          "start": 15,
-          "end": 20,
-          "text": "시크릿넘버",
+          "start": 30,
+          "end": 38,
+          "text": "Saturday",
           "source": "title"
         }
       ]
@@ -107,15 +107,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "saturday",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "person",
+      "artistId": "person-701d4293d0cfe028",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 30,
-          "end": 38,
-          "text": "Saturday",
+          "start": 57,
+          "end": 59,
+          "text": "디타",
           "source": "title"
         }
       ]

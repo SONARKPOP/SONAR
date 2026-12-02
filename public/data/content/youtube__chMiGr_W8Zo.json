@@ -29,7 +29,7 @@
   "actualEndTime": "2022-03-18T15:36:44Z",
   "scheduledStartTime": "2022-03-18T14:45:00Z",
   "source": {
-    "collectedAt": "2026-12-02T08:53:31.551686Z",
+    "collectedAt": "2026-12-02T20:23:42.485970Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,10 +44,36 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 48,
+          "end": 50,
+          "text": "키스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "gidle",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 23,
+          "end": 28,
+          "text": "I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 20,
+          "end": 28,
+          "text": "(G)I-DLE",
+          "source": "title"
+        },
         {
           "start": 12,
           "end": 19,
@@ -58,32 +84,6 @@
           "start": 16,
           "end": 19,
           "text": "아이들",
-          "source": "title"
-        },
-        {
-          "start": 20,
-          "end": 28,
-          "text": "(G)I-DLE",
-          "source": "title"
-        },
-        {
-          "start": 23,
-          "end": 28,
-          "text": "I-DLE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 48,
-          "end": 50,
-          "text": "키스",
           "source": "title"
         }
       ]

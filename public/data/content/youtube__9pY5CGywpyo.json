@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:51:57.266520Z",
+    "collectedAt": "2026-12-02T20:21:25.392437Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,6 +47,20 @@
   },
   "appearanceLinks": [
     {
+      "artistType": "group",
+      "artistId": "rescene",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 8,
+          "end": 11,
+          "text": "리센느",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
       "artistId": "person-287b4bd95d98a04a",
       "state": "needs_review",
@@ -56,20 +70,6 @@
           "start": 3,
           "end": 4,
           "text": "주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-ac71eb14edd90bd5",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 22,
-          "end": 25,
-          "text": "박세미",
           "source": "title"
         }
       ]
@@ -89,15 +89,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "rescene",
+      "artistType": "person",
+      "artistId": "person-ac71eb14edd90bd5",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 8,
-          "end": 11,
-          "text": "리센느",
+          "start": 22,
+          "end": 25,
+          "text": "박세미",
           "source": "title"
         }
       ]
