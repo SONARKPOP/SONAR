@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T20:31:00.431905Z",
+    "collectedAt": "2026-12-02T02:41:30.285342Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-4b927123d0b53a6e",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 24,
+          "end": 25,
+          "text": "안",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "gidle",
@@ -65,20 +79,6 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gidle-minnie",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 63,
-          "end": 65,
-          "text": "민니",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "minnie",
       "state": "inferred",
@@ -94,14 +94,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-4b927123d0b53a6e",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "gidle-minnie",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 24,
-          "end": 25,
-          "text": "안",
+          "start": 63,
+          "end": 65,
+          "text": "민니",
           "source": "title"
         }
       ]

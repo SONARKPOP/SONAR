@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T20:26:22.624106Z",
+    "collectedAt": "2026-12-02T02:37:05.880459Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,20 +49,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "oh-my-girl",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 20,
-          "end": 24,
-          "text": "오마이걸",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "sunmi",
@@ -93,14 +79,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "chungha",
+      "artistId": "oh-my-girl",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 46,
-          "end": 48,
-          "text": "청하",
+          "start": 20,
+          "end": 24,
+          "text": "오마이걸",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "punch",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 50,
+          "end": 52,
+          "text": "펀치",
           "source": "title"
         }
       ]
@@ -121,14 +121,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "punch",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "chungha",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 50,
-          "end": 52,
-          "text": "펀치",
+          "start": 46,
+          "end": 48,
+          "text": "청하",
           "source": "title"
         }
       ]

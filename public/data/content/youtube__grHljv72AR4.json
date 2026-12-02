@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-01T20:29:30.020165Z",
+    "collectedAt": "2026-12-02T02:40:05.022674Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -59,11 +59,17 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "stellar",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "person",
+      "artistId": "hearts2hearts-stella",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 31,
+          "end": 37,
+          "text": "STELLA",
+          "source": "title"
+        },
         {
           "start": 38,
           "end": 41,
@@ -73,21 +79,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "hearts2hearts-stella",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "stellar",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 38,
           "end": 41,
           "text": "스텔라",
-          "source": "title"
-        },
-        {
-          "start": 31,
-          "end": 37,
-          "text": "STELLA",
           "source": "title"
         }
       ]
