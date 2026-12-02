@@ -8,7 +8,6 @@
       "title": "Hysteric challenge with #LEESOL 😻💗 of #KiiiKiii #Hysteric #Yves",
       "publishedAt": "2026-12-02T12:30:02Z",
       "groupIds": [
-        "kiiikiii",
         "yves"
       ],
       "memberIds": [
@@ -31,15 +30,29 @@
       "durationLabel": "28s",
       "memberTagging": {
         "policy": "title-context-v2",
-        "source": "title",
+        "source": "unclassified",
         "appearanceVerified": false
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "kiiikiii",
+          "artistType": "person",
+          "artistId": "kiiikiii-leesol",
           "state": "inferred",
           "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 25,
+              "end": 31,
+              "text": "LEESOL",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiiikiii",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
               "start": 39,
@@ -73,20 +86,6 @@
               "start": 59,
               "end": 63,
               "text": "Yves",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "kiiikiii-leesol",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 25,
-              "end": 31,
-              "text": "LEESOL",
               "source": "title"
             }
           ]
@@ -245,20 +244,14 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "illit",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "chuu",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
-              "start": 42,
-              "end": 47,
-              "text": "ILLIT",
-              "source": "title"
-            },
-            {
-              "start": 49,
-              "end": 52,
-              "text": "아일릿",
+              "start": 15,
+              "end": 19,
+              "text": "CHUU",
               "source": "title"
             }
           ]
@@ -279,14 +272,20 @@
         },
         {
           "artistType": "group",
-          "artistId": "chuu",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistId": "illit",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 15,
-              "end": 19,
-              "text": "CHUU",
+              "start": 42,
+              "end": 47,
+              "text": "ILLIT",
+              "source": "title"
+            },
+            {
+              "start": 49,
+              "end": 52,
+              "text": "아일릿",
               "source": "title"
             }
           ]
@@ -350,15 +349,15 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "loona-chuu",
+          "artistType": "group",
+          "artistId": "tuide",
           "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 15,
-              "end": 19,
-              "text": "CHUU",
+              "start": 25,
+              "end": 30,
+              "text": "TUIDE",
               "source": "title"
             }
           ]
@@ -378,15 +377,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "tuide",
+          "artistType": "person",
+          "artistId": "loona-chuu",
           "state": "inferred",
-          "reason": "group-or-channel-context",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 25,
-              "end": 30,
-              "text": "TUIDE",
+              "start": 15,
+              "end": 19,
+              "text": "CHUU",
               "source": "title"
             }
           ]
