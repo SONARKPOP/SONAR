@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T02:52:18.915558Z",
+    "collectedAt": "2026-12-03T20:21:12.927636Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,6 +49,34 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "minnie",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 21,
+          "end": 23,
+          "text": "민니",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "gidle-minnie",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 21,
+          "end": 23,
+          "text": "민니",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "gidle",
@@ -65,26 +93,6 @@
           "start": 13,
           "end": 20,
           "text": "(여자)아이들",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "heize",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 29,
-          "end": 32,
-          "text": "헤이즈",
-          "source": "title"
-        },
-        {
-          "start": 68,
-          "end": 71,
-          "text": "헤이즈",
           "source": "title"
         }
       ]
@@ -119,34 +127,6 @@
     },
     {
       "artistType": "person",
-      "artistId": "gidle-minnie",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 21,
-          "end": 23,
-          "text": "민니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "minnie",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 21,
-          "end": 23,
-          "text": "민니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
       "artistId": "gidle-soyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -160,10 +140,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-0a0c0ebc64042cc2",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "soyeon",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 25,
@@ -188,15 +168,35 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "soyeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-0a0c0ebc64042cc2",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 25,
           "end": 27,
           "text": "소연",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "heize",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 29,
+          "end": 32,
+          "text": "헤이즈",
+          "source": "title"
+        },
+        {
+          "start": 68,
+          "end": 71,
+          "text": "헤이즈",
           "source": "title"
         }
       ]

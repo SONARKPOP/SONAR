@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T02:55:17.351594Z",
+    "collectedAt": "2026-12-03T20:24:56.909297Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,15 +48,43 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-e431bf31c4a3ed87",
+      "artistType": "group",
+      "artistId": "lunedi",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 27,
-          "end": 29,
-          "text": "우주",
+          "start": 10,
+          "end": 13,
+          "text": "먼데이",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "weeekly-lunedi",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 10,
+          "end": 13,
+          "text": "먼데이",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "weeekly",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 17,
+          "end": 24,
+          "text": "Weeekly",
           "source": "title"
         }
       ]
@@ -90,15 +118,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "weeekly",
+      "artistType": "person",
+      "artistId": "person-e431bf31c4a3ed87",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 17,
-          "end": 24,
-          "text": "Weeekly",
+          "start": 27,
+          "end": 29,
+          "text": "우주",
           "source": "title"
         }
       ]
@@ -113,34 +141,6 @@
           "start": 56,
           "end": 58,
           "text": "키스",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "lunedi",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 10,
-          "end": 13,
-          "text": "먼데이",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "weeekly-lunedi",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 10,
-          "end": 13,
-          "text": "먼데이",
           "source": "title"
         }
       ]

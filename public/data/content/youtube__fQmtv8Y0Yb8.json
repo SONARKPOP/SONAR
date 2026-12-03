@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T02:54:19.357484Z",
+    "collectedAt": "2026-12-03T20:23:42.528181Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,20 +44,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 21,
-          "end": 25,
-          "text": "KISS",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "person",
       "artistId": "ioi-chungha",
@@ -88,20 +74,34 @@
     },
     {
       "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 21,
+          "end": 25,
+          "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "kiss-of-life",
       "state": "needs_review",
       "reason": "everyday-name",
       "matches": [
         {
-          "start": 35,
-          "end": 42,
-          "text": "키스오브라이프",
-          "source": "title"
-        },
-        {
           "start": 21,
           "end": 33,
           "text": "KISS OF LIFE",
+          "source": "title"
+        },
+        {
+          "start": 35,
+          "end": 42,
+          "text": "키스오브라이프",
           "source": "title"
         }
       ]

@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T02:54:55.673412Z",
+    "collectedAt": "2026-12-03T20:24:28.927851Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,24 +47,16 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 4,
-          "end": 5,
-          "text": "s",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "gidle",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 34,
+          "end": 39,
+          "text": "I-DLE",
+          "source": "title"
+        },
         {
           "start": 19,
           "end": 22,
@@ -78,15 +70,35 @@
           "source": "title"
         },
         {
-          "start": 34,
-          "end": 39,
-          "text": "I-DLE",
-          "source": "title"
-        },
-        {
           "start": 15,
           "end": 22,
           "text": "(여자)아이들",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "gidle-miyeon",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 12,
+          "end": 14,
+          "text": "미연",
+          "source": "title"
+        },
+        {
+          "start": 83,
+          "end": 85,
+          "text": "미연",
+          "source": "title"
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "text": "MIYEON",
           "source": "title"
         }
       ]
@@ -118,27 +130,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gidle-miyeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 12,
-          "end": 14,
-          "text": "미연",
-          "source": "title"
-        },
-        {
-          "start": 83,
-          "end": 85,
-          "text": "미연",
-          "source": "title"
-        },
-        {
-          "start": 24,
-          "end": 30,
-          "text": "MIYEON",
+          "start": 4,
+          "end": 5,
+          "text": "s",
           "source": "title"
         }
       ]

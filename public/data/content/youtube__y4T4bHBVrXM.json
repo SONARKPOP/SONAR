@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T02:55:45.351378Z",
+    "collectedAt": "2026-12-03T20:25:32.374477Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -83,41 +83,21 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "ailee",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 28,
-          "end": 31,
-          "text": "에일리",
-          "source": "title"
-        },
-        {
-          "start": 22,
-          "end": 27,
-          "text": "Ailee",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "lovelyz-mijoo",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 34,
-          "end": 39,
-          "text": "Mijoo",
-          "source": "title"
-        },
-        {
           "start": 40,
           "end": 42,
           "text": "미주",
+          "source": "title"
+        },
+        {
+          "start": 34,
+          "end": 39,
+          "text": "Mijoo",
           "source": "title"
         }
       ]
@@ -129,15 +109,35 @@
       "reason": "unambiguous-title-name",
       "matches": [
         {
+          "start": 40,
+          "end": 42,
+          "text": "미주",
+          "source": "title"
+        },
+        {
           "start": 34,
           "end": 39,
           "text": "Mijoo",
           "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "ailee",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 22,
+          "end": 27,
+          "text": "Ailee",
+          "source": "title"
         },
         {
-          "start": 40,
-          "end": 42,
-          "text": "미주",
+          "start": 28,
+          "end": 31,
+          "text": "에일리",
           "source": "title"
         }
       ]

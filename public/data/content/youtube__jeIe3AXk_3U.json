@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T02:54:38.719189Z",
+    "collectedAt": "2026-12-03T20:24:07.788293Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,14 +47,26 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "purple-kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 4,
-          "end": 5,
-          "text": "s",
+          "start": 12,
+          "end": 16,
+          "text": "퍼플키스",
+          "source": "title"
+        },
+        {
+          "start": 62,
+          "end": 66,
+          "text": "퍼플키스",
+          "source": "title"
+        },
+        {
+          "start": 17,
+          "end": 28,
+          "text": "PURPLE KISS",
           "source": "title"
         }
       ]
@@ -74,6 +86,20 @@
       ]
     },
     {
+      "artistType": "group",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 4,
+          "end": 5,
+          "text": "s",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
       "artistId": "person-aaad6bdaece61045",
       "state": "inferred",
@@ -83,32 +109,6 @@
           "start": 53,
           "end": 55,
           "text": "채인",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "purple-kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 28,
-          "text": "PURPLE KISS",
-          "source": "title"
-        },
-        {
-          "start": 12,
-          "end": 16,
-          "text": "퍼플키스",
-          "source": "title"
-        },
-        {
-          "start": 62,
-          "end": 66,
-          "text": "퍼플키스",
           "source": "title"
         }
       ]
