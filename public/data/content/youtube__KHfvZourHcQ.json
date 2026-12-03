@@ -7,8 +7,7 @@
   "description": "#KIIRAS #카일리 님과 𝙐𝙣-𝙐𝙣-𝙐𝙣𝙗𝙚𝙡𝙞𝙚𝙫𝙖𝙗𝙡𝙚 ⚡\n​@KIIRASofficial \n\n#키라스 #Kylie \n#H1KEY #하이키 #ハイキー \n#YEL #옐 #イェル \n#Unbelievable",
   "publishedAt": "2026-12-03T11:00:26Z",
   "groupIds": [
-    "h1-key",
-    "kiiras"
+    "h1-key"
   ],
   "memberIds": [
     "person-60d4e972d55e3caa"
@@ -36,25 +35,11 @@
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-only-v1",
+    "policy": "title-context-v2",
     "source": "unclassified",
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "kiiras",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 1,
-          "end": 7,
-          "text": "KIIRAS",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "person",
       "artistId": "person-60d4e972d55e3caa",
@@ -68,13 +53,21 @@
           "source": "title"
         }
       ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "kiiras",
+      "state": "mention",
+      "reason": "official-owner-reference",
+      "matches": [
+        {
+          "start": 1,
+          "end": 7,
+          "text": "KIIRAS",
+          "source": "title"
+        }
+      ]
     }
-  ],
-  "careerGroupIds": [
-    "kiiras"
-  ],
-  "displayCareerGroupIds": [
-    "kiiras"
   ],
   "externalId": "KHfvZourHcQ",
   "sourceUrl": "https://www.youtube.com/watch?v=KHfvZourHcQ",
@@ -90,5 +83,11 @@
   "teaserType": "",
   "contentLength": "short",
   "hierarchyVersion": 2,
-  "musicBroadcast": false
+  "musicBroadcast": false,
+  "careerGroupIds": [
+    "kiiras"
+  ],
+  "displayCareerGroupIds": [
+    "kiiras"
+  ]
 }
