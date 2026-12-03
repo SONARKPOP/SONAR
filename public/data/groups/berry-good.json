@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T12:56:22.626889Z",
+  "updatedAt": "2026-12-03T14:18:14.758675Z",
   "items": [
     {
       "id": "youtube___VCZV_1MhJY",
@@ -46,15 +46,15 @@
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 19,
-              "end": 21,
-              "text": "서리",
-              "source": "title"
-            },
-            {
               "start": 12,
               "end": 17,
               "text": "SEORI",
+              "source": "title"
+            },
+            {
+              "start": 19,
+              "end": 21,
+              "text": "서리",
               "source": "title"
             }
           ]
@@ -128,6 +128,26 @@
       "appearanceLinks": [
         {
           "artistType": "group",
+          "artistId": "owis",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 49,
+              "end": 52,
+              "text": "오위스",
+              "source": "title"
+            },
+            {
+              "start": 43,
+              "end": 47,
+              "text": "OWIS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
           "artistId": "gg-3ea891caaee2e6ac",
           "state": "needs_review",
           "reason": "everyday-name",
@@ -136,26 +156,6 @@
               "start": 32,
               "end": 33,
               "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "owis",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 43,
-              "end": 47,
-              "text": "OWIS",
-              "source": "title"
-            },
-            {
-              "start": 49,
-              "end": 52,
-              "text": "오위스",
               "source": "title"
             }
           ]
@@ -190,20 +190,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-dfc8c250fa8ac988",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 87,
-              "end": 89,
-              "text": "하루",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-0605b9a5570b7f5d",
           "state": "needs_review",
           "reason": "shared-name",
@@ -218,7 +204,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-570ac381b62ca2d1",
+          "artistId": "person-dfc8c250fa8ac988",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -247,6 +233,20 @@
         {
           "artistType": "person",
           "artistId": "person-b085c85dbb862ce6",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 87,
+              "end": 89,
+              "text": "하루",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-570ac381b62ca2d1",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -408,50 +408,8 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "yuqi",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 52,
-              "end": 54,
-              "text": "우기",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
-          "artistId": "gidle-yuqi",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 52,
-              "end": 54,
-              "text": "우기",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-94418e5888168ccf",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 29,
-              "end": 31,
-              "text": "이라",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "miyeon",
+          "artistId": "gidle-miyeon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -464,8 +422,8 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "gidle-miyeon",
+          "artistType": "group",
+          "artistId": "miyeon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -487,6 +445,48 @@
               "start": 45,
               "end": 48,
               "text": "아이들",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-94418e5888168ccf",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 29,
+              "end": 31,
+              "text": "이라",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "gidle-yuqi",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 52,
+              "end": 54,
+              "text": "우기",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "yuqi",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 52,
+              "end": 54,
+              "text": "우기",
               "source": "title"
             }
           ]
@@ -757,7 +757,7 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-007243f188100e69",
+          "artistId": "person-f1b0d05fc7187872",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -785,7 +785,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-f1b0d05fc7187872",
+          "artistId": "person-007243f188100e69",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -2930,7 +2930,21 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "person-007243f188100e69",
+          "artistId": "person-1bf15c8f19351452",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 4,
+              "end": 6,
+              "text": "조현",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-f1b0d05fc7187872",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -2958,7 +2972,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-f1b0d05fc7187872",
+          "artistId": "person-007243f188100e69",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -2966,20 +2980,6 @@
               "start": 9,
               "end": 11,
               "text": "고운",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-1bf15c8f19351452",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 4,
-              "end": 6,
-              "text": "조현",
               "source": "title"
             }
           ]
@@ -4090,7 +4090,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-007243f188100e69",
+          "artistId": "person-f1b0d05fc7187872",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4118,7 +4118,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-f1b0d05fc7187872",
+          "artistId": "person-007243f188100e69",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -4145,15 +4145,15 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "person-372342372ae1eed8",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistType": "group",
+          "artistId": "berry-good",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 7,
-              "end": 9,
-              "text": "다예",
+              "start": 0,
+              "end": 3,
+              "text": "베리굿",
               "source": "title"
             }
           ]
@@ -4173,15 +4173,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "berry-good",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "person",
+          "artistId": "person-372342372ae1eed8",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 0,
-              "end": 3,
-              "text": "베리굿",
+              "start": 7,
+              "end": 9,
+              "text": "다예",
               "source": "title"
             }
           ]
@@ -4254,9 +4254,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-9e2f22ada465c8de",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "person-d964738da46e887d",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
               "start": 4,
@@ -4268,9 +4268,9 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-d964738da46e887d",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "person-9e2f22ada465c8de",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 4,
