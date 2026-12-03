@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T20:21:47.520726Z",
+    "collectedAt": "2026-12-03T02:52:10.620053Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -50,8 +50,22 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "red-velvet-seulgi",
+      "artistType": "group",
+      "artistId": "red-velvet",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 35,
+          "end": 39,
+          "text": "레드벨벳",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "seulgi",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -64,8 +78,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "seulgi",
+      "artistType": "person",
+      "artistId": "red-velvet-seulgi",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -107,20 +121,6 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-71e6a52fc4306113",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 15,
-          "end": 17,
-          "text": "소리",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
       "artistId": "person-6ced3b067434a529",
       "state": "needs_review",
       "reason": "shared-name",
@@ -134,15 +134,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "red-velvet",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-71e6a52fc4306113",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 35,
-          "end": 39,
-          "text": "레드벨벳",
+          "start": 15,
+          "end": 17,
+          "text": "소리",
           "source": "title"
         }
       ]

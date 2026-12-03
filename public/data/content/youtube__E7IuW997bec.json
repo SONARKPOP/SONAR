@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T20:21:45.658235Z",
+    "collectedAt": "2026-12-03T02:52:08.731716Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,22 +43,8 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 45,
-          "end": 47,
-          "text": "키스",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "jennie",
+      "artistType": "person",
+      "artistId": "person-6ec59eddfafab2fd",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -72,7 +58,21 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-6ec59eddfafab2fd",
+      "artistId": "bp-jennie",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "제니",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "jennie",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -113,15 +113,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "bp-jennie",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 5,
-          "end": 7,
-          "text": "제니",
+          "start": 45,
+          "end": 47,
+          "text": "키스",
           "source": "title"
         }
       ]

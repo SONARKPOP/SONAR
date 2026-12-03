@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T20:23:08.890905Z",
+    "collectedAt": "2026-12-03T02:53:32.776762Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,40 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "weeekly",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 17,
+          "end": 24,
+          "text": "Weeekly",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 44,
+          "end": 47,
+          "text": "아이들",
+          "source": "title"
+        },
+        {
+          "start": 40,
+          "end": 47,
+          "text": "(여자)아이들",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "kiss",
@@ -90,20 +124,6 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-cdec1868119ed257",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 14,
-          "end": 16,
-          "text": "소은",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
       "artistId": "person-b28c840649822102",
       "state": "needs_review",
       "reason": "shared-name",
@@ -117,35 +137,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "weeekly",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-cdec1868119ed257",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 17,
-          "end": 24,
-          "text": "Weeekly",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gidle",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 40,
-          "end": 47,
-          "text": "(여자)아이들",
-          "source": "title"
-        },
-        {
-          "start": 44,
-          "end": 47,
-          "text": "아이들",
+          "start": 14,
+          "end": 16,
+          "text": "소은",
           "source": "title"
         }
       ]

@@ -35,7 +35,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T20:25:00.263514Z",
+    "collectedAt": "2026-12-03T02:55:25.540390Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -50,6 +50,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-8533fe4f92567ea1",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 41,
+          "end": 44,
+          "text": "김지영",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "jeong-ye-in",
@@ -93,43 +107,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-8533fe4f92567ea1",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 41,
-          "end": 44,
-          "text": "김지영",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
-      "artistId": "classy",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 51,
-          "end": 54,
-          "text": "클라씨",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "yoo-ji-ae",
+      "artistId": "triples",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 36,
-          "end": 39,
-          "text": "유지애",
+          "start": 56,
+          "end": 61,
+          "text": "트리플에스",
           "source": "title"
         }
       ]
@@ -150,14 +136,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "triples",
+      "artistId": "yoo-ji-ae",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 56,
-          "end": 61,
-          "text": "트리플에스",
+          "start": 36,
+          "end": 39,
+          "text": "유지애",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "classy",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 51,
+          "end": 54,
+          "text": "클라씨",
           "source": "title"
         }
       ]

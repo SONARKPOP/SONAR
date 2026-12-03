@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T20:25:17.699078Z",
+    "collectedAt": "2026-12-03T02:55:43.428735Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,6 +47,34 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "ioi",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 24,
+          "end": 29,
+          "text": "I.O.I",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-e5f2f2ba2e894949",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 34,
+          "end": 36,
+          "text": "나영",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-908589355f7ea799",
@@ -63,14 +91,28 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-e5f2f2ba2e894949",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "ioi-chungha",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 34,
-          "end": 36,
-          "text": "나영",
+          "start": 30,
+          "end": 32,
+          "text": "청하",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "chungha",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 30,
+          "end": 32,
+          "text": "청하",
           "source": "title"
         }
       ]
@@ -104,29 +146,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "oh-my-girl",
+      "artistType": "person",
+      "artistId": "person-f23f05506eb5f126",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 54,
-          "end": 58,
-          "text": "오마이걸",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "ioi",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 24,
-          "end": 29,
-          "text": "I.O.I",
+          "start": 38,
+          "end": 40,
+          "text": "연정",
           "source": "title"
         }
       ]
@@ -160,43 +188,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-f23f05506eb5f126",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 38,
-          "end": 40,
-          "text": "연정",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "ioi-chungha",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 30,
-          "end": 32,
-          "text": "청하",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
-      "artistId": "chungha",
+      "artistId": "oh-my-girl",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 30,
-          "end": 32,
-          "text": "청하",
+          "start": 54,
+          "end": 58,
+          "text": "오마이걸",
           "source": "title"
         }
       ]

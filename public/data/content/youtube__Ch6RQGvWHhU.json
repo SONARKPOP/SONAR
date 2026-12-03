@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T20:21:38.705246Z",
+    "collectedAt": "2026-12-03T02:52:01.696737Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,15 +44,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "miss-a-min",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistType": "group",
+      "artistId": "bibi",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 9,
-          "end": 12,
-          "text": "Min",
+          "start": 70,
+          "end": 74,
+          "text": "BIBI",
+          "source": "title"
+        },
+        {
+          "start": 75,
+          "end": 77,
+          "text": "비비",
           "source": "title"
         }
       ]
@@ -72,21 +78,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "bibi",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "person",
+      "artistId": "miss-a-min",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 70,
-          "end": 74,
-          "text": "BIBI",
-          "source": "title"
-        },
-        {
-          "start": 75,
-          "end": 77,
-          "text": "비비",
+          "start": 9,
+          "end": 12,
+          "text": "Min",
           "source": "title"
         }
       ]
