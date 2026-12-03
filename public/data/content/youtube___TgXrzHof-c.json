@@ -50,7 +50,35 @@
   "appearanceLinks": [
     {
       "artistType": "person",
+      "artistId": "ive-liz",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 43,
+          "end": 45,
+          "text": "리즈",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
       "artistId": "gfriend-yuju",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 47,
+          "end": 49,
+          "text": "유주",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "yuju",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -78,20 +106,6 @@
     },
     {
       "artistType": "group",
-      "artistId": "yuju",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 47,
-          "end": 49,
-          "text": "유주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "aespa",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -100,62 +114,6 @@
           "start": 62,
           "end": 65,
           "text": "에스파",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "aespa-winter",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 40,
-          "end": 42,
-          "text": "윈터",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "gidle-minnie",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 58,
-          "end": 60,
-          "text": "민니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "minnie",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 58,
-          "end": 60,
-          "text": "민니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "ive-liz",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 43,
-          "end": 45,
-          "text": "리즈",
           "source": "title"
         }
       ]
@@ -176,14 +134,42 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-0a0c0ebc64042cc2",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "aespa-winter",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 37,
-          "end": 39,
-          "text": "소연",
+          "start": 40,
+          "end": 42,
+          "text": "윈터",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "minnie",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 58,
+          "end": 60,
+          "text": "민니",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "gidle-minnie",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 58,
+          "end": 60,
+          "text": "민니",
           "source": "title"
         }
       ]
@@ -203,8 +189,22 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "soyeon",
+      "artistType": "person",
+      "artistId": "gidle-soyeon",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 37,
+          "end": 39,
+          "text": "소연",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-0a0c0ebc64042cc2",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -217,10 +217,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "gidle-soyeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "soyeon",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 37,
