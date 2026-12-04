@@ -43,34 +43,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 10,
-          "end": 16,
-          "text": "SECRET",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "secret-number",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 10,
-          "end": 23,
-          "text": "SECRET NUMBER",
-          "source": "title"
-        },
-        {
           "start": 25,
           "end": 30,
           "text": "시크릿넘버",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 23,
+          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]
@@ -99,6 +85,20 @@
           "start": 39,
           "end": 46,
           "text": "Episode",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 10,
+          "end": 16,
+          "text": "SECRET",
           "source": "title"
         }
       ]
