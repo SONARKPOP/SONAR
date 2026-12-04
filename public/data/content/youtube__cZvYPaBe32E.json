@@ -7,8 +7,7 @@
   "description": "",
   "publishedAt": "2026-12-04T11:07:19Z",
   "groupIds": [
-    "heart-of-woman",
-    "kiiras"
+    "heart-of-woman"
   ],
   "memberIds": [
     "person-24f7d5268717fc1f"
@@ -36,27 +35,41 @@
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-only-v1",
+    "policy": "title-context-v2",
     "source": "unclassified",
     "appearanceVerified": false
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "kiiras",
+      "artistType": "person",
+      "artistId": "person-24f7d5268717fc1f",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 24,
-          "end": 30,
-          "text": "KIIRAS",
+          "start": 9,
+          "end": 12,
+          "text": "쿠루미",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "kiiras",
+      "state": "mention",
+      "reason": "official-owner-reference",
+      "matches": [
         {
           "start": 32,
           "end": 35,
           "text": "키라스",
+          "source": "title"
+        },
+        {
+          "start": 24,
+          "end": 30,
+          "text": "KIIRAS",
           "source": "title"
         }
       ]
@@ -74,27 +87,7 @@
           "source": "title"
         }
       ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-24f7d5268717fc1f",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 9,
-          "end": 12,
-          "text": "쿠루미",
-          "source": "title"
-        }
-      ]
     }
-  ],
-  "careerGroupIds": [
-    "kiiras"
-  ],
-  "displayCareerGroupIds": [
-    "kiiras"
   ],
   "externalId": "cZvYPaBe32E",
   "sourceUrl": "https://www.youtube.com/watch?v=cZvYPaBe32E",
@@ -110,5 +103,11 @@
   "teaserType": "",
   "contentLength": "short",
   "hierarchyVersion": 2,
-  "musicBroadcast": false
+  "musicBroadcast": false,
+  "careerGroupIds": [
+    "kiiras"
+  ],
+  "displayCareerGroupIds": [
+    "kiiras"
+  ]
 }
