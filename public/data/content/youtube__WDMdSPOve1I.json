@@ -48,6 +48,26 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "izone",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 18,
+          "end": 24,
+          "text": "IZ*ONE",
+          "source": "title"
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "text": "아이즈원",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "jo-yuri",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -87,20 +107,6 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "girls-generation-yuri",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 8,
-          "end": 12,
-          "text": "YURI",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "yuri",
       "state": "needs_review",
@@ -115,21 +121,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "izone",
+      "artistType": "person",
+      "artistId": "girls-generation-yuri",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 25,
-          "end": 29,
-          "text": "아이즈원",
-          "source": "title"
-        },
-        {
-          "start": 18,
-          "end": 24,
-          "text": "IZ*ONE",
+          "start": 8,
+          "end": 12,
+          "text": "YURI",
           "source": "title"
         }
       ]
