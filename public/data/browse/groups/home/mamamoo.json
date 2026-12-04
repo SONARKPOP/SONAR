@@ -97,14 +97,42 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "mamamoo-wheein",
+          "artistId": "person-656871b32f77f770",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 31,
-              "end": 33,
-              "text": "휘인",
+              "start": 18,
+              "end": 20,
+              "text": "보미",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "aespa-winter",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 94,
+              "end": 100,
+              "text": "Winter",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "apink",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 9,
+              "end": 13,
+              "text": "에이핑크",
               "source": "title"
             }
           ]
@@ -125,42 +153,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-656871b32f77f770",
+          "artistId": "mamamoo-wheein",
           "state": "inferred",
           "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 18,
-              "end": 20,
-              "text": "보미",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "apink",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 9,
-              "end": 13,
-              "text": "에이핑크",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "aespa-winter",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 94,
-              "end": 100,
-              "text": "Winter",
+              "start": 31,
+              "end": 33,
+              "text": "휘인",
               "source": "title"
             }
           ]
@@ -359,6 +359,7 @@
       "title": "휘인이랑 마마무 추억소환 ㅋㅋㅋ",
       "publishedAt": "2026-11-26T09:40:07Z",
       "groupIds": [
+        "mamamoo",
         "solar"
       ],
       "memberIds": [
@@ -385,15 +386,15 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "mamamoo-wheein",
+          "artistType": "group",
+          "artistId": "mamamoo",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 2,
-              "text": "휘인",
+              "start": 5,
+              "end": 8,
+              "text": "마마무",
               "source": "title"
             }
           ]
@@ -413,15 +414,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "mamamoo",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistType": "person",
+          "artistId": "mamamoo-wheein",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 5,
-              "end": 8,
-              "text": "마마무",
+              "start": 0,
+              "end": 2,
+              "text": "휘인",
               "source": "title"
             }
           ]
