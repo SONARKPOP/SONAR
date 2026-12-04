@@ -58,20 +58,6 @@
   "hierarchyVersion": 2,
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-a9061190f920b57c",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 45,
-          "end": 47,
-          "text": "서경",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "gwsn",
       "state": "inferred",
@@ -87,9 +73,23 @@
     },
     {
       "artistType": "person",
-      "artistId": "bp-lisa",
+      "artistId": "person-a9061190f920b57c",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 45,
+          "end": 47,
+          "text": "서경",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "lisa",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 15,
@@ -100,10 +100,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "lisa",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "person",
+      "artistId": "bp-lisa",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 15,
