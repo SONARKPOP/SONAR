@@ -48,6 +48,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "ans",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 74,
+          "end": 77,
+          "text": "ANS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "kard",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -56,20 +70,6 @@
           "start": 47,
           "end": 51,
           "text": "KARD",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 33,
-          "end": 39,
-          "text": "SECRET",
           "source": "title"
         }
       ]
@@ -90,34 +90,6 @@
     },
     {
       "artistType": "group",
-      "artistId": "weeekly",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 66,
-          "end": 73,
-          "text": "Weeekly",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 33,
-          "end": 46,
-          "text": "SECRET NUMBER",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "gwsn",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -132,14 +104,42 @@
     },
     {
       "artistType": "group",
-      "artistId": "ans",
+      "artistId": "weeekly",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 74,
-          "end": 77,
-          "text": "ANS",
+          "start": 66,
+          "end": 73,
+          "text": "Weeekly",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 33,
+          "end": 39,
+          "text": "SECRET",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 33,
+          "end": 46,
+          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]
