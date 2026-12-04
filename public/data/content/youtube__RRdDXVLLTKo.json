@@ -50,14 +50,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "swan",
+      "artistId": "highteen",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 72,
-          "end": 76,
-          "text": "Swan",
+          "start": 6,
+          "end": 9,
+          "text": "하이틴",
+          "source": "title"
+        },
+        {
+          "start": 28,
+          "end": 31,
+          "text": "하이틴",
           "source": "title"
         }
       ]
@@ -78,34 +84,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "highteen",
+      "artistId": "swan",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 6,
-          "end": 9,
-          "text": "하이틴",
-          "source": "title"
-        },
-        {
-          "start": 28,
-          "end": 31,
-          "text": "하이틴",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "izone",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 0,
-          "end": 4,
-          "text": "아이즈원",
+          "start": 72,
+          "end": 76,
+          "text": "Swan",
           "source": "title"
         }
       ]
@@ -120,6 +106,20 @@
           "start": 52,
           "end": 58,
           "text": "Secret",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "izone",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 0,
+          "end": 4,
+          "text": "아이즈원",
           "source": "title"
         }
       ]

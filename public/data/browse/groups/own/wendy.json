@@ -200,10 +200,10 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "sandara-park",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistType": "person",
+          "artistId": "2ne1-sandara-park",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
               "start": 42,
@@ -214,10 +214,10 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "2ne1-sandara-park",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "sandara-park",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
               "start": 42,
@@ -283,41 +283,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "wendy",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 7,
-              "end": 9,
-              "text": "웬디",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 5,
-              "text": "WENDY",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "red-velvet-wendy",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
+              "start": 0,
+              "end": 5,
+              "text": "WENDY",
+              "source": "title"
+            },
+            {
               "start": 7,
               "end": 9,
               "text": "웬디",
               "source": "title"
-            },
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "wendy",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
             {
               "start": 0,
               "end": 5,
               "text": "WENDY",
+              "source": "title"
+            },
+            {
+              "start": 7,
+              "end": 9,
+              "text": "웬디",
               "source": "title"
             }
           ]
