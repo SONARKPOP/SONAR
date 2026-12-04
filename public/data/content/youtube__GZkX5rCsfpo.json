@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:43:33.967134Z",
+    "collectedAt": "2026-12-04T07:48:51.572221Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -53,6 +53,12 @@
       "reason": "unambiguous-title-name",
       "matches": [
         {
+          "start": 45,
+          "end": 48,
+          "text": "위클리",
+          "source": "title"
+        },
+        {
           "start": 17,
           "end": 24,
           "text": "Weeekly",
@@ -62,54 +68,6 @@
           "start": 49,
           "end": 56,
           "text": "Weeekly",
-          "source": "title"
-        },
-        {
-          "start": 45,
-          "end": 48,
-          "text": "위클리",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "after-school",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 27,
-          "end": 39,
-          "text": "After School",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 67,
-          "end": 69,
-          "text": "키스",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-b28c840649822102",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 14,
-          "end": 16,
-          "text": "소은",
           "source": "title"
         }
       ]
@@ -130,14 +88,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "weeekly-lunedi",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistId": "person-b28c840649822102",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 10,
-          "end": 13,
-          "text": "먼데이",
+          "start": 14,
+          "end": 16,
+          "text": "소은",
           "source": "title"
         }
       ]
@@ -152,6 +110,48 @@
           "start": 10,
           "end": 13,
           "text": "먼데이",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "weeekly-lunedi",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 10,
+          "end": 13,
+          "text": "먼데이",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 67,
+          "end": 69,
+          "text": "키스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "after-school",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 27,
+          "end": 39,
+          "text": "After School",
           "source": "title"
         }
       ]

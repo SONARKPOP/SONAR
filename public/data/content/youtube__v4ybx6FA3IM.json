@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:46:09.510267Z",
+    "collectedAt": "2026-12-04T07:51:26.194321Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,14 +48,28 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "weeekly",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 66,
+          "end": 73,
+          "text": "Weeekly",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 33,
-          "end": 39,
-          "text": "SECRET",
+          "end": 46,
+          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]
@@ -76,6 +90,20 @@
     },
     {
       "artistType": "group",
+      "artistId": "dreamcatcher",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 52,
+          "end": 64,
+          "text": "Dreamcatcher",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "gwsn",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -84,20 +112,6 @@
           "start": 78,
           "end": 82,
           "text": "GWSN",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "weeekly",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 66,
-          "end": 73,
-          "text": "Weeekly",
           "source": "title"
         }
       ]
@@ -118,28 +132,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "dreamcatcher",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 52,
-          "end": 64,
-          "text": "Dreamcatcher",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 33,
-          "end": 46,
-          "text": "SECRET NUMBER",
+          "end": 39,
+          "text": "SECRET",
           "source": "title"
         }
       ]

@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:42:53.604520Z",
+    "collectedAt": "2026-12-04T07:48:10.471637Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -60,15 +60,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-86418e8090fda721",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "mimiirose",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 38,
-          "end": 40,
-          "text": "윤주",
+          "start": 0,
+          "end": 4,
+          "text": "미미로즈",
+          "source": "title"
+        },
+        {
+          "start": 26,
+          "end": 35,
+          "text": "mimiirose",
           "source": "title"
         }
       ]
@@ -88,21 +94,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "mimiirose",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-86418e8090fda721",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 0,
-          "end": 4,
-          "text": "미미로즈",
-          "source": "title"
-        },
-        {
-          "start": 26,
-          "end": 35,
-          "text": "mimiirose",
+          "start": 38,
+          "end": 40,
+          "text": "윤주",
           "source": "title"
         }
       ]

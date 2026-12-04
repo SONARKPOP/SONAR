@@ -33,7 +33,7 @@
   "actualEndTime": "2026-06-04T09:36:37Z",
   "scheduledStartTime": "2026-06-04T09:00:00Z",
   "source": {
-    "collectedAt": "2026-12-04T02:42:37.877904Z",
+    "collectedAt": "2026-12-04T07:47:53.233082Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,9 +48,23 @@
   "appearanceLinks": [
     {
       "artistType": "person",
-      "artistId": "rescene-zena",
+      "artistId": "rescene-minami",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 28,
+          "end": 31,
+          "text": "미나미",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-48c4cb964a0f4b98",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 33,
@@ -62,7 +76,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-48c4cb964a0f4b98",
+      "artistId": "person-fd5f710fbd3fcb9b",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -90,9 +104,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-fd5f710fbd3fcb9b",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "rescene-zena",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 33,
@@ -131,15 +145,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "rescene-minami",
+      "artistType": "group",
+      "artistId": "rescene",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 28,
-          "end": 31,
-          "text": "미나미",
+          "start": 20,
+          "end": 23,
+          "text": "리센느",
           "source": "title"
         }
       ]
@@ -154,20 +168,6 @@
           "start": 24,
           "end": 25,
           "text": "원",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "rescene",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 20,
-          "end": 23,
-          "text": "리센느",
           "source": "title"
         }
       ]

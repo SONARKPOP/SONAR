@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:44:04.367856Z",
+    "collectedAt": "2026-12-04T07:49:22.264810Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,6 +48,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-c73ce5fb2451dbbf",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 6,
+          "end": 7,
+          "text": "봄",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "gidle-miyeon",
@@ -78,35 +92,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-c73ce5fb2451dbbf",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 6,
-          "end": 7,
-          "text": "봄",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
       "artistId": "person-a0260b2bdfc6f22a",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 8,
-          "end": 10,
-          "text": "사랑",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-740b582fc9cc1cf0",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -134,9 +120,23 @@
     },
     {
       "artistType": "person",
-      "artistId": "gidle-yuqi",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-740b582fc9cc1cf0",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 8,
+          "end": 10,
+          "text": "사랑",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "yuqi",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 24,
@@ -147,10 +147,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "yuqi",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "person",
+      "artistId": "gidle-yuqi",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 24,

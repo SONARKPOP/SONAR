@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:43:06.454886Z",
+    "collectedAt": "2026-12-04T07:48:23.529907Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,20 +47,28 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "unis",
+      "artistId": "aespa",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 46,
-          "end": 50,
-          "text": "UNIS",
+          "start": 28,
+          "end": 31,
+          "text": "에스파",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-5035c2dc85c0c21e",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
         {
-          "start": 15,
-          "end": 18,
-          "text": "유니스",
+          "start": 9,
+          "end": 10,
+          "text": "수",
           "source": "title"
         }
       ]
@@ -108,29 +116,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-5035c2dc85c0c21e",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 9,
-          "end": 10,
-          "text": "수",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
-      "artistId": "aespa",
+      "artistId": "unis",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 28,
-          "end": 31,
-          "text": "에스파",
+          "start": 46,
+          "end": 50,
+          "text": "UNIS",
+          "source": "title"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "text": "유니스",
           "source": "title"
         }
       ]

@@ -28,7 +28,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:45:16.574791Z",
+    "collectedAt": "2026-12-04T07:50:33.205750Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,28 +43,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 25,
+          "end": 30,
+          "text": "시크릿넘버",
+          "source": "title"
+        },
         {
           "start": 10,
-          "end": 16,
-          "text": "SECRET",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 32,
-          "end": 33,
-          "text": "s",
+          "end": 23,
+          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]
@@ -85,20 +77,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 25,
-          "end": 30,
-          "text": "시크릿넘버",
+          "start": 32,
+          "end": 33,
+          "text": "s",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
         {
           "start": 10,
-          "end": 23,
-          "text": "SECRET NUMBER",
+          "end": 16,
+          "text": "SECRET",
           "source": "title"
         }
       ]

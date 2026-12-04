@@ -58,6 +58,26 @@
   "hierarchyVersion": 2,
   "appearanceLinks": [
     {
+      "artistType": "group",
+      "artistId": "weeekly",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 23,
+          "end": 26,
+          "text": "위클리",
+          "source": "title"
+        },
+        {
+          "start": 28,
+          "end": 35,
+          "text": "Weeekly",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
       "artistId": "person-a1479c2cc95e8b6a",
       "state": "inferred",
@@ -73,29 +93,9 @@
     },
     {
       "artistType": "group",
-      "artistId": "weeekly",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 28,
-          "end": 35,
-          "text": "Weeekly",
-          "source": "title"
-        },
-        {
-          "start": 23,
-          "end": 26,
-          "text": "위클리",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "weeekly-lunedi",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "lunedi",
+      "state": "mention",
+      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 42,
@@ -112,10 +112,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "lunedi",
-      "state": "mention",
-      "reason": "official-owner-reference",
+      "artistType": "person",
+      "artistId": "weeekly-lunedi",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 42,

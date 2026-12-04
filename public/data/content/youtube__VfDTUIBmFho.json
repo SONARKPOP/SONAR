@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:44:30.024421Z",
+    "collectedAt": "2026-12-04T07:49:47.837087Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -65,15 +65,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-c8a0415b7d75843d",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "meovv",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 12,
-          "end": 14,
-          "text": "나린",
+          "start": 33,
+          "end": 38,
+          "text": "MEOVV",
+          "source": "title"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "text": "미야오",
           "source": "title"
         }
       ]
@@ -107,21 +113,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "meovv",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-c8a0415b7d75843d",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 8,
-          "end": 11,
-          "text": "미야오",
-          "source": "title"
-        },
-        {
-          "start": 33,
-          "end": 38,
-          "text": "MEOVV",
+          "start": 12,
+          "end": 14,
+          "text": "나린",
           "source": "title"
         }
       ]

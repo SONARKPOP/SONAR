@@ -34,11 +34,11 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-02T08:53:48.088088Z",
+    "collectedAt": "2026-12-04T07:50:39.425152Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
@@ -59,6 +59,46 @@
           "start": 66,
           "end": 73,
           "text": "UNCHILD",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "itzy-member-608992372543",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 62,
+          "end": 64,
+          "text": "채령",
+          "source": "title"
+        },
+        {
+          "start": 50,
+          "end": 60,
+          "text": "CHAERYEONG",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "unchild-yeeun",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 82,
+          "end": 85,
+          "text": "박예은",
+          "source": "title"
+        },
+        {
+          "start": 75,
+          "end": 80,
+          "text": "YEEUN",
           "source": "title"
         }
       ]
@@ -98,26 +138,6 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "unchild-yeeun",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 75,
-          "end": 80,
-          "text": "YEEUN",
-          "source": "title"
-        },
-        {
-          "start": 82,
-          "end": 85,
-          "text": "박예은",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "ye-eun",
       "state": "needs_review",
@@ -127,26 +147,6 @@
           "start": 75,
           "end": 80,
           "text": "YEEUN",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "itzy-member-608992372543",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 50,
-          "end": 60,
-          "text": "CHAERYEONG",
-          "source": "title"
-        },
-        {
-          "start": 62,
-          "end": 64,
-          "text": "채령",
           "source": "title"
         }
       ]

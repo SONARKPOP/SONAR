@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T02:44:18.372294Z",
+    "collectedAt": "2026-12-04T07:49:35.513793Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,27 +49,41 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 23,
+          "end": 36,
+          "text": "SECRET NUMBER",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "secret",
       "state": "needs_review",
       "reason": "everyday-name",
       "matches": [
         {
-          "start": 23,
-          "end": 29,
-          "text": "SECRET",
-          "source": "title"
-        },
-        {
           "start": 37,
           "end": 40,
           "text": "시크릿",
+          "source": "title"
+        },
+        {
+          "start": 23,
+          "end": 29,
+          "text": "SECRET",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "person-f8793566a6aa3099",
+      "artistId": "person-57edb890371ab96b",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -97,7 +111,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-57edb890371ab96b",
+      "artistId": "person-f8793566a6aa3099",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -125,35 +139,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "2ne1-minzy",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 52,
-          "end": 54,
-          "text": "민지",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "nj-minji",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 52,
-          "end": 54,
-          "text": "민지",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-6f60b8dd1c3ef514",
+      "artistId": "person-f2bb26067467ce0d",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -181,7 +167,35 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-f2bb26067467ce0d",
+      "artistId": "nj-minji",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 52,
+          "end": 54,
+          "text": "민지",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "2ne1-minzy",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 52,
+          "end": 54,
+          "text": "민지",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-6f60b8dd1c3ef514",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -217,20 +231,6 @@
           "start": 52,
           "end": 54,
           "text": "민지",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 23,
-          "end": 36,
-          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]
