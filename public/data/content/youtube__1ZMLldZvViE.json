@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:19:46.636501Z",
+    "collectedAt": "2026-12-04T02:42:39.353757Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,15 +48,43 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-2300f45a248fc299",
+      "artistType": "group",
+      "artistId": "wooah",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 72,
-          "end": 74,
-          "text": "세계",
+          "start": 23,
+          "end": 25,
+          "text": "우아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-b1ac6c92f40f08e6",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 23,
+          "end": 25,
+          "text": "우아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-ed0cab837e2af662",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 26,
+          "end": 28,
+          "text": "나나",
           "source": "title"
         }
       ]
@@ -91,42 +119,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-ed0cab837e2af662",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 26,
-          "end": 28,
-          "text": "나나",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-b1ac6c92f40f08e6",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 23,
-          "end": 25,
-          "text": "우아",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "wooah",
+      "artistId": "person-2300f45a248fc299",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 23,
-          "end": 25,
-          "text": "우아",
+          "start": 72,
+          "end": 74,
+          "text": "세계",
           "source": "title"
         }
       ]

@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:21:16.500477Z",
+    "collectedAt": "2026-12-04T02:43:35.860236Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,6 +45,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "owis",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 60,
+          "end": 63,
+          "text": "오위스",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "episode",
@@ -75,9 +89,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-ef71e2a777b14d5a",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-b43f48ab65b54787",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 40,
@@ -103,28 +117,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-b43f48ab65b54787",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-ef71e2a777b14d5a",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 40,
           "end": 42,
           "text": "소이",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "owis",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 60,
-          "end": 63,
-          "text": "오위스",
           "source": "title"
         }
       ]

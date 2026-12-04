@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:22:23.059223Z",
+    "collectedAt": "2026-12-04T02:44:18.627106Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,8 +46,42 @@
   },
   "appearanceLinks": [
     {
+      "artistType": "group",
+      "artistId": "blackpink",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 42,
+          "end": 46,
+          "text": "블랙핑크",
+          "source": "title"
+        },
+        {
+          "start": 48,
+          "end": 57,
+          "text": "BLACKPINK",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
-      "artistId": "bp-jennie",
+      "artistId": "person-6ec59eddfafab2fd",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 6,
+          "end": 8,
+          "text": "제니",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "jennie",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -61,9 +95,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-6ec59eddfafab2fd",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "bp-jennie",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 6,
@@ -97,40 +131,6 @@
           "start": 6,
           "end": 8,
           "text": "제니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "jennie",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 6,
-          "end": 8,
-          "text": "제니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "blackpink",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 42,
-          "end": 46,
-          "text": "블랙핑크",
-          "source": "title"
-        },
-        {
-          "start": 48,
-          "end": 57,
-          "text": "BLACKPINK",
           "source": "title"
         }
       ]

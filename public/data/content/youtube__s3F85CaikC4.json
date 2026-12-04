@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:24:57.093174Z",
+    "collectedAt": "2026-12-04T02:45:58.719691Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,8 +46,36 @@
   },
   "appearanceLinks": [
     {
+      "artistType": "group",
+      "artistId": "blackpink",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 0,
+          "end": 4,
+          "text": "블랙핑크",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
-      "artistId": "bp-jennie",
+      "artistId": "person-6ec59eddfafab2fd",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "제니",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "jennie",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -61,9 +89,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-6ec59eddfafab2fd",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "bp-jennie",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 5,
@@ -97,34 +125,6 @@
           "start": 5,
           "end": 7,
           "text": "제니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "jennie",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 5,
-          "end": 7,
-          "text": "제니",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "blackpink",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 0,
-          "end": 4,
-          "text": "블랙핑크",
           "source": "title"
         }
       ]

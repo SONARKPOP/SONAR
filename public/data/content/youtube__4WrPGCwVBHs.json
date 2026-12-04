@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:20:03.036229Z",
+    "collectedAt": "2026-12-04T02:42:49.105371Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -66,14 +66,20 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-845f9828c743c539",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "rescene-zena",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 15,
           "end": 17,
           "text": "제나",
+          "source": "title"
+        },
+        {
+          "start": 40,
+          "end": 44,
+          "text": "ZENA",
           "source": "title"
         }
       ]
@@ -94,20 +100,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "rescene-zena",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-845f9828c743c539",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 15,
           "end": 17,
           "text": "제나",
-          "source": "title"
-        },
-        {
-          "start": 40,
-          "end": 44,
-          "text": "ZENA",
           "source": "title"
         }
       ]

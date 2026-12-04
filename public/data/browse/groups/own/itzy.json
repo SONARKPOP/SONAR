@@ -82,20 +82,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 36,
-              "end": 37,
-              "text": "s",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "itzy",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -110,6 +96,20 @@
               "start": 6,
               "end": 10,
               "text": "ITZY",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 36,
+              "end": 37,
+              "text": "s",
               "source": "title"
             }
           ]
@@ -372,36 +372,10 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "tw-nayeon",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "person-8ce8dce26a64068c",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
-            {
-              "start": 45,
-              "end": 51,
-              "text": "NAYEON",
-              "source": "title"
-            },
-            {
-              "start": 53,
-              "end": 55,
-              "text": "나연",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "nayeon",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 45,
-              "end": 51,
-              "text": "NAYEON",
-              "source": "title"
-            },
             {
               "start": 53,
               "end": 55,
@@ -412,14 +386,20 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-8ce8dce26a64068c",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "tw-nayeon",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 53,
               "end": 55,
               "text": "나연",
+              "source": "title"
+            },
+            {
+              "start": 45,
+              "end": 51,
+              "text": "NAYEON",
               "source": "title"
             }
           ]
@@ -440,20 +420,20 @@
         },
         {
           "artistType": "group",
-          "artistId": "twice",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistId": "nayeon",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
-              "start": 39,
-              "end": 43,
-              "text": "트와이스",
+              "start": 53,
+              "end": 55,
+              "text": "나연",
               "source": "title"
             },
             {
-              "start": 32,
-              "end": 37,
-              "text": "TWICE",
+              "start": 45,
+              "end": 51,
+              "text": "NAYEON",
               "source": "title"
             }
           ]
@@ -482,6 +462,26 @@
               "start": 77,
               "end": 81,
               "text": "ITZY",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "twice",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 32,
+              "end": 37,
+              "text": "TWICE",
+              "source": "title"
+            },
+            {
+              "start": 39,
+              "end": 43,
+              "text": "트와이스",
               "source": "title"
             }
           ]

@@ -30,7 +30,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:25:20.176572Z",
+    "collectedAt": "2026-12-04T02:46:13.564732Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,15 +44,35 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-4e78c7a9714df5fd",
+      "artistType": "group",
+      "artistId": "dia",
       "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 43,
-          "end": 45,
-          "text": "디아",
+          "start": 38,
+          "end": 41,
+          "text": "DIA",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "pixy",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "픽시",
+          "source": "title"
+        },
+        {
+          "start": 1,
+          "end": 5,
+          "text": "PIXY",
           "source": "title"
         }
       ]
@@ -86,35 +106,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "pixy",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 1,
-          "end": 5,
-          "text": "PIXY",
-          "source": "title"
-        },
-        {
-          "start": 7,
-          "end": 9,
-          "text": "픽시",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "dia",
+      "artistType": "person",
+      "artistId": "person-4e78c7a9714df5fd",
       "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 38,
-          "end": 41,
-          "text": "DIA",
+          "start": 43,
+          "end": 45,
+          "text": "디아",
           "source": "title"
         }
       ]

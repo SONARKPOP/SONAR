@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:23:30.656058Z",
+    "collectedAt": "2026-12-04T02:45:03.193569Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,41 +46,15 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "red-velvet",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 8,
-          "end": 12,
-          "text": "레드벨벳",
-          "source": "title"
-        },
-        {
-          "start": 32,
-          "end": 42,
-          "text": "Red Velvet",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "joy",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-3fe6e94556a877e5",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 13,
           "end": 15,
           "text": "조이",
-          "source": "title"
-        },
-        {
-          "start": 43,
-          "end": 46,
-          "text": "JOY",
           "source": "title"
         }
       ]
@@ -106,15 +80,41 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-3fe6e94556a877e5",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "joy",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 13,
           "end": 15,
           "text": "조이",
+          "source": "title"
+        },
+        {
+          "start": 43,
+          "end": 46,
+          "text": "JOY",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "red-velvet",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 8,
+          "end": 12,
+          "text": "레드벨벳",
+          "source": "title"
+        },
+        {
+          "start": 32,
+          "end": 42,
+          "text": "Red Velvet",
           "source": "title"
         }
       ]

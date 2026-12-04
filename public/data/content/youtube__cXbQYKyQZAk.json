@@ -9,7 +9,6 @@
   "groupIds": [
     "dreamnote",
     "luv",
-    "oh-my-girl",
     "yooa"
   ],
   "memberIds": [
@@ -35,46 +34,18 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:23:25.574429Z",
+    "collectedAt": "2026-12-04T02:44:59.913893Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
     "external"
   ],
   "memberTagging": {
-    "policy": "title-only-v1",
+    "policy": "title-context-v2",
     "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "luv",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 57,
-          "end": 60,
-          "text": "Luv",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-d8ed16dd74b1c036",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 5,
-          "end": 8,
-          "text": "유아이",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "dreamnote",
@@ -97,14 +68,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "oh-my-girl-yooa",
+      "artistId": "person-d8ed16dd74b1c036",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 5,
-          "end": 7,
-          "text": "유아",
+          "end": 8,
+          "text": "유아이",
           "source": "title"
         }
       ]
@@ -119,6 +90,34 @@
           "start": 5,
           "end": 7,
           "text": "유아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "oh-my-girl-yooa",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 5,
+          "end": 7,
+          "text": "유아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "luv",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 57,
+          "end": 60,
+          "text": "Luv",
           "source": "title"
         }
       ]

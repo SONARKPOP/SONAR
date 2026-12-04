@@ -30,7 +30,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:24:44.437553Z",
+    "collectedAt": "2026-12-04T02:45:50.830223Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,20 +43,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 22,
-          "end": 28,
-          "text": "SECRET",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "bugaboo",
@@ -73,14 +59,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 22,
-          "end": 35,
-          "text": "SECRET NUMBER",
+          "end": 28,
+          "text": "SECRET",
           "source": "title"
         }
       ]
@@ -95,6 +81,20 @@
           "start": 46,
           "end": 53,
           "text": "woo!ah!",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 22,
+          "end": 35,
+          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]

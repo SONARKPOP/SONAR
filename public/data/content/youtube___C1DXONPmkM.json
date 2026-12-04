@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:23:07.491629Z",
+    "collectedAt": "2026-12-04T02:44:48.046996Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -70,10 +70,70 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-5c85d08c9f599797",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "hearts2hearts-stella",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
+        {
+          "start": 40,
+          "end": 46,
+          "text": "Stella",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-03f3b444749397e1",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 7,
+          "end": 11,
+          "text": "스텔라장",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "wjsn-seola",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 71,
+          "end": 76,
+          "text": "SEOLA",
+          "source": "title"
+        },
+        {
+          "start": 4,
+          "end": 6,
+          "text": "설아",
+          "source": "title"
+        },
+        {
+          "start": 60,
+          "end": 62,
+          "text": "설아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "seola",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 71,
+          "end": 76,
+          "text": "SEOLA",
+          "source": "title"
+        },
         {
           "start": 4,
           "end": 6,
@@ -110,9 +170,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "wjsn-seola",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-5c85d08c9f599797",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 4,
@@ -124,66 +184,6 @@
           "start": 60,
           "end": 62,
           "text": "설아",
-          "source": "title"
-        },
-        {
-          "start": 71,
-          "end": 76,
-          "text": "SEOLA",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "seola",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 4,
-          "end": 6,
-          "text": "설아",
-          "source": "title"
-        },
-        {
-          "start": 60,
-          "end": 62,
-          "text": "설아",
-          "source": "title"
-        },
-        {
-          "start": 71,
-          "end": 76,
-          "text": "SEOLA",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-03f3b444749397e1",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 7,
-          "end": 11,
-          "text": "스텔라장",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "hearts2hearts-stella",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 40,
-          "end": 46,
-          "text": "Stella",
           "source": "title"
         }
       ]

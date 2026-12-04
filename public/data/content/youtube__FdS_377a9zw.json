@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:21:08.549595Z",
+    "collectedAt": "2026-12-04T02:43:30.864998Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,28 +49,14 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "yuri",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 7,
-          "end": 11,
-          "text": "YURI",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "girls-generation-yuri",
+      "artistId": "kiss",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 7,
-          "end": 11,
-          "text": "YURI",
+          "start": 49,
+          "end": 51,
+          "text": "키스",
           "source": "title"
         }
       ]
@@ -130,15 +116,29 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "kiss",
+      "artistType": "person",
+      "artistId": "girls-generation-yuri",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 49,
-          "end": 51,
-          "text": "키스",
+          "start": 7,
+          "end": 11,
+          "text": "YURI",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "yuri",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 7,
+          "end": 11,
+          "text": "YURI",
           "source": "title"
         }
       ]

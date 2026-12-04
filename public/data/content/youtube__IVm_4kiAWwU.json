@@ -28,7 +28,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-03T20:21:25.492768Z",
+    "collectedAt": "2026-12-04T02:43:41.335820Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -56,17 +56,11 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "alice",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-82c8dfffcc8a320b",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
-        {
-          "start": 0,
-          "end": 5,
-          "text": "ALICE",
-          "source": "title"
-        },
         {
           "start": 7,
           "end": 10,
@@ -90,15 +84,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-82c8dfffcc8a320b",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "alice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 7,
           "end": 10,
           "text": "앨리스",
+          "source": "title"
+        },
+        {
+          "start": 0,
+          "end": 5,
+          "text": "ALICE",
           "source": "title"
         }
       ]
