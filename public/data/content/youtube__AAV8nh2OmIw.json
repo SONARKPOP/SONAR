@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:48:27.429699Z",
+    "collectedAt": "2026-12-04T19:31:13.173404Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -76,21 +76,35 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-4b927123d0b53a6e",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "girls-generation-yuri",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 8,
-          "end": 9,
-          "text": "안",
+          "start": 59,
+          "end": 61,
+          "text": "유리",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "yuri",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 59,
+          "end": 61,
+          "text": "유리",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "person-27bc1cec993a5183",
+      "artistId": "person-d987ed7f3b983b31",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -118,7 +132,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-d987ed7f3b983b31",
+      "artistId": "person-27bc1cec993a5183",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -132,28 +146,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "girls-generation-yuri",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-4b927123d0b53a6e",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 59,
-          "end": 61,
-          "text": "유리",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "yuri",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 59,
-          "end": 61,
-          "text": "유리",
+          "start": 8,
+          "end": 9,
+          "text": "안",
           "source": "title"
         }
       ]

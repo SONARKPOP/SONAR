@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:49:23.967383Z",
+    "collectedAt": "2026-12-04T19:32:01.610359Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,40 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 22,
+          "end": 35,
+          "text": "SECRET NUMBER",
+          "source": "title"
+        },
+        {
+          "start": 16,
+          "end": 21,
+          "text": "시크릿넘버",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 22,
+          "end": 28,
+          "text": "SECRET",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-701d4293d0cfe028",
@@ -73,8 +107,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "minzy",
+      "artistType": "person",
+      "artistId": "2ne1-minzy",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -87,8 +121,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-f2bb26067467ce0d",
+      "artistType": "group",
+      "artistId": "minzy",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -144,7 +178,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "2ne1-minzy",
+      "artistId": "person-f2bb26067467ce0d",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -152,40 +186,6 @@
           "start": 40,
           "end": 42,
           "text": "민지",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 22,
-          "end": 28,
-          "text": "SECRET",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 16,
-          "end": 21,
-          "text": "시크릿넘버",
-          "source": "title"
-        },
-        {
-          "start": 22,
-          "end": 35,
-          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]

@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:49:08.807526Z",
+    "collectedAt": "2026-12-04T19:31:48.858269Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,35 +45,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "nmixx",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 22,
-          "text": "NMIXX",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "nmixx-member-c8f92f89ce72",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 23,
-          "end": 28,
-          "text": "JIWOO",
-          "source": "title"
-        },
-        {
           "start": 29,
           "end": 31,
           "text": "지우",
+          "source": "title"
+        },
+        {
+          "start": 23,
+          "end": 28,
+          "text": "JIWOO",
           "source": "title"
         }
       ]
@@ -85,11 +71,25 @@
       "reason": "shared-name",
       "matches": [
         {
+          "start": 29,
+          "end": 31,
+          "text": "지우",
+          "source": "title"
+        },
+        {
           "start": 23,
           "end": 28,
           "text": "JIWOO",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-19d4669ff0a2009e",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
           "start": 29,
           "end": 31,
@@ -127,15 +127,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-19d4669ff0a2009e",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "nmixx",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 29,
-          "end": 31,
-          "text": "지우",
+          "start": 17,
+          "end": 22,
+          "text": "NMIXX",
           "source": "title"
         }
       ]

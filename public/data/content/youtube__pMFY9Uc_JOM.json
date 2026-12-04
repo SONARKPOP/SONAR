@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:51:05.245127Z",
+    "collectedAt": "2026-12-04T19:33:30.261098Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,6 +45,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 22,
+          "end": 26,
+          "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "tuide",
@@ -61,26 +75,6 @@
           "start": 29,
           "end": 34,
           "text": "TUIDE",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "miss-a-jia",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 35,
-          "end": 38,
-          "text": "JIA",
-          "source": "title"
-        },
-        {
-          "start": 14,
-          "end": 16,
-          "text": "지아",
           "source": "title"
         }
       ]
@@ -126,15 +120,21 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "miss-a-jia",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 22,
-          "end": 26,
-          "text": "KISS",
+          "start": 35,
+          "end": 38,
+          "text": "JIA",
+          "source": "title"
+        },
+        {
+          "start": 14,
+          "end": 16,
+          "text": "지아",
           "source": "title"
         }
       ]

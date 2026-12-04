@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:48:37.024058Z",
+    "collectedAt": "2026-12-04T19:31:21.394893Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,7 +47,21 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "nayeon",
+      "artistId": "twice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 38,
+          "end": 43,
+          "text": "TWICE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "tw-nayeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -80,8 +94,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "tw-nayeon",
+      "artistType": "group",
+      "artistId": "nayeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -109,20 +123,6 @@
           "start": 34,
           "end": 36,
           "text": "나연",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "twice",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 38,
-          "end": 43,
-          "text": "TWICE",
           "source": "title"
         }
       ]

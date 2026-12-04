@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:51:40.594824Z",
+    "collectedAt": "2026-12-04T19:34:00.891345Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,10 +45,24 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-8afd0dc999a5a3e5",
+      "artistType": "group",
+      "artistId": "unis",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 17,
+          "end": 21,
+          "text": "UNIS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-ed0cab837e2af662",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 27,
@@ -74,28 +88,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-ed0cab837e2af662",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-8afd0dc999a5a3e5",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 27,
           "end": 29,
           "text": "나나",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "unis",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 17,
-          "end": 21,
-          "text": "UNIS",
           "source": "title"
         }
       ]

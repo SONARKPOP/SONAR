@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:49:38.914769Z",
+    "collectedAt": "2026-12-04T19:32:15.019571Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -50,7 +50,27 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "soyou",
+      "artistId": "triples",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 1,
+          "end": 6,
+          "text": "트리플에스",
+          "source": "title"
+        },
+        {
+          "start": 32,
+          "end": 39,
+          "text": "tripleS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "sistar-soyou",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
@@ -63,8 +83,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "sistar-soyou",
+      "artistType": "group",
+      "artistId": "soyou",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
@@ -86,26 +106,6 @@
           "start": 14,
           "end": 16,
           "text": "니엔",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "triples",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 32,
-          "end": 39,
-          "text": "tripleS",
-          "source": "title"
-        },
-        {
-          "start": 1,
-          "end": 6,
-          "text": "트리플에스",
           "source": "title"
         }
       ]

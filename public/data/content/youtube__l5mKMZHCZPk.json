@@ -30,7 +30,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:50:49.368654Z",
+    "collectedAt": "2026-12-04T19:33:16.287143Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,27 +45,35 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "kiss-of-life",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 1,
-          "end": 13,
-          "text": "KISS OF LIFE",
+          "end": 5,
+          "text": "KISS",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "iu",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
         {
-          "start": 52,
-          "end": 59,
-          "text": "키스오브라이프",
+          "start": 15,
+          "end": 18,
+          "text": "아이유",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "kiss-of-life-member-da7f28bccc9c",
+      "artistId": "person-ecfa150b92cf2ae4",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -79,7 +87,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-ecfa150b92cf2ae4",
+      "artistId": "kiss-of-life-member-da7f28bccc9c",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -107,28 +115,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "kiss-of-life",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
+        {
+          "start": 52,
+          "end": 59,
+          "text": "키스오브라이프",
+          "source": "title"
+        },
         {
           "start": 1,
-          "end": 5,
-          "text": "KISS",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "iu",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 15,
-          "end": 18,
-          "text": "아이유",
+          "end": 13,
+          "text": "KISS OF LIFE",
           "source": "title"
         }
       ]

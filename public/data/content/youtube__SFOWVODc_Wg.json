@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:49:35.513793Z",
+    "collectedAt": "2026-12-04T19:32:12.099629Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -54,15 +54,29 @@
       "reason": "everyday-name",
       "matches": [
         {
+          "start": 23,
+          "end": 29,
+          "text": "SECRET",
+          "source": "title"
+        },
+        {
           "start": 37,
           "end": 40,
           "text": "시크릿",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
         {
           "start": 23,
-          "end": 29,
-          "text": "SECRET",
+          "end": 36,
+          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]
@@ -97,9 +111,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-2a4565a52c659d5c",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-f8793566a6aa3099",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 44,
@@ -111,9 +125,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-f8793566a6aa3099",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-2a4565a52c659d5c",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 44,
@@ -138,8 +152,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "minzy",
+      "artistType": "person",
+      "artistId": "2ne1-minzy",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -152,8 +166,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-f2bb26067467ce0d",
+      "artistType": "group",
+      "artistId": "minzy",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -209,7 +223,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "2ne1-minzy",
+      "artistId": "person-f2bb26067467ce0d",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -217,20 +231,6 @@
           "start": 52,
           "end": 54,
           "text": "민지",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 23,
-          "end": 36,
-          "text": "SECRET NUMBER",
           "source": "title"
         }
       ]

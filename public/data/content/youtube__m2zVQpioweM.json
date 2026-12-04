@@ -31,7 +31,7 @@
   "actualEndTime": "2023-08-04T04:54:46Z",
   "scheduledStartTime": "2023-08-04T04:00:00Z",
   "source": {
-    "collectedAt": "2026-12-04T07:50:52.537764Z",
+    "collectedAt": "2026-12-04T19:33:19.073200Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-e6f0dc1d3084a1cf",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 18,
+          "end": 20,
+          "text": "아린",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-e50ccba19f0ec7d0",
@@ -59,15 +73,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-e6f0dc1d3084a1cf",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "oh-my-girl",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 18,
-          "end": 20,
-          "text": "아린",
+          "start": 21,
+          "end": 25,
+          "text": "오마이걸",
           "source": "title"
         }
       ]
@@ -96,20 +110,6 @@
           "start": 15,
           "end": 17,
           "text": "미미",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "oh-my-girl",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 21,
-          "end": 25,
-          "text": "오마이걸",
           "source": "title"
         }
       ]

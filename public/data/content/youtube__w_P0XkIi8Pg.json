@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:51:31.582347Z",
+    "collectedAt": "2026-12-04T19:33:53.437782Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,40 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "secret-number",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 15,
+          "end": 20,
+          "text": "시크릿넘버",
+          "source": "title"
+        },
+        {
+          "start": 0,
+          "end": 13,
+          "text": "SECRET NUMBER",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 0,
+          "end": 6,
+          "text": "SECRET",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "nj-minji",
@@ -59,8 +93,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "minzy",
+      "artistType": "person",
+      "artistId": "2ne1-minzy",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -73,8 +107,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-f2bb26067467ce0d",
+      "artistType": "group",
+      "artistId": "minzy",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -130,7 +164,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "2ne1-minzy",
+      "artistId": "person-f2bb26067467ce0d",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -143,36 +177,22 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "saturday",
+      "artistType": "person",
+      "artistId": "person-57edb890371ab96b",
       "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 30,
-          "end": 38,
-          "text": "Saturday",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 0,
-          "end": 6,
-          "text": "SECRET",
+          "start": 57,
+          "end": 59,
+          "text": "레아",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "person",
-      "artistId": "person-57edb890371ab96b",
+      "artistId": "person-f8793566a6aa3099",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -199,35 +219,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-f8793566a6aa3099",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 57,
-          "end": 59,
-          "text": "레아",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
-      "artistId": "secret-number",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "saturday",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 15,
-          "end": 20,
-          "text": "시크릿넘버",
-          "source": "title"
-        },
-        {
-          "start": 0,
-          "end": 13,
-          "text": "SECRET NUMBER",
+          "start": 30,
+          "end": 38,
+          "text": "Saturday",
           "source": "title"
         }
       ]

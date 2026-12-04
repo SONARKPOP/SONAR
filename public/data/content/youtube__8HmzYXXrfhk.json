@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:48:20.752816Z",
+    "collectedAt": "2026-12-04T19:31:07.398605Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,7 +47,27 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "nayeon",
+      "artistId": "twice",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 26,
+          "end": 31,
+          "text": "TWICE",
+          "source": "title"
+        },
+        {
+          "start": 64,
+          "end": 68,
+          "text": "트와이스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "tw-nayeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -86,8 +106,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "tw-nayeon",
+      "artistType": "group",
+      "artistId": "nayeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -127,7 +147,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-93f1f4e0118a5b58",
+      "artistId": "person-a62ad8bf482db100",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -141,7 +161,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-a62ad8bf482db100",
+      "artistId": "person-93f1f4e0118a5b58",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -163,26 +183,6 @@
           "start": 0,
           "end": 2,
           "text": "여름",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "twice",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 26,
-          "end": 31,
-          "text": "TWICE",
-          "source": "title"
-        },
-        {
-          "start": 64,
-          "end": 68,
-          "text": "트와이스",
           "source": "title"
         }
       ]

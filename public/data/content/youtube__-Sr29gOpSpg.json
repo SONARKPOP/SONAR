@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:47:47.063557Z",
+    "collectedAt": "2026-12-04T19:30:38.930231Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,20 +43,14 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "kiss-of-life",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 29,
-          "end": 41,
-          "text": "KISS OF LIFE",
-          "source": "title"
-        },
-        {
-          "start": 53,
-          "end": 60,
-          "text": "키스오브라이프",
+          "end": 33,
+          "text": "KISS",
           "source": "title"
         }
       ]
@@ -91,14 +85,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "kiss-of-life",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
+          "start": 53,
+          "end": 60,
+          "text": "키스오브라이프",
+          "source": "title"
+        },
+        {
           "start": 29,
-          "end": 33,
-          "text": "KISS",
+          "end": 41,
+          "text": "KISS OF LIFE",
           "source": "title"
         }
       ]

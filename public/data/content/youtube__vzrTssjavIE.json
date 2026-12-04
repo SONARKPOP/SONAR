@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:51:29.462201Z",
+    "collectedAt": "2026-12-04T19:33:51.534407Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,6 +47,26 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "yena",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 29,
+          "end": 33,
+          "text": "Yena",
+          "source": "title"
+        },
+        {
+          "start": 34,
+          "end": 37,
+          "text": "최예나",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "izone-yena",
@@ -69,34 +89,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "yena",
+      "artistId": "izone",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 29,
-          "end": 33,
-          "text": "Yena",
-          "source": "title"
-        },
-        {
-          "start": 34,
-          "end": 37,
-          "text": "최예나",
+          "start": 17,
+          "end": 23,
+          "text": "IZ*ONE",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "group",
-      "artistId": "swan",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 65,
-          "end": 69,
-          "text": "Swan",
+          "start": 45,
+          "end": 51,
+          "text": "Secret",
           "source": "title"
         }
       ]
@@ -117,28 +131,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "secret",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 45,
-          "end": 51,
-          "text": "Secret",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "izone",
+      "artistId": "swan",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 17,
-          "end": 23,
-          "text": "IZ*ONE",
+          "start": 65,
+          "end": 69,
+          "text": "Swan",
           "source": "title"
         }
       ]
