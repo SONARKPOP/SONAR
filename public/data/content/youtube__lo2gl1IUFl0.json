@@ -48,6 +48,26 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "izna",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 11,
+          "end": 14,
+          "text": "이즈나",
+          "source": "title"
+        },
+        {
+          "start": 46,
+          "end": 50,
+          "text": "izna",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "kara",
       "state": "mention",
       "reason": "original-artist-or-comparison",
@@ -76,29 +96,9 @@
     },
     {
       "artistType": "group",
-      "artistId": "izna",
+      "artistId": "min",
       "state": "inferred",
       "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 11,
-          "end": 14,
-          "text": "이즈나",
-          "source": "title"
-        },
-        {
-          "start": 46,
-          "end": 50,
-          "text": "izna",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "miss-a-min",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 60,
@@ -109,10 +109,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "min",
+      "artistType": "person",
+      "artistId": "miss-a-min",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 60,
