@@ -8,8 +8,7 @@
   "publishedAt": "2026-11-30T09:11:24Z",
   "groupIds": [
     "izna",
-    "min",
-    "miss-a"
+    "min"
   ],
   "memberIds": [
     "miss-a-min",
@@ -43,25 +42,11 @@
   ],
   "externalType": "song",
   "memberTagging": {
-    "policy": "title-only-v1",
+    "policy": "title-context-v2",
     "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "person",
-      "artistId": "person-ad73a6c022a8838f",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 31,
-          "end": 34,
-          "text": "방지민",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "izna",
@@ -83,6 +68,20 @@
       ]
     },
     {
+      "artistType": "group",
+      "artistId": "min",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 22,
+          "end": 25,
+          "text": "MIN",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
       "artistId": "miss-a-min",
       "state": "inferred",
@@ -97,15 +96,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "min",
+      "artistType": "person",
+      "artistId": "person-ad73a6c022a8838f",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 22,
-          "end": 25,
-          "text": "MIN",
+          "start": 31,
+          "end": 34,
+          "text": "방지민",
           "source": "title"
         }
       ]

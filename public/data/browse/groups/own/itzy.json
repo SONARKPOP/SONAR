@@ -81,15 +81,21 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "itzy-member-9a631d0b740b",
+          "artistType": "group",
+          "artistId": "itzy",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 22,
-              "end": 28,
-              "text": "Ryujin",
+              "start": 1,
+              "end": 5,
+              "text": "ITZY",
+              "source": "title"
+            },
+            {
+              "start": 6,
+              "end": 10,
+              "text": "ITZY",
               "source": "title"
             }
           ]
@@ -109,21 +115,15 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "itzy",
+          "artistType": "person",
+          "artistId": "itzy-member-9a631d0b740b",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 1,
-              "end": 5,
-              "text": "ITZY",
-              "source": "title"
-            },
-            {
-              "start": 6,
-              "end": 10,
-              "text": "ITZY",
+              "start": 22,
+              "end": 28,
+              "text": "Ryujin",
               "source": "title"
             }
           ]
@@ -373,6 +373,46 @@
       "appearanceLinks": [
         {
           "artistType": "person",
+          "artistId": "tw-nayeon",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 53,
+              "end": 55,
+              "text": "나연",
+              "source": "title"
+            },
+            {
+              "start": 45,
+              "end": 51,
+              "text": "NAYEON",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "nayeon",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 53,
+              "end": 55,
+              "text": "나연",
+              "source": "title"
+            },
+            {
+              "start": 45,
+              "end": 51,
+              "text": "NAYEON",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-b7086b233a866c09",
           "state": "needs_review",
           "reason": "shared-name",
@@ -401,40 +441,20 @@
         },
         {
           "artistType": "group",
-          "artistId": "nayeon",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 53,
-              "end": 55,
-              "text": "나연",
-              "source": "title"
-            },
-            {
-              "start": 45,
-              "end": 51,
-              "text": "NAYEON",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "tw-nayeon",
+          "artistId": "twice",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 53,
-              "end": 55,
-              "text": "나연",
+              "start": 39,
+              "end": 43,
+              "text": "트와이스",
               "source": "title"
             },
             {
-              "start": 45,
-              "end": 51,
-              "text": "NAYEON",
+              "start": 32,
+              "end": 37,
+              "text": "TWICE",
               "source": "title"
             }
           ]
@@ -449,26 +469,6 @@
               "start": 77,
               "end": 81,
               "text": "ITZY",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "twice",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 32,
-              "end": 37,
-              "text": "TWICE",
-              "source": "title"
-            },
-            {
-              "start": 39,
-              "end": 43,
-              "text": "트와이스",
               "source": "title"
             }
           ]
