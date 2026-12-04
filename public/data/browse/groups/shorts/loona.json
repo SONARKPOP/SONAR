@@ -63,6 +63,7 @@
       "title": "Hysteric challenge with #LEESOL 😻💗 of #KiiiKiii #Hysteric #Yves",
       "publishedAt": "2026-12-02T12:30:02Z",
       "groupIds": [
+        "kiiikiii",
         "yves"
       ],
       "memberIds": [
@@ -85,24 +86,10 @@
       "durationLabel": "28s",
       "memberTagging": {
         "policy": "title-context-v2",
-        "source": "unclassified",
+        "source": "title",
         "appearanceVerified": false
       },
       "appearanceLinks": [
-        {
-          "artistType": "person",
-          "artistId": "kiiikiii-leesol",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 25,
-              "end": 31,
-              "text": "LEESOL",
-              "source": "title"
-            }
-          ]
-        },
         {
           "artistType": "person",
           "artistId": "loona-yves",
@@ -134,13 +121,27 @@
         {
           "artistType": "group",
           "artistId": "kiiikiii",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
               "start": 39,
               "end": 47,
               "text": "KiiiKiii",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "kiiikiii-leesol",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 25,
+              "end": 31,
+              "text": "LEESOL",
               "source": "title"
             }
           ]
@@ -225,10 +226,10 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "chuu",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistType": "person",
+          "artistId": "loona-chuu",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
               "start": 15,
@@ -239,10 +240,10 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "loona-chuu",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "chuu",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
               "start": 15,
@@ -311,20 +312,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "tuide",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 25,
-              "end": 30,
-              "text": "TUIDE",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "tuide-seoyeon",
           "state": "inferred",
@@ -340,9 +327,23 @@
         },
         {
           "artistType": "group",
-          "artistId": "chuu",
-          "state": "mention",
-          "reason": "official-owner-reference",
+          "artistId": "tuide",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 25,
+              "end": 30,
+              "text": "TUIDE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "loona-chuu",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
               "start": 15,
@@ -353,10 +354,10 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "loona-chuu",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistType": "group",
+          "artistId": "chuu",
+          "state": "mention",
+          "reason": "official-owner-reference",
           "matches": [
             {
               "start": 15,

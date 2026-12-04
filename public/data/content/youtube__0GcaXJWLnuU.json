@@ -59,6 +59,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "girls-generation",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 60,
+          "end": 64,
+          "text": "소녀시대",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "hyo",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -98,24 +112,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "girls-generation",
+      "artistType": "person",
+      "artistId": "girls-generation-taeyeon",
       "state": "inferred",
       "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 60,
-          "end": 64,
-          "text": "소녀시대",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "taeyeon",
-      "state": "mention",
-      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 28,
@@ -132,10 +132,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "girls-generation-taeyeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "taeyeon",
+      "state": "mention",
+      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 28,
