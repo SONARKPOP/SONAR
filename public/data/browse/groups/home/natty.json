@@ -93,7 +93,6 @@
       "publishedAt": "2026-04-18T09:01:10Z",
       "groupIds": [
         "kiss",
-        "kiss-of-life",
         "natty"
       ],
       "memberIds": [
@@ -123,34 +122,6 @@
         "appearanceVerified": false
       },
       "appearanceLinks": [
-        {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 59,
-              "end": 63,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 59,
-              "end": 71,
-              "text": "KISS OF LIFE",
-              "source": "title"
-            }
-          ]
-        },
         {
           "artistType": "person",
           "artistId": "kiss-of-life-member-272247fb290a",
@@ -210,6 +181,34 @@
               "source": "title"
             }
           ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 59,
+              "end": 71,
+              "text": "KISS OF LIFE",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 59,
+              "end": 63,
+              "text": "KISS",
+              "source": "title"
+            }
+          ]
         }
       ],
       "externalId": "nT-fZhGywDY",
@@ -264,15 +263,41 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "kiss",
+          "artistType": "person",
+          "artistId": "kiss-of-life-natty",
           "state": "inferred",
-          "reason": "group-or-channel-context",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 17,
-              "end": 21,
-              "text": "KISS",
+              "start": 36,
+              "end": 38,
+              "text": "나띠",
+              "source": "title"
+            },
+            {
+              "start": 30,
+              "end": 35,
+              "text": "NATTY",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "natty",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 36,
+              "end": 38,
+              "text": "나띠",
+              "source": "title"
+            },
+            {
+              "start": 30,
+              "end": 35,
+              "text": "NATTY",
               "source": "title"
             }
           ]
@@ -292,41 +317,15 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "kiss-of-life-natty",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 30,
-              "end": 35,
-              "text": "NATTY",
-              "source": "title"
-            },
-            {
-              "start": 36,
-              "end": 38,
-              "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "group",
-          "artistId": "natty",
+          "artistId": "kiss",
           "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 30,
-              "end": 35,
-              "text": "NATTY",
-              "source": "title"
-            },
-            {
-              "start": 36,
-              "end": 38,
-              "text": "나띠",
+              "start": 17,
+              "end": 21,
+              "text": "KISS",
               "source": "title"
             }
           ]
