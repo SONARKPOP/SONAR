@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T01:51:24.508811Z",
+    "collectedAt": "2026-12-05T03:25:26.052380Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,10 +47,24 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-d70508a044bfe45b",
+      "artistType": "group",
+      "artistId": "atheart",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 16,
+          "end": 19,
+          "text": "앳하트",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "seohyun",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 20,
@@ -75,29 +89,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "seohyun",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "person",
+      "artistId": "person-d70508a044bfe45b",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 20,
           "end": 22,
           "text": "서현",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "atheart",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 16,
-          "end": 19,
-          "text": "앳하트",
           "source": "title"
         }
       ]

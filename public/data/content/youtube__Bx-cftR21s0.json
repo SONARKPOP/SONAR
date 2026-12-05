@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T01:51:25.958918Z",
+    "collectedAt": "2026-12-05T03:25:28.500769Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,26 +43,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "bling-bling",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 1,
-          "end": 5,
-          "text": "블링블링",
-          "source": "title"
-        },
-        {
-          "start": 7,
-          "end": 18,
-          "text": "Bling Bling",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "person",
       "artistId": "meovv-narin",
@@ -85,9 +65,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-8726e3edd629ba38",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-c8a0415b7d75843d",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 34,
@@ -113,14 +93,34 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-c8a0415b7d75843d",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-8726e3edd629ba38",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 34,
           "end": 36,
           "text": "나린",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "bling-bling",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 7,
+          "end": 18,
+          "text": "Bling Bling",
+          "source": "title"
+        },
+        {
+          "start": 1,
+          "end": 5,
+          "text": "블링블링",
           "source": "title"
         }
       ]

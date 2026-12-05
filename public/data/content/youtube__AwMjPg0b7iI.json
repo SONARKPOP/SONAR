@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T01:51:22.454719Z",
+    "collectedAt": "2026-12-05T03:25:23.878549Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,26 +45,6 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "tuide",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 11,
-          "end": 14,
-          "text": "튜이드",
-          "source": "title"
-        },
-        {
-          "start": 33,
-          "end": 38,
-          "text": "TUIDE",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "kiss",
@@ -81,16 +61,10 @@
     },
     {
       "artistType": "person",
-      "artistId": "tuide-seah",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-5dd38a7b2da9157e",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
-        {
-          "start": 39,
-          "end": 43,
-          "text": "SEAH",
-          "source": "title"
-        },
         {
           "start": 15,
           "end": 17,
@@ -101,14 +75,40 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-5dd38a7b2da9157e",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "tuide-seah",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 15,
           "end": 17,
           "text": "세아",
+          "source": "title"
+        },
+        {
+          "start": 39,
+          "end": 43,
+          "text": "SEAH",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "tuide",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 33,
+          "end": 38,
+          "text": "TUIDE",
+          "source": "title"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "text": "튜이드",
           "source": "title"
         }
       ]

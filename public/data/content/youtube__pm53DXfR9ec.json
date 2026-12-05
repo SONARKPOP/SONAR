@@ -30,7 +30,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T01:53:38.396504Z",
+    "collectedAt": "2026-12-05T03:28:24.662824Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,6 +43,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "episode",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 32,
+          "end": 39,
+          "text": "Episode",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "gg-3ea891caaee2e6ac",
@@ -58,55 +72,41 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "natty",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 21,
-          "end": 23,
-          "text": "나띠",
-          "source": "title"
-        },
-        {
-          "start": 14,
-          "end": 19,
-          "text": "NATTY",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "kiss-of-life-natty",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 21,
-          "end": 23,
-          "text": "나띠",
-          "source": "title"
-        },
-        {
           "start": 14,
           "end": 19,
           "text": "NATTY",
+          "source": "title"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "text": "나띠",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "group",
-      "artistId": "episode",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "natty",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 32,
-          "end": 39,
-          "text": "Episode",
+          "start": 14,
+          "end": 19,
+          "text": "NATTY",
+          "source": "title"
+        },
+        {
+          "start": 21,
+          "end": 23,
+          "text": "나띠",
           "source": "title"
         }
       ]

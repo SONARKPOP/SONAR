@@ -31,7 +31,7 @@
   "actualEndTime": "2024-02-28T13:59:28Z",
   "scheduledStartTime": "2024-02-28T13:05:00Z",
   "source": {
-    "collectedAt": "2026-12-05T01:51:48.990895Z",
+    "collectedAt": "2026-12-05T03:25:59.359635Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -59,15 +59,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-c50c1d5da305252d",
+      "artistType": "group",
+      "artistId": "sugar",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 56,
-          "end": 58,
-          "text": "빛나",
+          "start": 12,
+          "end": 17,
+          "text": "Sugar",
           "source": "title"
         }
       ]
@@ -75,20 +75,6 @@
     {
       "artistType": "person",
       "artistId": "hitgs-vv",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 26,
-          "end": 28,
-          "text": "비비",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "bibi",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -116,14 +102,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "sugar",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "bibi",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 12,
-          "end": 17,
-          "text": "Sugar",
+          "start": 26,
+          "end": 28,
+          "text": "비비",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-c50c1d5da305252d",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 56,
+          "end": 58,
+          "text": "빛나",
           "source": "title"
         }
       ]

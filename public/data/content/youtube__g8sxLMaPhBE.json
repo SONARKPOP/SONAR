@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T01:53:06.936133Z",
+    "collectedAt": "2026-12-05T03:27:42.359960Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,15 +44,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-b832aad57724cb63",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistType": "group",
+      "artistId": "wendy",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 17,
-          "end": 18,
-          "text": "달",
+          "start": 4,
+          "end": 9,
+          "text": "WENDY",
+          "source": "title"
+        },
+        {
+          "start": 0,
+          "end": 2,
+          "text": "웬디",
           "source": "title"
         }
       ]
@@ -78,33 +84,19 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "wendy",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistType": "person",
+      "artistId": "person-b832aad57724cb63",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 4,
-          "end": 9,
-          "text": "WENDY",
-          "source": "title"
-        },
-        {
-          "start": 0,
-          "end": 2,
-          "text": "웬디",
+          "start": 17,
+          "end": 18,
+          "text": "달",
           "source": "title"
         }
       ]
     }
-  ],
-  "careerGroupIds": [
-    "got-the-beat",
-    "red-velvet"
-  ],
-  "displayCareerGroupIds": [
-    "got-the-beat",
-    "red-velvet"
   ],
   "externalId": "g8sxLMaPhBE",
   "sourceUrl": "https://www.youtube.com/watch?v=g8sxLMaPhBE",
@@ -117,5 +109,13 @@
   "teaserType": "",
   "contentLength": "short",
   "hierarchyVersion": 2,
-  "musicBroadcast": false
+  "musicBroadcast": false,
+  "careerGroupIds": [
+    "got-the-beat",
+    "red-velvet"
+  ],
+  "displayCareerGroupIds": [
+    "got-the-beat",
+    "red-velvet"
+  ]
 }

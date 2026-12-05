@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T01:53:57.167711Z",
+    "collectedAt": "2026-12-05T03:28:49.126245Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -64,14 +64,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "ive",
+      "artistId": "triples",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 46,
-          "end": 49,
-          "text": "IVE",
+          "start": 33,
+          "end": 40,
+          "text": "tripleS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-2300f45a248fc299",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 0,
+          "end": 2,
+          "text": "세계",
           "source": "title"
         }
       ]
@@ -106,28 +120,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "triples",
+      "artistId": "ive",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 33,
-          "end": 40,
-          "text": "tripleS",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-2300f45a248fc299",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 0,
-          "end": 2,
-          "text": "세계",
+          "start": 46,
+          "end": 49,
+          "text": "IVE",
           "source": "title"
         }
       ]

@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T01:51:06.252657Z",
+    "collectedAt": "2026-12-05T03:25:02.458724Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,17 +45,31 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "itzy-member-76c6aafcc89c",
+      "artistType": "group",
+      "artistId": "itzy",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 42,
-          "end": 45,
-          "text": "LIA",
+          "start": 37,
+          "end": 41,
+          "text": "ITZY",
           "source": "title"
         },
+        {
+          "start": 11,
+          "end": 13,
+          "text": "있지",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-e0dfa5918b67a1d3",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
           "start": 14,
           "end": 16,
@@ -80,34 +94,20 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-e0dfa5918b67a1d3",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "itzy-member-76c6aafcc89c",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 14,
           "end": 16,
           "text": "리아",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "itzy",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 11,
-          "end": 13,
-          "text": "있지",
-          "source": "title"
         },
         {
-          "start": 37,
-          "end": 41,
-          "text": "ITZY",
+          "start": 42,
+          "end": 45,
+          "text": "LIA",
           "source": "title"
         }
       ]
