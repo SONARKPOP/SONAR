@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T19:32:55.187870Z",
+    "collectedAt": "2026-12-05T01:53:01.929302Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -56,15 +56,29 @@
       "reason": "group-or-channel-context",
       "matches": [
         {
+          "start": 10,
+          "end": 20,
+          "text": "Red Velvet",
+          "source": "title"
+        },
+        {
           "start": 21,
           "end": 25,
           "text": "레드벨벳",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "red-velvet-joy",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
         {
-          "start": 10,
-          "end": 20,
-          "text": "Red Velvet",
+          "start": 0,
+          "end": 2,
+          "text": "조이",
           "source": "title"
         }
       ]
@@ -99,14 +113,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "red-velvet-joy",
+      "artistId": "red-velvet-wendy",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 0,
-          "end": 2,
-          "text": "조이",
+          "start": 6,
+          "end": 8,
+          "text": "웬디",
           "source": "title"
         }
       ]
@@ -127,21 +141,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "red-velvet-wendy",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 6,
-          "end": 8,
-          "text": "웬디",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "seulgi",
+      "artistId": "red-velvet-seulgi",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -154,8 +154,8 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "red-velvet-seulgi",
+      "artistType": "group",
+      "artistId": "seulgi",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [

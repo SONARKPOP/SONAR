@@ -30,7 +30,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T19:32:40.780955Z",
+    "collectedAt": "2026-12-05T01:52:47.536310Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,10 +44,44 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "nmixx-member-c8f92f89ce72",
+      "artistType": "group",
+      "artistId": "nmixx",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 38,
+          "end": 43,
+          "text": "NMIXX",
+          "source": "title"
+        },
+        {
+          "start": 44,
+          "end": 47,
+          "text": "엔믹스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-922af2015e8a4066",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 22,
+          "end": 24,
+          "text": "지우",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-cbbb12691140e223",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 22,
@@ -87,48 +121,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-cbbb12691140e223",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 22,
-          "end": 24,
-          "text": "지우",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-922af2015e8a4066",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 22,
-          "end": 24,
-          "text": "지우",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "nmixx",
+      "artistId": "nmixx-member-c8f92f89ce72",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 44,
-          "end": 47,
-          "text": "엔믹스",
-          "source": "title"
-        },
-        {
-          "start": 38,
-          "end": 43,
-          "text": "NMIXX",
+          "start": 22,
+          "end": 24,
+          "text": "지우",
           "source": "title"
         }
       ]

@@ -35,7 +35,7 @@
   "actualEndTime": "2025-09-05T09:35:34Z",
   "scheduledStartTime": "2025-09-05T09:00:00Z",
   "source": {
-    "collectedAt": "2026-12-04T19:32:47.035593Z",
+    "collectedAt": "2026-12-05T01:52:53.734189Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,15 +48,43 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "younha",
+      "artistType": "person",
+      "artistId": "ive-leeseo",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 24,
-          "end": 26,
-          "text": "윤하",
+          "start": 16,
+          "end": 18,
+          "text": "이서",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-85a74b9d1650b4e3",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 16,
+          "end": 18,
+          "text": "이서",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "ive-liz",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 12,
+          "end": 14,
+          "text": "리즈",
           "source": "title"
         }
       ]
@@ -90,43 +118,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "ive-liz",
+      "artistType": "group",
+      "artistId": "younha",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 12,
-          "end": 14,
-          "text": "리즈",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "ive-leeseo",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 16,
-          "end": 18,
-          "text": "이서",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-85a74b9d1650b4e3",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 16,
-          "end": 18,
-          "text": "이서",
+          "start": 24,
+          "end": 26,
+          "text": "윤하",
           "source": "title"
         }
       ]

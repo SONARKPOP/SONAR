@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T19:33:48.423926Z",
+    "collectedAt": "2026-12-05T01:53:55.663704Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,6 +43,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "gg-3ea891caaee2e6ac",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 13,
+          "end": 14,
+          "text": "s",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "kiiikiii-leesol",
@@ -65,28 +79,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "kiiikiii",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 13,
-          "end": 14,
-          "text": "s",
+          "start": 69,
+          "end": 77,
+          "text": "KiiiKiii",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-815d706a03b7cda9",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
+        },
         {
-          "start": 91,
-          "end": 93,
-          "text": "이솔",
+          "start": 79,
+          "end": 81,
+          "text": "키키",
           "source": "title"
         }
       ]
@@ -106,21 +112,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "kiiikiii",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-815d706a03b7cda9",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 79,
-          "end": 81,
-          "text": "키키",
-          "source": "title"
-        },
-        {
-          "start": 69,
-          "end": 77,
-          "text": "KiiiKiii",
+          "start": 91,
+          "end": 93,
+          "text": "이솔",
           "source": "title"
         }
       ]

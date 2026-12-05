@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T19:31:01.117312Z",
+    "collectedAt": "2026-12-05T01:51:08.006080Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "secret",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 0,
+          "end": 6,
+          "text": "SECRET",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "secret-number",
@@ -66,28 +80,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "secret",
+      "artistId": "saturday",
       "state": "needs_review",
       "reason": "everyday-name",
       "matches": [
         {
-          "start": 0,
-          "end": 6,
-          "text": "SECRET",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-487f9ac252bdd2c1",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 54,
-          "end": 56,
-          "text": "진희",
+          "start": 30,
+          "end": 38,
+          "text": "Saturday",
           "source": "title"
         }
       ]
@@ -108,6 +108,20 @@
     },
     {
       "artistType": "person",
+      "artistId": "person-487f9ac252bdd2c1",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 54,
+          "end": 56,
+          "text": "진희",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
       "artistId": "person-287b4bd95d98a04a",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -116,20 +130,6 @@
           "start": 57,
           "end": 58,
           "text": "주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "saturday",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 30,
-          "end": 38,
-          "text": "Saturday",
           "source": "title"
         }
       ]

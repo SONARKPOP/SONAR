@@ -266,6 +266,32 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "kiiras",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": "키라스",
+              "source": "title"
+            },
+            {
+              "start": 36,
+              "end": 39,
+              "text": "키라스",
+              "source": "title"
+            },
+            {
+              "start": 28,
+              "end": 34,
+              "text": "KIIRAS",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "hitgs-iyoo",
           "state": "needs_review",
@@ -306,32 +332,6 @@
               "source": "title"
             }
           ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiiras",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 3,
-              "text": "키라스",
-              "source": "title"
-            },
-            {
-              "start": 36,
-              "end": 39,
-              "text": "키라스",
-              "source": "title"
-            },
-            {
-              "start": 28,
-              "end": 34,
-              "text": "KIIRAS",
-              "source": "title"
-            }
-          ]
         }
       ],
       "externalId": "BXQ4NwAWuDY",
@@ -358,7 +358,6 @@
       "title": "#HEARTOFWOMAN #LIRI 님과 장난 섞인 𝒑𝒐𝒔𝒆 ₊˚⊹♡ @heartofwoman_officl  #KIIRAS #OVER_U #KIIRAS_OVER_U",
       "publishedAt": "2026-12-04T04:00:30Z",
       "groupIds": [
-        "heart-of-woman",
         "kiiras"
       ],
       "memberIds": [
@@ -385,20 +384,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "heart-of-woman",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 1,
-              "end": 13,
-              "text": "HEARTOFWOMAN",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "heart-of-woman-liri",
           "state": "inferred",
@@ -422,6 +407,20 @@
               "start": 62,
               "end": 68,
               "text": "KIIRAS",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "heart-of-woman",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 1,
+              "end": 13,
+              "text": "HEARTOFWOMAN",
               "source": "title"
             }
           ]

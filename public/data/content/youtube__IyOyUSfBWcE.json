@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T19:31:41.759852Z",
+    "collectedAt": "2026-12-05T01:51:48.367907Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,29 +46,15 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "oh-my-girl",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 60,
-          "end": 64,
-          "text": "오마이걸",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
-      "artistId": "person-e1112600ab2e1973",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-dbe17d6bd01072e9",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 65,
-          "end": 67,
-          "text": "효정",
+          "start": 24,
+          "end": 27,
+          "text": "옥주현",
           "source": "title"
         }
       ]
@@ -89,14 +75,28 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-dbe17d6bd01072e9",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistId": "person-e1112600ab2e1973",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 24,
-          "end": 27,
-          "text": "옥주현",
+          "start": 65,
+          "end": 67,
+          "text": "효정",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-300a4163548c456c",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 39,
+          "end": 41,
+          "text": "마리",
           "source": "title"
         }
       ]
@@ -116,15 +116,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-300a4163548c456c",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "oh-my-girl",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 39,
-          "end": 41,
-          "text": "마리",
+          "start": 60,
+          "end": 64,
+          "text": "오마이걸",
           "source": "title"
         }
       ]

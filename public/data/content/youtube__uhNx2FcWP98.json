@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T19:33:46.946260Z",
+    "collectedAt": "2026-12-05T01:53:53.643205Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,6 +48,26 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "purple-kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 49,
+          "end": 60,
+          "text": "PURPLE KISS",
+          "source": "title"
+        },
+        {
+          "start": 34,
+          "end": 38,
+          "text": "퍼플키스",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "kiss",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -56,6 +76,20 @@
           "start": 56,
           "end": 60,
           "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-c73ce5fb2451dbbf",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 19,
+          "end": 20,
+          "text": "봄",
           "source": "title"
         }
       ]
@@ -76,43 +110,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-c73ce5fb2451dbbf",
+      "artistId": "person-db461325cd947b43",
       "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 19,
-          "end": 20,
-          "text": "봄",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "purple-kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 34,
-          "end": 38,
-          "text": "퍼플키스",
-          "source": "title"
-        },
-        {
-          "start": 49,
-          "end": 60,
-          "text": "PURPLE KISS",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "purple-kiss-swan",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 45,
@@ -124,9 +124,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-db461325cd947b43",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "purple-kiss-swan",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 45,

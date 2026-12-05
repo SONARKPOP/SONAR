@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T19:31:19.157640Z",
+    "collectedAt": "2026-12-05T01:51:25.958918Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,11 +44,37 @@
   },
   "appearanceLinks": [
     {
+      "artistType": "group",
+      "artistId": "bling-bling",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 1,
+          "end": 5,
+          "text": "블링블링",
+          "source": "title"
+        },
+        {
+          "start": 7,
+          "end": 18,
+          "text": "Bling Bling",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
-      "artistId": "person-c8a0415b7d75843d",
+      "artistId": "meovv-narin",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
+        {
+          "start": 38,
+          "end": 43,
+          "text": "NARIN",
+          "source": "title"
+        },
         {
           "start": 34,
           "end": 36,
@@ -87,7 +113,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "meovv-narin",
+      "artistId": "person-c8a0415b7d75843d",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -95,32 +121,6 @@
           "start": 34,
           "end": 36,
           "text": "나린",
-          "source": "title"
-        },
-        {
-          "start": 38,
-          "end": 43,
-          "text": "NARIN",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "bling-bling",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 1,
-          "end": 5,
-          "text": "블링블링",
-          "source": "title"
-        },
-        {
-          "start": 7,
-          "end": 18,
-          "text": "Bling Bling",
           "source": "title"
         }
       ]
