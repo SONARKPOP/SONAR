@@ -324,7 +324,7 @@
       "thumbnail": "https://i.ytimg.com/vi/X4VadSWxCaw/hqdefault.jpg",
       "durationLabel": "24s",
       "memberTagging": {
-        "policy": "title-context-v2",
+        "policy": "title-only-v1",
         "source": "unclassified",
         "appearanceVerified": false
       },
@@ -358,6 +358,12 @@
           ]
         }
       ],
+      "careerGroupIds": [
+        "keyveatz"
+      ],
+      "displayCareerGroupIds": [
+        "keyveatz"
+      ],
       "externalId": "X4VadSWxCaw",
       "sourceUrl": "https://www.youtube.com/watch?v=X4VadSWxCaw",
       "contentTypes": [
@@ -372,13 +378,7 @@
       "teaserType": "",
       "contentLength": "short",
       "hierarchyVersion": 2,
-      "musicBroadcast": false,
-      "careerGroupIds": [
-        "keyveatz"
-      ],
-      "displayCareerGroupIds": [
-        "keyveatz"
-      ]
+      "musicBroadcast": false
     },
     {
       "id": "youtube__KvA8Wgj1qzQ",
@@ -413,20 +413,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "keyveatz",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 3,
-              "text": "키비츠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "unchild",
           "state": "mention",
           "reason": "official-owner-reference",
@@ -435,6 +421,20 @@
               "start": 20,
               "end": 24,
               "text": "언차일드",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "keyveatz",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": "키비츠",
               "source": "title"
             }
           ]

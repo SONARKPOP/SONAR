@@ -28,7 +28,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:30:32.563475Z",
+    "collectedAt": "2026-12-05T07:00:05.390191Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,6 +43,26 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "stayc",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 16,
+          "end": 20,
+          "text": "스테이씨",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 15,
+          "text": "STAYC",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "luv",
       "state": "needs_review",
       "reason": "everyday-name",
@@ -51,26 +71,6 @@
           "start": 29,
           "end": 32,
           "text": "LUV",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "stayc",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 10,
-          "end": 15,
-          "text": "STAYC",
-          "source": "title"
-        },
-        {
-          "start": 16,
-          "end": 20,
-          "text": "스테이씨",
           "source": "title"
         }
       ]

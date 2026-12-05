@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:29:48.260674Z",
+    "collectedAt": "2026-12-05T06:59:13.470519Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -41,35 +41,21 @@
   "programId": "bae-ten-americano--bae-ten",
   "programName": "배성재의 텐",
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "unclassified",
     "appearanceVerified": false
   },
   "appearanceLinks": [
     {
       "artistType": "person",
-      "artistId": "kiss-of-life-member-272247fb290a",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 31,
-          "end": 33,
-          "text": "쥴리",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss-of-life",
+      "artistId": "person-dff6b18b1d4d3a3c",
       "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 23,
-          "end": 30,
-          "text": "키스오브라이프",
+          "start": 35,
+          "end": 36,
+          "text": "벨",
           "source": "title"
         }
       ]
@@ -103,15 +89,29 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-dff6b18b1d4d3a3c",
+      "artistType": "group",
+      "artistId": "kiss-of-life",
       "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 35,
-          "end": 36,
-          "text": "벨",
+          "start": 23,
+          "end": 30,
+          "text": "키스오브라이프",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "kiss-of-life-member-272247fb290a",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 31,
+          "end": 33,
+          "text": "쥴리",
           "source": "title"
         }
       ]

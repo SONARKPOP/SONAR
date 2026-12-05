@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:48:46.394469Z",
+    "collectedAt": "2026-12-05T06:58:54.241259Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
@@ -44,8 +44,8 @@
     {
       "artistType": "group",
       "artistId": "rescene",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "state": "mention",
+      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 40,
@@ -62,31 +62,31 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "heart-of-woman",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 69,
-          "end": 81,
-          "text": "HEARTOFWOMAN",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "rescene-zena",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
+          "start": 23,
+          "end": 25,
+          "text": "제나",
+          "source": "title"
+        },
+        {
           "start": 45,
           "end": 49,
           "text": "ZENA",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-845f9828c743c539",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
           "start": 23,
           "end": 25,
@@ -111,7 +111,7 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-845f9828c743c539",
+      "artistId": "person-48c4cb964a0f4b98",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -124,15 +124,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-48c4cb964a0f4b98",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "heart-of-woman",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 23,
-          "end": 25,
-          "text": "제나",
+          "start": 69,
+          "end": 81,
+          "text": "HEARTOFWOMAN",
           "source": "title"
         }
       ]

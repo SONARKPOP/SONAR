@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:31:35.479231Z",
+    "collectedAt": "2026-12-05T07:01:18.692568Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -42,6 +42,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "weeekly",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 13,
+          "end": 20,
+          "text": "Weeekly",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "person-b28c840649822102",
@@ -72,28 +86,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "weeekly",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "taeyeon",
+      "state": "mention",
+      "reason": "original-artist-or-comparison",
       "matches": [
         {
-          "start": 13,
-          "end": 20,
-          "text": "Weeekly",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 47,
-          "end": 49,
-          "text": "키스",
+          "start": 35,
+          "end": 37,
+          "text": "태연",
           "source": "title"
         }
       ]
@@ -114,14 +114,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "taeyeon",
-      "state": "mention",
-      "reason": "original-artist-or-comparison",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 35,
-          "end": 37,
-          "text": "태연",
+          "start": 47,
+          "end": 49,
+          "text": "키스",
           "source": "title"
         }
       ]

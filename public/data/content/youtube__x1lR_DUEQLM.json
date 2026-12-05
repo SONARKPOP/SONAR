@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:31:58.464828Z",
+    "collectedAt": "2026-12-05T07:01:45.845404Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,15 +45,29 @@
   },
   "appearanceLinks": [
     {
+      "artistType": "person",
+      "artistId": "person-287b4bd95d98a04a",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 3,
+          "end": 4,
+          "text": "주",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "group",
-      "artistId": "triples",
+      "artistId": "weeekly",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 10,
-          "end": 15,
-          "text": "트리플에스",
+          "start": 5,
+          "end": 8,
+          "text": "위클리",
           "source": "title"
         }
       ]
@@ -61,20 +75,6 @@
     {
       "artistType": "person",
       "artistId": "person-9e16042dfb73607e",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 17,
-          "end": 19,
-          "text": "예원",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-959168676ad336e7",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -116,28 +116,28 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-287b4bd95d98a04a",
+      "artistId": "person-959168676ad336e7",
       "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 3,
-          "end": 4,
-          "text": "주",
+          "start": 17,
+          "end": 19,
+          "text": "예원",
           "source": "title"
         }
       ]
     },
     {
       "artistType": "group",
-      "artistId": "weeekly",
+      "artistId": "triples",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 5,
-          "end": 8,
-          "text": "위클리",
+          "start": 10,
+          "end": 15,
+          "text": "트리플에스",
           "source": "title"
         }
       ]

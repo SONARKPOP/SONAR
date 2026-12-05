@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:30:23.329203Z",
+    "collectedAt": "2026-12-05T06:59:54.411336Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-a1479c2cc95e8b6a",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 23,
+          "end": 25,
+          "text": "소원",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "nmixx-haewon",
@@ -67,35 +81,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-a1479c2cc95e8b6a",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 23,
-          "end": 25,
-          "text": "소원",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "nmixx",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 44,
-          "end": 49,
-          "text": "NMIXX",
-          "source": "title"
-        },
-        {
           "start": 7,
           "end": 10,
           "text": "엔믹스",
+          "source": "title"
+        },
+        {
+          "start": 44,
+          "end": 49,
+          "text": "NMIXX",
           "source": "title"
         }
       ]

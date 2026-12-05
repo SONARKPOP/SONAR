@@ -29,7 +29,7 @@
   "actualEndTime": "2023-03-31T08:08:24Z",
   "scheduledStartTime": "2023-03-31T08:00:00Z",
   "source": {
-    "collectedAt": "2026-12-05T05:29:20.785147Z",
+    "collectedAt": "2026-12-05T06:58:41.136181Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -42,6 +42,26 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "juju-secret",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 12,
+          "end": 23,
+          "text": "JUJU SECRET",
+          "source": "title"
+        },
+        {
+          "start": 5,
+          "end": 11,
+          "text": "주주 시크릿",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "secret",
@@ -58,26 +78,6 @@
           "start": 17,
           "end": 23,
           "text": "SECRET",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "juju-secret",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 5,
-          "end": 11,
-          "text": "주주 시크릿",
-          "source": "title"
-        },
-        {
-          "start": 12,
-          "end": 23,
-          "text": "JUJU SECRET",
           "source": "title"
         }
       ]

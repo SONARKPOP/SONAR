@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:30:57.298844Z",
+    "collectedAt": "2026-12-05T07:00:34.627373Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,34 +46,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 40,
-          "end": 42,
-          "text": "키스",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "soyou",
       "state": "inferred",
       "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 12,
-          "end": 14,
-          "text": "소유",
-          "source": "title"
-        },
-        {
           "start": 15,
           "end": 20,
           "text": "SOYOU",
+          "source": "title"
+        },
+        {
+          "start": 12,
+          "end": 14,
+          "text": "소유",
           "source": "title"
         }
       ]
@@ -85,15 +71,29 @@
       "reason": "unambiguous-title-name",
       "matches": [
         {
+          "start": 15,
+          "end": 20,
+          "text": "SOYOU",
+          "source": "title"
+        },
+        {
           "start": 12,
           "end": 14,
           "text": "소유",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
         {
-          "start": 15,
-          "end": 20,
-          "text": "SOYOU",
+          "start": 40,
+          "end": 42,
+          "text": "키스",
           "source": "title"
         }
       ]

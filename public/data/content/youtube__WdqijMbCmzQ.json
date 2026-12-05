@@ -31,7 +31,7 @@
   "actualEndTime": "2024-10-28T09:57:37Z",
   "scheduledStartTime": "2024-10-28T09:30:00Z",
   "source": {
-    "collectedAt": "2026-12-05T05:30:29.227844Z",
+    "collectedAt": "2026-12-05T07:00:00.786932Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,8 +45,22 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-8ce8dce26a64068c",
+      "artistType": "group",
+      "artistId": "viviz",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 47,
+          "end": 50,
+          "text": "비비지",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "nayeon",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -105,8 +119,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "nayeon",
+      "artistType": "person",
+      "artistId": "person-8ce8dce26a64068c",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -134,20 +148,6 @@
           "start": 51,
           "end": 53,
           "text": "은하",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "viviz",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 47,
-          "end": 50,
-          "text": "비비지",
           "source": "title"
         }
       ]

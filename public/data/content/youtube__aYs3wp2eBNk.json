@@ -59,6 +59,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "girls-generation",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 60,
+          "end": 64,
+          "text": "소녀시대",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "hyo",
       "state": "inferred",
       "reason": "group-or-channel-context",
@@ -99,23 +113,9 @@
     },
     {
       "artistType": "group",
-      "artistId": "girls-generation",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 60,
-          "end": 64,
-          "text": "소녀시대",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "girls-generation-seohyun",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "seohyun",
+      "state": "mention",
+      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 20,
@@ -132,10 +132,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "seohyun",
-      "state": "mention",
-      "reason": "official-owner-reference",
+      "artistType": "person",
+      "artistId": "girls-generation-seohyun",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 20,

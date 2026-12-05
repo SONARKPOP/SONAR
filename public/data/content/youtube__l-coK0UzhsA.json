@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:31:20.043030Z",
+    "collectedAt": "2026-12-05T07:01:01.070281Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -59,11 +59,17 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-b1ac6c92f40f08e6",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "wooah",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 35,
+          "end": 40,
+          "text": "WOOAH",
+          "source": "title"
+        },
         {
           "start": 8,
           "end": 10,
@@ -73,21 +79,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "wooah",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-b1ac6c92f40f08e6",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 8,
           "end": 10,
           "text": "우아",
-          "source": "title"
-        },
-        {
-          "start": 35,
-          "end": 40,
-          "text": "WOOAH",
           "source": "title"
         }
       ]

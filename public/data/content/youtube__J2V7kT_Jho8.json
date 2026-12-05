@@ -7,6 +7,7 @@
   "description": "",
   "publishedAt": "2026-05-03T03:00:31Z",
   "groupIds": [
+    "lesserafim",
     "taeyeon"
   ],
   "memberIds": [
@@ -32,12 +33,12 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-04T07:49:01.116494Z",
+    "collectedAt": "2026-12-05T06:59:09.058872Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
     "policy": "title-context-v2",
-    "source": "unclassified",
+    "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
@@ -56,6 +57,20 @@
       ]
     },
     {
+      "artistType": "group",
+      "artistId": "lesserafim",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 77,
+          "end": 81,
+          "text": "르세라핌",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
       "artistId": "lsf-eunchae",
       "state": "inferred",
@@ -65,26 +80,6 @@
           "start": 59,
           "end": 62,
           "text": "홍은채",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "girls-generation-taeyeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 10,
-          "end": 17,
-          "text": "TAEYEON",
-          "source": "title"
-        },
-        {
-          "start": 19,
-          "end": 21,
-          "text": "태연",
           "source": "title"
         }
       ]
@@ -110,15 +105,21 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "lesserafim",
-      "state": "mention",
-      "reason": "official-owner-reference",
+      "artistType": "person",
+      "artistId": "girls-generation-taeyeon",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 77,
-          "end": 81,
-          "text": "르세라핌",
+          "start": 10,
+          "end": 17,
+          "text": "TAEYEON",
+          "source": "title"
+        },
+        {
+          "start": 19,
+          "end": 21,
+          "text": "태연",
           "source": "title"
         }
       ]

@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:29:09.494674Z",
+    "collectedAt": "2026-12-05T06:58:28.787094Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -64,14 +64,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "yoona",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "illit",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 31,
-          "end": 33,
-          "text": "윤아",
+          "start": 27,
+          "end": 30,
+          "text": "아일릿",
+          "source": "title"
+        },
+        {
+          "start": 42,
+          "end": 47,
+          "text": "ILLIT",
           "source": "title"
         }
       ]
@@ -106,20 +112,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "illit",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "yoona",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 42,
-          "end": 47,
-          "text": "ILLIT",
-          "source": "title"
-        },
-        {
-          "start": 27,
-          "end": 30,
-          "text": "아일릿",
+          "start": 31,
+          "end": 33,
+          "text": "윤아",
           "source": "title"
         }
       ]

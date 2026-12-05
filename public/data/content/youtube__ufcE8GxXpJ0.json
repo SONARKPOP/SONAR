@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:31:50.985518Z",
+    "collectedAt": "2026-12-05T07:01:37.295989Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,15 +47,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-7f5eb7debfb3a9d6",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "stayc",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 32,
-          "end": 34,
-          "text": "시은",
+          "start": 26,
+          "end": 30,
+          "text": "스테이씨",
+          "source": "title"
+        },
+        {
+          "start": 20,
+          "end": 25,
+          "text": "STAYC",
           "source": "title"
         }
       ]
@@ -76,14 +82,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "stayc-member-12057d65cf91",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-7f5eb7debfb3a9d6",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 35,
-          "end": 37,
-          "text": "재이",
+          "start": 32,
+          "end": 34,
+          "text": "시은",
           "source": "title"
         }
       ]
@@ -103,35 +109,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "stayc",
+      "artistType": "person",
+      "artistId": "stayc-member-12057d65cf91",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 20,
-          "end": 25,
-          "text": "STAYC",
-          "source": "title"
-        },
-        {
-          "start": 26,
-          "end": 30,
-          "text": "스테이씨",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 51,
-          "end": 53,
-          "text": "키스",
+          "start": 35,
+          "end": 37,
+          "text": "재이",
           "source": "title"
         }
       ]
@@ -146,6 +132,20 @@
           "start": 38,
           "end": 40,
           "text": "세은",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 51,
+          "end": 53,
+          "text": "키스",
           "source": "title"
         }
       ]

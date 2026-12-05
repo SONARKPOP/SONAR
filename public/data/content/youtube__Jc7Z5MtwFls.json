@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:29:46.528319Z",
+    "collectedAt": "2026-12-05T06:59:11.479542Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -70,21 +70,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-db56c112abc0387a",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "ive",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 0,
-          "end": 2,
-          "text": "가을",
-          "source": "title"
-        },
-        {
-          "start": 23,
-          "end": 25,
-          "text": "가을",
+          "start": 78,
+          "end": 81,
+          "text": "아이브",
           "source": "title"
         }
       ]
@@ -130,15 +124,21 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "ive",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "person",
+      "artistId": "person-db56c112abc0387a",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 78,
-          "end": 81,
-          "text": "아이브",
+          "start": 0,
+          "end": 2,
+          "text": "가을",
+          "source": "title"
+        },
+        {
+          "start": 23,
+          "end": 25,
+          "text": "가을",
           "source": "title"
         }
       ]
