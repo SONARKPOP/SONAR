@@ -1,6 +1,20 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {personDirectory,nationalityView,legalNamesFor,personMatches} from '../src/person-directory.js';
+test('owner reviewed display names and linked solo birthdays take precedence over source aliases and dump dates',()=>{
+ const reviewed={verificationStatus:'manual_reviewed',savedAt:'2026-12-05T01:20:00Z'};
+ const catalog={
+  groups:[{id:'group',name:'Group'},{id:'solo',artistType:'solo',name:'Person',relatedMemberIds:['member'],
+    personProfile:{birthDate:'--10-22',birthDatePrecision:'month-day',profileSources:{birthDate:reviewed}}}],
+  members:[{id:'member',groupId:'group',name:'운영자 이름',nameKo:'옛 이름',aliases:['Old name'],
+    birthDate:'2001-10-21',birthDatePrecision:'day',profileSources:{name:reviewed}}]
+ };
+ const samePerson=personDirectory(catalog).people.get('member');
+ assert.equal(samePerson.name,'운영자 이름');
+ assert.equal(samePerson.nameKo,'운영자 이름');
+ assert.equal(samePerson.birthDate,'--10-22');
+ assert.equal(samePerson.birthDatePrecision,'month-day');
+});
 
 test('unloaded catalog keeps all directory views empty without crashing',()=>{
  assert.equal(personDirectory(null).members.length,0);

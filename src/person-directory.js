@@ -26,7 +26,19 @@ export function legalNamesFor(person){
 }
 
 function displayName(record){
+ if(record.profileSources?.name?.verificationStatus==='manual_reviewed')return record.name;
  return record.nameEn||record.aliases?.find(name=>/[a-z]/i.test(name)&&/^[\x20-\x7E]+$/.test(name))||record.name;
+}
+
+function applyReviewedBirthday(person, profile){
+ const incoming=profile.profileSources?.birthDate;
+ const current=person.profileSources?.birthDate;
+ if(!profile.birthDate||incoming?.verificationStatus!=='manual_reviewed')return;
+ if(current?.verificationStatus==='manual_reviewed'&&
+  String(current.savedAt||current.checkedAt||'')>=String(incoming.savedAt||incoming.checkedAt||''))return;
+ person.birthDate=profile.birthDate;
+ person.birthDatePrecision=profile.birthDatePrecision;
+ person.profileSources={...person.profileSources,birthDate:incoming};
 }
 function membership(member,group){
  const history=(member.membershipHistory||[]).filter(h=>h.groupId===group.id);
@@ -49,7 +61,8 @@ export function personDirectory(catalog={}){
   const parent=groups.get(member.groupId);
   if(!parent)continue;
   const row=people.get(member.id)||{...member,id:member.id,personId:member.id,name:displayName(member),
-   nameKo:member.nameKo||([member.name,...member.aliases||[]].find(name=>/[가-힣]/.test(name))),
+   nameKo:member.profileSources?.name?.verificationStatus==='manual_reviewed'&&/[가-힣]/.test(member.name)?member.name:
+    member.nameKo||([member.name,...member.aliases||[]].find(name=>/[가-힣]/.test(name))),
    aliases:[...new Set([member.name,...member.aliases||[]])],memberships:[],soloIds:[],soloArtists:[],soloDebuts:[],identityPending:false};
   const ids=new Set([member.groupId,...(member.membershipHistory||[]).map(h=>h.groupId)]);
   for(const id of ids)if(groups.has(id)&&!row.memberships.some(h=>h.groupId===id))row.memberships.push(membership(member,groups.get(id)));
@@ -69,6 +82,7 @@ export function personDirectory(catalog={}){
    people.set(id,row);
   }
   const profile=artist.personProfile||{};
+  applyReviewedBirthday(row,profile);
   const empty=value=>value==null||value===''||(typeof value==='object'&&Object.keys(value).length===0);
   for(const field of ['birthDate','birthDatePrecision','legalNames','nationalities','birthPlace','preferredLegalNameLanguages','officialLinks','agencyHistory']){
    if(empty(row[field])&&!empty(profile[field])){

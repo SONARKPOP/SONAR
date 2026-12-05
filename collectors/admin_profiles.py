@@ -90,7 +90,7 @@ def apply_edits(bundles, edits):
             record['birthDatePrecision'] = date_value(value, allow_yearless=True)
         elif field == 'debutDate':
             record['debutYear'] = date.fromisoformat(value).year
-        evidence = {'sourceUrl': row['source'], 'checkedAt': row['savedAt'][:10],
+        evidence = {'sourceUrl': row['source'], 'checkedAt': row['savedAt'][:10], 'savedAt': row['savedAt'],
                     'sourceType': 'manual-admin', 'verificationStatus': 'manual_reviewed'}
         record.setdefault('profileSources', {})[field] = evidence
     return updated
