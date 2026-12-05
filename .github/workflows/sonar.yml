@@ -28,6 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+      profile_changed: ${{ steps.commit.outputs.profile_changed }}
       commit_sha: ${{ steps.commit.outputs.commit_sha }}
     permissions:
       contents: write
@@ -135,6 +136,8 @@ jobs:
           elif [ -f public/data/collection-state.json ]; then
             git add public/data/collection-state.json
           fi
+          profile_changed=false
+          if ! git diff --cached --quiet -- config/admin-profile-overrides.json; then profile_changed=true; fi
           changed=false
           if git diff --cached --name-only | grep -Eqv '^public/data/(collection-state|websub-state)\.json$'; then
             changed=true
@@ -157,11 +160,12 @@ jobs:
               exit 1
             fi
           fi
+          echo "profile_changed=$profile_changed" >> "$GITHUB_OUTPUT"
           echo "changed=$changed" >> "$GITHUB_OUTPUT"
           echo "commit_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   build:
     needs: collect
-    if: always() && (needs.collect.result == 'skipped' || (github.event_name == 'push' && needs.collect.result == 'success') || (needs.collect.result == 'success' && needs.collect.outputs.changed == 'true'))
+    if: always() && ((needs.collect.outputs.profile_changed == 'true' && needs.collect.outputs.commit_sha != '') || needs.collect.result == 'skipped' || (github.event_name == 'push' && needs.collect.result == 'success') || (needs.collect.result == 'success' && needs.collect.outputs.changed == 'true'))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
