@@ -57,7 +57,7 @@ export default function ArtistDirectory(props){
 function ArtistDirectoryList({catalog,clock,saved,favorites,colors,excluded,allowed,protectedGroups,
  onToggleGroup,onBulkGroups,onFavorite,onExclude,onAllow,editorTitle,initialSavedOnly=false,editorSort,onEditorSort,
  selected=EMPTY,onBulkSelection,compact=false,onMemberOpen,focusGroup}){
- const [query,setQuery]=useState(''),[type,setType]=useState('all'),[directorySort,setDirectorySort]=useState('az');
+ const [query,setQuery]=useState(''),[type,setType]=useState('all'),[directorySort,setDirectorySort]=useState('debut-desc');
  const sort=editorSort??directorySort;
  const setSort=onEditorSort??setDirectorySort;
  const [filters,setFilters]=useState(()=>({...DEFAULT_DIRECTORY_FILTERS,savedOnly:initialSavedOnly}));
@@ -223,7 +223,7 @@ function ArtistDirectoryList({catalog,clock,saved,favorites,colors,excluded,allo
     <small>{label}</small>
     <div className="directory-initial-row" role="group" aria-label={label}>
     {(row===0?['',...letters]:letters).map(letter=><button key={letter} className="directory-control" type="button"
-     aria-pressed={initial===letter} onClick={()=>{setInitial(letter);setInitialOpen(false);setSort('az');setExpanded('');listRef.current?.scrollTo({top:0});}}>{letter||'전체'}</button>)}
+     aria-pressed={initial===letter} onClick={()=>{setInitial(letter);setInitialOpen(false);setSort(letter?'az':'debut-desc');setExpanded('');listRef.current?.scrollTo({top:0});}}>{letter||'전체'}</button>)}
     </div>
    </div>)}
   </nav>
