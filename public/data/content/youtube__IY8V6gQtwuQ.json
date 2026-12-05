@@ -37,7 +37,7 @@
   "actualEndTime": "2020-06-05T12:07:53Z",
   "scheduledStartTime": "2020-06-05T12:00:00Z",
   "source": {
-    "collectedAt": "2026-12-05T03:25:56.875519Z",
+    "collectedAt": "2026-12-05T05:13:16.817634Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,6 +49,38 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "gidle",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 56,
+          "end": 64,
+          "text": "(G)I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 59,
+          "end": 64,
+          "text": "I-DLE",
+          "source": "title"
+        },
+        {
+          "start": 15,
+          "end": 18,
+          "text": "아이들",
+          "source": "title"
+        },
+        {
+          "start": 11,
+          "end": 18,
+          "text": "(여자)아이들",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "wjsn",
@@ -71,14 +103,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-6d3affd6c44aebdd",
+      "artistId": "gidle-yuqi",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 36,
-          "end": 38,
-          "text": "엑시",
+          "start": 19,
+          "end": 21,
+          "text": "우기",
           "source": "title"
         }
       ]
@@ -99,46 +131,42 @@
     },
     {
       "artistType": "person",
-      "artistId": "gidle-yuqi",
+      "artistId": "person-2300f45a248fc299",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 19,
-          "end": 21,
-          "text": "우기",
+          "start": 8,
+          "end": 10,
+          "text": "세계",
           "source": "title"
         }
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "gidle",
+      "artistType": "person",
+      "artistId": "person-6d3affd6c44aebdd",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 59,
-          "end": 64,
-          "text": "I-DLE",
+          "start": 36,
+          "end": 38,
+          "text": "엑시",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a62ad8bf482db100",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
         {
-          "start": 11,
-          "end": 18,
-          "text": "(여자)아이들",
-          "source": "title"
-        },
-        {
-          "start": 15,
-          "end": 18,
-          "text": "아이들",
-          "source": "title"
-        },
-        {
-          "start": 56,
-          "end": 64,
-          "text": "(G)I-DLE",
+          "start": 28,
+          "end": 30,
+          "text": "여름",
           "source": "title"
         }
       ]
@@ -167,34 +195,6 @@
           "start": 28,
           "end": 30,
           "text": "여름",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-a62ad8bf482db100",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 28,
-          "end": 30,
-          "text": "여름",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-2300f45a248fc299",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 8,
-          "end": 10,
-          "text": "세계",
           "source": "title"
         }
       ]

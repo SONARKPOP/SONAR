@@ -25,7 +25,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T03:28:27.635357Z",
+    "collectedAt": "2026-12-05T05:15:12.085642Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -40,6 +40,20 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "episode",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 31,
+          "end": 38,
+          "text": "Episode",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "youha",
       "state": "needs_review",
       "reason": "shared-name",
@@ -50,20 +64,6 @@
           "text": "YOUHA",
           "source": "title"
         },
-        {
-          "start": 21,
-          "end": 23,
-          "text": "유하",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "hearts2hearts-yuha",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
         {
           "start": 21,
           "end": 23,
@@ -87,15 +87,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "episode",
+      "artistType": "person",
+      "artistId": "hearts2hearts-yuha",
       "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 31,
-          "end": 38,
-          "text": "Episode",
+          "start": 21,
+          "end": 23,
+          "text": "유하",
           "source": "title"
         }
       ]

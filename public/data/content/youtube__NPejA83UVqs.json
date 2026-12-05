@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T03:26:17.311554Z",
+    "collectedAt": "2026-12-05T05:13:32.791302Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,10 +46,24 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-f07a58ca3f31f17c",
+      "artistType": "group",
+      "artistId": "cherry-bullet",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 22,
+          "end": 26,
+          "text": "체리블렛",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "gfriend-yuju",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 27,
@@ -61,9 +75,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "gfriend-yuju",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-f07a58ca3f31f17c",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 27,
@@ -88,20 +102,6 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "wjsn",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 13,
-          "end": 17,
-          "text": "우주소녀",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "person-b85f6d89ec9c02a0",
       "state": "inferred",
@@ -117,14 +117,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "cherry-bullet",
+      "artistId": "wjsn",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 22,
-          "end": 26,
-          "text": "체리블렛",
+          "start": 13,
+          "end": 17,
+          "text": "우주소녀",
           "source": "title"
         }
       ]

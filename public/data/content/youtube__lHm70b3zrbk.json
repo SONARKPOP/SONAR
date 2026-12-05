@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T03:28:05.154886Z",
+    "collectedAt": "2026-12-05T05:14:55.239983Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,10 +46,24 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "person-6775f1fd651e6b2d",
+      "artistType": "group",
+      "artistId": "gfriend",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 40,
+          "end": 44,
+          "text": "여자친구",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-e1112600ab2e1973",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 70,
@@ -61,9 +75,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-e1112600ab2e1973",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-6775f1fd651e6b2d",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 70,
@@ -97,20 +111,6 @@
           "start": 29,
           "end": 31,
           "text": "아린",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "gfriend",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 40,
-          "end": 44,
-          "text": "여자친구",
           "source": "title"
         }
       ]

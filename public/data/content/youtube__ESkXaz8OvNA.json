@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T03:25:39.007186Z",
+    "collectedAt": "2026-12-05T05:13:03.212193Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-a1479c2cc95e8b6a",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 24,
+          "end": 26,
+          "text": "소원",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "nmixx-member-c8f92f89ce72",
@@ -87,15 +101,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-a1479c2cc95e8b6a",
+      "artistType": "group",
+      "artistId": "nmixx",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 24,
-          "end": 26,
-          "text": "소원",
+          "start": 45,
+          "end": 50,
+          "text": "NMIXX",
+          "source": "title"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "text": "엔믹스",
           "source": "title"
         }
       ]
@@ -138,26 +158,6 @@
           "start": 15,
           "end": 17,
           "text": "지우",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "nmixx",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 11,
-          "end": 14,
-          "text": "엔믹스",
-          "source": "title"
-        },
-        {
-          "start": 45,
-          "end": 50,
-          "text": "NMIXX",
           "source": "title"
         }
       ]

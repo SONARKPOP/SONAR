@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T03:26:17.540778Z",
+    "collectedAt": "2026-12-05T05:13:32.966231Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,6 +45,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 49,
+          "end": 51,
+          "text": "키스",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "weeekly",
@@ -61,14 +75,28 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-8ce8dce26a64068c",
-      "state": "mention",
-      "reason": "original-artist-or-comparison",
+      "artistId": "person-b28c840649822102",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 37,
-          "end": 39,
-          "text": "나연",
+          "start": 10,
+          "end": 12,
+          "text": "소은",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-cdec1868119ed257",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 10,
+          "end": 12,
+          "text": "소은",
           "source": "title"
         }
       ]
@@ -116,43 +144,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 49,
-          "end": 51,
-          "text": "키스",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
-      "artistId": "person-b28c840649822102",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "person-8ce8dce26a64068c",
+      "state": "mention",
+      "reason": "original-artist-or-comparison",
       "matches": [
         {
-          "start": 10,
-          "end": 12,
-          "text": "소은",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-cdec1868119ed257",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 10,
-          "end": 12,
-          "text": "소은",
+          "start": 37,
+          "end": 39,
+          "text": "나연",
           "source": "title"
         }
       ]

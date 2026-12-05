@@ -29,7 +29,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T03:27:21.083845Z",
+    "collectedAt": "2026-12-05T05:14:21.543842Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,20 +44,6 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 32,
-          "end": 36,
-          "text": "KISS",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "kiss-of-life",
       "state": "needs_review",
       "reason": "everyday-name",
@@ -66,6 +52,20 @@
           "start": 32,
           "end": 44,
           "text": "KISS OF LIFE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a62ad8bf482db100",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 2,
+          "end": 4,
+          "text": "여름",
           "source": "title"
         }
       ]
@@ -99,15 +99,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-a62ad8bf482db100",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 2,
-          "end": 4,
-          "text": "여름",
+          "start": 32,
+          "end": 36,
+          "text": "KISS",
           "source": "title"
         }
       ]
