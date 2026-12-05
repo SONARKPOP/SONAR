@@ -10,8 +10,11 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 ID = re.compile(r'[a-z0-9][a-z0-9-]{0,89}')
-ARTIST_FIELDS = {'nameKo', 'nameEn', 'debutDate', 'birthDate'}
-MEMBER_FIELDS = {'name', 'birthDate'}
+PERSON_FIELDS = {'birthDate', 'birthPlace', 'nationalities', 'schools', 'survivalShows'}
+LIST_FIELDS = {'nationalities', 'schools', 'survivalShows', 'aliases'}
+STRUCTURED_FIELDS = {'agencyHistory', 'officialLinks'}
+ARTIST_FIELDS = PERSON_FIELDS | STRUCTURED_FIELDS | {'nameKo', 'nameEn', 'debutDate', 'aliases', 'directoryVisibility'}
+MEMBER_FIELDS = PERSON_FIELDS | {'name', 'nameEn', 'aliases', 'joinDate', 'leaveDate', 'memberStatus'}
 SNAPSHOT = 'admin-profile-overrides.json'
 MAX_BYTES = 1024 * 1024
 
@@ -43,8 +46,19 @@ def validate_snapshot(snapshot):
             raise ValueError('Invalid artist or member ID.')
         if field not in (ARTIST_FIELDS if target == artist else MEMBER_FIELDS):
             raise ValueError('Unsupported administrator field.')
-        if not value or not value.strip() or len(value) > 160 or any(ord(c) < 32 or ord(c) == 127 for c in value):
+        if not value or not value.strip() or len(value) > (12000 if field in STRUCTURED_FIELDS else 600) or any(ord(c) < 32 or ord(c) == 127 for c in value):
             raise ValueError('Invalid administrator field value.')
+        if field in STRUCTURED_FIELDS:
+            rows = json.loads(value)
+            if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+                raise ValueError('Expected a list of records.')
+            if field == 'agencyHistory' and any(not isinstance(r.get('name'), str) or not r['name'].strip()
+                                               or r.get('status') not in ('current', 'former') for r in rows):
+                raise ValueError('Invalid agency history.')
+        if field == 'memberStatus' and value not in ('current', 'former'):
+            raise ValueError('Invalid membership status.')
+        if field == 'directoryVisibility' and value not in ('visible', 'agency-only'):
+            raise ValueError('Invalid directory visibility.')
         if field.endswith('Date'):
             date_value(value, field == 'birthDate')
         url = urlsplit(source)
@@ -79,13 +93,39 @@ def apply_edits(bundles, edits):
             record = next((m for m in group['members'] if m['id'] == target and m['groupId'] == artist), None)
             if record is None:
                 raise ValueError(f'Member {target} is not registered under {artist}.')
-        elif field == 'birthDate':
+        elif field in PERSON_FIELDS:
             if group.get('artistType') != 'solo':
-                raise ValueError(f'Only solo artist profiles have a birth date: {artist}')
+                raise ValueError(f'Only solo artists have person profiles: {artist}')
             record = group.setdefault('personProfile', {})
         else:
             record = group
-        record[field] = value
+        if field in ('memberStatus', 'joinDate', 'leaveDate'):
+            histories = record.setdefault('membershipHistory', [])
+            membership = next((r for r in histories if r.get('groupId') == artist), None)
+            if membership is None:
+                membership = {'groupId': artist}
+                histories.append(membership)
+            membership[{'memberStatus': 'status', 'joinDate': 'startDate', 'leaveDate': 'endDate'}[field]] = value
+            membership.update(sourceUrl=row['source'], sourceCheckedAt=row['savedAt'][:10])
+            roster = group.get('memberRoster')
+            if field == 'memberStatus' and roster:
+                for key in ('current', 'former'):
+                    roster[key] = [name for name in roster[key] if name != record['name']]
+                roster[value].append(record['name'])
+                roster['formerEvidenceUrl' if value == 'former' else 'evidenceUrl'] = row['source']
+        elif field in STRUCTURED_FIELDS:
+            record[field] = json.loads(value)
+            if field == 'officialLinks':
+                for link in record[field]:
+                    link.update(evidenceUrl=row['source'], checkedAt=row['savedAt'][:10])
+        elif field in LIST_FIELDS:
+            record[field] = list(dict.fromkeys(v.strip() for v in value.split(',') if v.strip()))
+        else:
+            if field == 'name' and target != artist and group.get('memberRoster'):
+                for key in ('current', 'former'):
+                    roster = group['memberRoster'][key]
+                    group['memberRoster'][key] = [value if n == record['name'] else n for n in roster]
+            record[field] = value
         if field == 'birthDate':
             record['birthDatePrecision'] = date_value(value, allow_yearless=True)
         elif field == 'debutDate':
