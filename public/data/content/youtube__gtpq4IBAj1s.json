@@ -36,7 +36,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:14:40.751309Z",
+    "collectedAt": "2026-12-05T05:31:05.798090Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,15 +49,21 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "hearts2hearts-stella",
+      "artistType": "group",
+      "artistId": "wjsn",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 68,
-          "end": 74,
-          "text": "Stella",
+          "start": 60,
+          "end": 64,
+          "text": "우주소녀",
+          "source": "title"
+        },
+        {
+          "start": 55,
+          "end": 59,
+          "text": "WJSN",
           "source": "title"
         }
       ]
@@ -78,40 +84,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "wjsn-seola",
+      "artistId": "hearts2hearts-stella",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 27,
-          "end": 29,
-          "text": "설아",
-          "source": "title"
-        },
-        {
-          "start": 88,
-          "end": 90,
-          "text": "설아",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "seola",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 27,
-          "end": 29,
-          "text": "설아",
-          "source": "title"
-        },
-        {
-          "start": 88,
-          "end": 90,
-          "text": "설아",
+          "start": 68,
+          "end": 74,
+          "text": "Stella",
           "source": "title"
         }
       ]
@@ -158,20 +138,40 @@
     },
     {
       "artistType": "group",
-      "artistId": "wjsn",
+      "artistId": "seola",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 60,
-          "end": 64,
-          "text": "우주소녀",
+          "start": 27,
+          "end": 29,
+          "text": "설아",
           "source": "title"
         },
         {
-          "start": 55,
-          "end": 59,
-          "text": "WJSN",
+          "start": 88,
+          "end": 90,
+          "text": "설아",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "wjsn-seola",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 27,
+          "end": 29,
+          "text": "설아",
+          "source": "title"
+        },
+        {
+          "start": 88,
+          "end": 90,
+          "text": "설아",
           "source": "title"
         }
       ]

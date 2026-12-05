@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:15:00.884259Z",
+    "collectedAt": "2026-12-05T05:31:26.133322Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -67,14 +67,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "kiss",
+      "artistId": "tuide",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 26,
-          "end": 30,
-          "text": "KISS",
+          "start": 33,
+          "end": 38,
+          "text": "TUIDE",
+          "source": "title"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "text": "튜이드",
           "source": "title"
         }
       ]
@@ -82,6 +88,20 @@
     {
       "artistType": "person",
       "artistId": "person-53ac75592cc41944",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 12,
+          "end": 14,
+          "text": "서연",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a03ed8929b5bad88",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [
@@ -136,35 +156,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-a03ed8929b5bad88",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 12,
-          "end": 14,
-          "text": "서연",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
-      "artistId": "tuide",
+      "artistId": "kiss",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 8,
-          "end": 11,
-          "text": "튜이드",
-          "source": "title"
-        },
-        {
-          "start": 33,
-          "end": 38,
-          "text": "TUIDE",
+          "start": 26,
+          "end": 30,
+          "text": "KISS",
           "source": "title"
         }
       ]

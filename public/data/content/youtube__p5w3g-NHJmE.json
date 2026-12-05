@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:15:07.794139Z",
+    "collectedAt": "2026-12-05T05:31:33.613329Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -49,6 +49,34 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-8533fe4f92567ea1",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 30,
+          "end": 33,
+          "text": "김지영",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "jeong-ye-in",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 20,
+          "end": 23,
+          "text": "정예인",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "lovelyz-jeong-ye-in",
@@ -79,34 +107,6 @@
     },
     {
       "artistType": "group",
-      "artistId": "jeong-ye-in",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 20,
-          "end": 23,
-          "text": "정예인",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "lovelyz-yoo-ji-ae",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 25,
-          "end": 28,
-          "text": "유지애",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
       "artistId": "yoo-ji-ae",
       "state": "inferred",
       "reason": "unambiguous-title-name",
@@ -121,14 +121,14 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-8533fe4f92567ea1",
+      "artistId": "lovelyz-yoo-ji-ae",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 30,
-          "end": 33,
-          "text": "김지영",
+          "start": 25,
+          "end": 28,
+          "text": "유지애",
           "source": "title"
         }
       ]

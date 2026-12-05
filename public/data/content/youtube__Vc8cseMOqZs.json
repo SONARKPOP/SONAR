@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:13:59.544851Z",
+    "collectedAt": "2026-12-05T05:30:25.270055Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,6 +46,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "person",
+      "artistId": "person-c8e109bade6a90b1",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 36,
+          "end": 38,
+          "text": "아이",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "oh-my-girl",
@@ -61,55 +75,41 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "yooa",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 10,
-          "end": 12,
-          "text": "유아",
-          "source": "title"
-        },
-        {
-          "start": 5,
-          "end": 9,
-          "text": "YooA",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "oh-my-girl-yooa",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 10,
-          "end": 12,
-          "text": "유아",
-          "source": "title"
-        },
-        {
           "start": 5,
           "end": 9,
           "text": "YooA",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "text": "유아",
           "source": "title"
         }
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-c8e109bade6a90b1",
+      "artistType": "group",
+      "artistId": "yooa",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 36,
-          "end": 38,
-          "text": "아이",
+          "start": 5,
+          "end": 9,
+          "text": "YooA",
+          "source": "title"
+        },
+        {
+          "start": 10,
+          "end": 12,
+          "text": "유아",
           "source": "title"
         }
       ]

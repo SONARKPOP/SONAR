@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:12:32.844284Z",
+    "collectedAt": "2026-12-05T05:29:00.660604Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -76,29 +76,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-7c6ccda0122b2222",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "cignature",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 28,
-          "end": 30,
-          "text": "지원",
+          "start": 23,
+          "end": 27,
+          "text": "시그니처",
           "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-39bf10a34536eb16",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
+        },
         {
-          "start": 28,
-          "end": 30,
-          "text": "지원",
+          "start": 72,
+          "end": 76,
+          "text": "시그니처",
           "source": "title"
         }
       ]
@@ -133,9 +125,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-ef771f423ffec044",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "person-39bf10a34536eb16",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 28,
@@ -146,21 +138,29 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "cignature",
+      "artistType": "person",
+      "artistId": "person-7c6ccda0122b2222",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 28,
+          "end": 30,
+          "text": "지원",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-ef771f423ffec044",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 23,
-          "end": 27,
-          "text": "시그니처",
-          "source": "title"
-        },
-        {
-          "start": 72,
-          "end": 76,
-          "text": "시그니처",
+          "start": 28,
+          "end": 30,
+          "text": "지원",
           "source": "title"
         }
       ]

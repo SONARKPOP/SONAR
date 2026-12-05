@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T05:19:16.147981Z",
+  "updatedAt": "2026-12-05T05:33:48.480197Z",
   "items": [
     {
       "id": "youtube__9h9FOdouPlE",
@@ -41,6 +41,20 @@
       "appearanceLinks": [
         {
           "artistType": "person",
+          "artistId": "person-4b927123d0b53a6e",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 32,
+              "end": 33,
+              "text": "안",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
           "reason": "unambiguous-title-name",
@@ -66,21 +80,13 @@
               "source": "title"
             }
           ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-4b927123d0b53a6e",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 32,
-              "end": 33,
-              "text": "안",
-              "source": "title"
-            }
-          ]
         }
+      ],
+      "careerGroupIds": [
+        "kiss-of-life"
+      ],
+      "displayCareerGroupIds": [
+        "kiss-of-life"
       ],
       "externalId": "9h9FOdouPlE",
       "sourceUrl": "https://www.youtube.com/watch?v=9h9FOdouPlE",
@@ -92,13 +98,7 @@
       "teaserType": "",
       "contentLength": "short",
       "hierarchyVersion": 2,
-      "musicBroadcast": false,
-      "careerGroupIds": [
-        "kiss-of-life"
-      ],
-      "displayCareerGroupIds": [
-        "kiss-of-life"
-      ]
+      "musicBroadcast": false
     },
     {
       "id": "youtube__gDvKjhMJymA",
@@ -166,6 +166,12 @@
           ]
         }
       ],
+      "careerGroupIds": [
+        "kiss-of-life"
+      ],
+      "displayCareerGroupIds": [
+        "kiss-of-life"
+      ],
       "externalId": "gDvKjhMJymA",
       "sourceUrl": "https://www.youtube.com/watch?v=gDvKjhMJymA",
       "contentTabs": [
@@ -176,13 +182,7 @@
       "teaserType": "",
       "contentLength": "short",
       "hierarchyVersion": 2,
-      "musicBroadcast": false,
-      "careerGroupIds": [
-        "kiss-of-life"
-      ],
-      "displayCareerGroupIds": [
-        "kiss-of-life"
-      ]
+      "musicBroadcast": false
     },
     {
       "id": "youtube__g7WY_egpJYA",
@@ -774,7 +774,6 @@
       "title": "The Weekend | 키스오브라이프 나띠&쥴리 [리무진서비스 가로ver.]",
       "publishedAt": "2026-08-04T09:33:28Z",
       "groupIds": [
-        "kiss-of-life",
         "natty"
       ],
       "memberIds": [
@@ -802,11 +801,39 @@
       "programName": "리무진서비스",
       "externalType": "song",
       "memberTagging": {
-        "policy": "title-only-v1",
+        "policy": "title-context-v2",
         "source": "unclassified",
         "appearanceVerified": false
       },
       "appearanceLinks": [
+        {
+          "artistType": "person",
+          "artistId": "kiss-of-life-member-272247fb290a",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 25,
+              "end": 27,
+              "text": "쥴리",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 14,
+              "end": 21,
+              "text": "키스오브라이프",
+              "source": "title"
+            }
+          ]
+        },
         {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
@@ -831,34 +858,6 @@
               "start": 22,
               "end": 24,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 14,
-              "end": 21,
-              "text": "키스오브라이프",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "kiss-of-life-member-272247fb290a",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 25,
-              "end": 27,
-              "text": "쥴리",
               "source": "title"
             }
           ]
@@ -1038,6 +1037,7 @@
       "title": "키스오브라이프 쥴리&나띠와 함께한 오늘의 러닝 기록 🏃‍➡️ | 최씨크루",
       "publishedAt": "2026-04-18T09:30:07Z",
       "groupIds": [
+        "kiss-of-life",
         "natty"
       ],
       "memberIds": [
@@ -1068,6 +1068,34 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 0,
+              "end": 7,
+              "text": "키스오브라이프",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "kiss-of-life-member-272247fb290a",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 8,
+              "end": 10,
+              "text": "쥴리",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -1091,34 +1119,6 @@
               "start": 11,
               "end": 13,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "kiss-of-life-member-272247fb290a",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 8,
-              "end": 10,
-              "text": "쥴리",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 0,
-              "end": 7,
-              "text": "키스오브라이프",
               "source": "title"
             }
           ]
@@ -1191,20 +1191,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 59,
-              "end": 63,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-member-272247fb290a",
           "state": "inferred",
@@ -1260,6 +1246,20 @@
               "start": 75,
               "end": 77,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 59,
+              "end": 63,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -2117,6 +2117,20 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "miss-a",
+          "state": "mention",
+          "reason": "original-artist-or-comparison",
+          "matches": [
+            {
+              "start": 47,
+              "end": 53,
+              "text": "miss A",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -2152,20 +2166,6 @@
               "start": 18,
               "end": 20,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "miss-a",
-          "state": "mention",
-          "reason": "original-artist-or-comparison",
-          "matches": [
-            {
-              "start": 47,
-              "end": 53,
-              "text": "miss A",
               "source": "title"
             }
           ]
@@ -2238,26 +2238,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 11,
-              "end": 13,
-              "text": "키스",
-              "source": "title"
-            },
-            {
-              "start": 49,
-              "end": 53,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "kiss-of-life",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -2306,6 +2286,26 @@
               "start": 21,
               "end": 23,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 49,
+              "end": 53,
+              "text": "KISS",
+              "source": "title"
+            },
+            {
+              "start": 11,
+              "end": 13,
+              "text": "키스",
               "source": "title"
             }
           ]
@@ -2363,6 +2363,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 10,
+              "end": 17,
+              "text": "키스오브라이프",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -2412,20 +2426,6 @@
               "start": 57,
               "end": 61,
               "text": "Kiss",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 10,
-              "end": 17,
-              "text": "키스오브라이프",
               "source": "title"
             }
           ]
@@ -2483,6 +2483,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 11,
+              "end": 18,
+              "text": "키스오브라이프",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -2532,20 +2546,6 @@
               "start": 61,
               "end": 65,
               "text": "Kiss",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 11,
-              "end": 18,
-              "text": "키스오브라이프",
               "source": "title"
             }
           ]
@@ -2990,6 +2990,20 @@
         },
         {
           "artistType": "person",
+          "artistId": "kiss-of-life-member-272247fb290a",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 80,
+              "end": 82,
+              "text": "쥴리",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-dff6b18b1d4d3a3c",
           "state": "needs_review",
           "reason": "shared-name",
@@ -3049,34 +3063,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 65,
-              "end": 69,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "kiss-of-life-member-272247fb290a",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 80,
-              "end": 82,
-              "text": "쥴리",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -3112,6 +3098,20 @@
               "start": 83,
               "end": 85,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 65,
+              "end": 69,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -3548,7 +3548,6 @@
       "title": "Blow, 날려 컨페티 Oh~ #원더킬포챌린지 #키스오브라이프 #키오프 #KISSOFLIFE #KIOF #쥴리 #나띠 #벨 #하늘 #1theKILLPOchallenge",
       "publishedAt": "2024-10-16T11:30:08Z",
       "groupIds": [
-        "kiss-of-life",
         "natty"
       ],
       "memberIds": [
@@ -3575,39 +3574,11 @@
         "external"
       ],
       "memberTagging": {
-        "policy": "title-only-v1",
+        "policy": "title-context-v2",
         "source": "unclassified",
         "appearanceVerified": false
       },
       "appearanceLinks": [
-        {
-          "artistType": "person",
-          "artistId": "kiss-of-life-member-4cd0df8d103d",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 70,
-              "end": 72,
-              "text": "하늘",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-c29ac6506908865e",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 70,
-              "end": 72,
-              "text": "하늘",
-              "source": "title"
-            }
-          ]
-        },
         {
           "artistType": "person",
           "artistId": "person-dff6b18b1d4d3a3c",
@@ -3651,15 +3622,29 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
+          "artistType": "person",
+          "artistId": "kiss-of-life-member-4cd0df8d103d",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 27,
-              "end": 34,
-              "text": "키스오브라이프",
+              "start": 70,
+              "end": 72,
+              "text": "하늘",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-c29ac6506908865e",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 70,
+              "end": 72,
+              "text": "하늘",
               "source": "title"
             }
           ]
@@ -3674,6 +3659,20 @@
               "start": 59,
               "end": 61,
               "text": "쥴리",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 27,
+              "end": 34,
+              "text": "키스오브라이프",
               "source": "title"
             }
           ]
@@ -3790,6 +3789,34 @@
         },
         {
           "artistType": "person",
+          "artistId": "kiss-of-life-member-272247fb290a",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 57,
+              "end": 59,
+              "text": "쥴리",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 25,
+              "end": 32,
+              "text": "키스오브라이프",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-dff6b18b1d4d3a3c",
           "state": "needs_review",
           "reason": "shared-name",
@@ -3826,34 +3853,6 @@
               "start": 65,
               "end": 66,
               "text": "벨",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 25,
-              "end": 32,
-              "text": "키스오브라이프",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "kiss-of-life-member-272247fb290a",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 57,
-              "end": 59,
-              "text": "쥴리",
               "source": "title"
             }
           ]
@@ -3963,34 +3962,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "kiss-of-life-member-4cd0df8d103d",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 90,
-              "end": 92,
-              "text": "하늘",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-c29ac6506908865e",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 90,
-              "end": 92,
-              "text": "하늘",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-dff6b18b1d4d3a3c",
           "state": "needs_review",
           "reason": "shared-name",
@@ -4032,15 +4003,29 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
+          "artistType": "person",
+          "artistId": "kiss-of-life-member-4cd0df8d103d",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 4,
-              "text": "KISS",
+              "start": 90,
+              "end": 92,
+              "text": "하늘",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-c29ac6506908865e",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 90,
+              "end": 92,
+              "text": "하늘",
               "source": "title"
             }
           ]
@@ -4083,6 +4068,20 @@
               "start": 85,
               "end": 87,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 4,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -4141,34 +4140,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "lisa",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 29,
-              "end": 31,
-              "text": "리사",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "bp-lisa",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 29,
-              "end": 31,
-              "text": "리사",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -4192,6 +4163,34 @@
               "start": 38,
               "end": 40,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "lisa",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 29,
+              "end": 31,
+              "text": "리사",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "bp-lisa",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 29,
+              "end": 31,
+              "text": "리사",
               "source": "title"
             }
           ]
@@ -4432,6 +4431,34 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 4,
+              "end": 5,
+              "text": "s",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-93f1f4e0118a5b58",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 36,
+              "end": 38,
+              "text": "여름",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "person-a62ad8bf482db100",
           "state": "needs_review",
@@ -4455,34 +4482,6 @@
               "start": 36,
               "end": 38,
               "text": "여름",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-93f1f4e0118a5b58",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 36,
-              "end": 38,
-              "text": "여름",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 4,
-              "end": 5,
-              "text": "s",
               "source": "title"
             }
           ]
@@ -5699,20 +5698,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "kiss-of-life-member-272247fb290a",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 2,
-              "text": "쥴리",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-dff6b18b1d4d3a3c",
           "state": "needs_review",
           "reason": "shared-name",
@@ -5749,6 +5734,20 @@
               "start": 6,
               "end": 7,
               "text": "벨",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "kiss-of-life-member-272247fb290a",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "쥴리",
               "source": "title"
             }
           ]
@@ -5912,28 +5911,14 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "kiss-of-life-natty",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistId": "person-93f1f4e0118a5b58",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 0,
-              "end": 2,
-              "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "natty",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 0,
-              "end": 2,
-              "text": "나띠",
+              "start": 9,
+              "end": 11,
+              "text": "여름",
               "source": "title"
             }
           ]
@@ -5968,14 +5953,28 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-93f1f4e0118a5b58",
-          "state": "needs_review",
-          "reason": "shared-name",
+          "artistId": "kiss-of-life-natty",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
           "matches": [
             {
-              "start": 9,
-              "end": 11,
-              "text": "여름",
+              "start": 0,
+              "end": 2,
+              "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "natty",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "나띠",
               "source": "title"
             }
           ]
@@ -6265,6 +6264,20 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 53,
+              "end": 57,
+              "text": "KISS",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -6300,20 +6313,6 @@
               "start": 76,
               "end": 78,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 53,
-              "end": 57,
-              "text": "KISS",
               "source": "title"
             }
           ]
@@ -6398,6 +6397,20 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 53,
+              "end": 57,
+              "text": "KISS",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -6421,20 +6434,6 @@
               "start": 47,
               "end": 49,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 53,
-              "end": 57,
-              "text": "KISS",
               "source": "title"
             }
           ]
@@ -6519,6 +6518,20 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 44,
+              "end": 48,
+              "text": "KISS",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -6542,20 +6555,6 @@
               "start": 38,
               "end": 40,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 44,
-              "end": 48,
-              "text": "KISS",
               "source": "title"
             }
           ]
@@ -7480,6 +7479,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "ive",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 20,
+              "end": 23,
+              "text": "아이브",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -7503,20 +7516,6 @@
               "start": 0,
               "end": 2,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "ive",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 20,
-              "end": 23,
-              "text": "아이브",
               "source": "title"
             }
           ]
@@ -7600,20 +7599,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 29,
-              "end": 33,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-member-272247fb290a",
           "state": "inferred",
@@ -7651,6 +7636,20 @@
               "start": 71,
               "end": 73,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 29,
+              "end": 33,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -7703,39 +7702,11 @@
       ],
       "externalType": "variety",
       "memberTagging": {
-        "policy": "title-only-v1",
+        "policy": "title-context-v2",
         "source": "unclassified",
         "appearanceVerified": false
       },
       "appearanceLinks": [
-        {
-          "artistType": "person",
-          "artistId": "kiss-of-life-member-272247fb290a",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 27,
-              "end": 29,
-              "text": "쥴리",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 51,
-              "end": 58,
-              "text": "키스오브라이프",
-              "source": "title"
-            }
-          ]
-        },
         {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
@@ -7760,6 +7731,34 @@
               "start": 31,
               "end": 33,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "kiss-of-life-member-272247fb290a",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 27,
+              "end": 29,
+              "text": "쥴리",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 51,
+              "end": 58,
+              "text": "키스오브라이프",
               "source": "title"
             }
           ]
@@ -7815,6 +7814,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 43,
+              "end": 50,
+              "text": "키스오브라이프",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -7850,20 +7863,6 @@
               "start": 27,
               "end": 29,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 43,
-              "end": 50,
-              "text": "키스오브라이프",
               "source": "title"
             }
           ]
@@ -8049,20 +8048,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 13,
-              "end": 17,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-member-272247fb290a",
           "state": "inferred",
@@ -8100,6 +8085,20 @@
               "start": 6,
               "end": 8,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 13,
+              "end": 17,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -8357,6 +8356,26 @@
           ]
         },
         {
+          "artistType": "group",
+          "artistId": "adora",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 14,
+              "end": 17,
+              "text": "아도라",
+              "source": "title"
+            },
+            {
+              "start": 8,
+              "end": 13,
+              "text": "ADORA",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -8392,26 +8411,6 @@
               "start": 48,
               "end": 50,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "adora",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 14,
-              "end": 17,
-              "text": "아도라",
-              "source": "title"
-            },
-            {
-              "start": 8,
-              "end": 13,
-              "text": "ADORA",
               "source": "title"
             }
           ]
@@ -8502,20 +8501,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 1,
-              "end": 5,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -8539,6 +8524,20 @@
               "start": 32,
               "end": 34,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 1,
+              "end": 5,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -8716,20 +8715,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 23,
-              "end": 27,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -8753,6 +8738,20 @@
               "start": 37,
               "end": 39,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 23,
+              "end": 27,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -8943,34 +8942,6 @@
       "appearanceLinks": [
         {
           "artistType": "person",
-          "artistId": "kiss-of-life-natty",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 0,
-              "end": 2,
-              "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "natty",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
-          "matches": [
-            {
-              "start": 0,
-              "end": 2,
-              "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "wonder-girls-sunmi",
           "state": "inferred",
           "reason": "unambiguous-title-name",
@@ -8993,6 +8964,34 @@
               "start": 7,
               "end": 9,
               "text": "선미",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "kiss-of-life-natty",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "natty",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 0,
+              "end": 2,
+              "text": "나띠",
               "source": "title"
             }
           ]
@@ -9073,34 +9072,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "kiss-of-life-member-4cd0df8d103d",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 97,
-              "end": 99,
-              "text": "하늘",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-c29ac6506908865e",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 97,
-              "end": 99,
-              "text": "하늘",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-dff6b18b1d4d3a3c",
           "state": "needs_review",
           "reason": "shared-name",
@@ -9142,15 +9113,29 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
+          "artistType": "person",
+          "artistId": "kiss-of-life-member-4cd0df8d103d",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 9,
-              "end": 13,
-              "text": "KISS",
+              "start": 97,
+              "end": 99,
+              "text": "하늘",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-c29ac6506908865e",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 97,
+              "end": 99,
+              "text": "하늘",
               "source": "title"
             }
           ]
@@ -9193,6 +9178,20 @@
               "start": 92,
               "end": 94,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 9,
+              "end": 13,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -9263,20 +9262,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 0,
-              "end": 4,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -9300,6 +9285,20 @@
               "start": 13,
               "end": 15,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 4,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -9370,20 +9369,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 15,
-              "end": 19,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-member-272247fb290a",
           "state": "inferred",
@@ -9421,6 +9406,20 @@
               "start": 12,
               "end": 14,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 15,
+              "end": 19,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -9598,20 +9597,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiss",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 21,
-              "end": 25,
-              "text": "KISS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "kiss-of-life-member-272247fb290a",
           "state": "inferred",
@@ -9649,6 +9634,20 @@
               "start": 82,
               "end": 84,
               "text": "나띠",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiss",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 21,
+              "end": 25,
+              "text": "KISS",
               "source": "title"
             }
           ]
@@ -9704,6 +9703,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "kiss-of-life",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 57,
+              "end": 64,
+              "text": "키스오브라이프",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -9739,20 +9752,6 @@
               "start": 66,
               "end": 68,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "kiss-of-life",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 57,
-              "end": 64,
-              "text": "키스오브라이프",
               "source": "title"
             }
           ]
@@ -9915,6 +9914,34 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 25,
+              "end": 26,
+              "text": "s",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "episode",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 32,
+              "end": 39,
+              "text": "Episode",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -9950,34 +9977,6 @@
               "start": 21,
               "end": 23,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "episode",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 32,
-              "end": 39,
-              "text": "Episode",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 25,
-              "end": 26,
-              "text": "s",
               "source": "title"
             }
           ]
@@ -10031,6 +10030,34 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "gg-3ea891caaee2e6ac",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 26,
+              "end": 27,
+              "text": "s",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "episode",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 33,
+              "end": 40,
+              "text": "Episode",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "kiss-of-life-natty",
           "state": "inferred",
@@ -10066,34 +10093,6 @@
               "start": 22,
               "end": 24,
               "text": "나띠",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "episode",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 33,
-              "end": 40,
-              "text": "Episode",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "gg-3ea891caaee2e6ac",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 26,
-              "end": 27,
-              "text": "s",
               "source": "title"
             }
           ]

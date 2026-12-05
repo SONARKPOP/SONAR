@@ -33,7 +33,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:15:07.245603Z",
+    "collectedAt": "2026-12-05T05:31:32.556123Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -48,6 +48,34 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "say-my-name",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 28,
+          "end": 34,
+          "text": "세이마이네임",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "jeong-ye-in",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 18,
+          "end": 21,
+          "text": "정예인",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "lovelyz-jeong-ye-in",
@@ -78,14 +106,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "jeong-ye-in",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "yoo-ji-ae",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 18,
-          "end": 21,
-          "text": "정예인",
+          "start": 23,
+          "end": 26,
+          "text": "유지애",
           "source": "title"
         }
       ]
@@ -100,34 +128,6 @@
           "start": 23,
           "end": 26,
           "text": "유지애",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "yoo-ji-ae",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 23,
-          "end": 26,
-          "text": "유지애",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "say-my-name",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 28,
-          "end": 34,
-          "text": "세이마이네임",
           "source": "title"
         }
       ]

@@ -45,8 +45,8 @@
     {
       "artistType": "group",
       "artistId": "twice",
-      "state": "mention",
-      "reason": "official-owner-reference",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 64,
@@ -58,6 +58,26 @@
           "start": 79,
           "end": 84,
           "text": "TWICE",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "tw-nayeon",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 7,
+          "end": 9,
+          "text": "나연",
+          "source": "title"
+        },
+        {
+          "start": 71,
+          "end": 77,
+          "text": "NAYEON",
           "source": "title"
         }
       ]
@@ -92,26 +112,6 @@
           "start": 7,
           "end": 9,
           "text": "나연",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "tw-nayeon",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 7,
-          "end": 9,
-          "text": "나연",
-          "source": "title"
-        },
-        {
-          "start": 71,
-          "end": 77,
-          "text": "NAYEON",
           "source": "title"
         }
       ]

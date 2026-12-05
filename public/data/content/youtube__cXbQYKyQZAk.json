@@ -9,6 +9,7 @@
   "groupIds": [
     "dreamnote",
     "luv",
+    "oh-my-girl",
     "yooa"
   ],
   "memberIds": [
@@ -34,32 +35,18 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:14:26.461649Z",
+    "collectedAt": "2026-12-05T05:30:52.094350Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
     "external"
   ],
   "memberTagging": {
-    "policy": "title-context-v2",
+    "policy": "title-only-v1",
     "source": "title",
     "appearanceVerified": false
   },
   "appearanceLinks": [
-    {
-      "artistType": "group",
-      "artistId": "luv",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 57,
-          "end": 60,
-          "text": "Luv",
-          "source": "title"
-        }
-      ]
-    },
     {
       "artistType": "group",
       "artistId": "dreamnote",
@@ -82,14 +69,28 @@
     },
     {
       "artistType": "group",
-      "artistId": "yooa",
+      "artistId": "luv",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 57,
+          "end": 60,
+          "text": "Luv",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-d8ed16dd74b1c036",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 5,
-          "end": 7,
-          "text": "유아",
+          "end": 8,
+          "text": "유아이",
           "source": "title"
         }
       ]
@@ -109,15 +110,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-d8ed16dd74b1c036",
+      "artistType": "group",
+      "artistId": "yooa",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 5,
-          "end": 8,
-          "text": "유아이",
+          "end": 7,
+          "text": "유아",
           "source": "title"
         }
       ]

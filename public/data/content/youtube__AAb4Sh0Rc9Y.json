@@ -33,7 +33,7 @@
   "actualEndTime": "2020-04-16T09:24:05Z",
   "scheduledStartTime": "2020-04-16T09:00:00Z",
   "source": {
-    "collectedAt": "2026-12-05T05:12:48.683271Z",
+    "collectedAt": "2026-12-05T05:29:15.932924Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,8 +47,22 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "apink-jung-eun-ji",
+      "artistType": "group",
+      "artistId": "apink",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 45,
+          "end": 49,
+          "text": "에이핑크",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
+      "artistId": "jung-eun-ji",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -61,8 +75,8 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "jung-eun-ji",
+      "artistType": "person",
+      "artistId": "apink-jung-eun-ji",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
@@ -84,20 +98,6 @@
           "start": 67,
           "end": 70,
           "text": "손나은",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "apink",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 45,
-          "end": 49,
-          "text": "에이핑크",
           "source": "title"
         }
       ]

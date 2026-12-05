@@ -31,7 +31,7 @@
   "actualEndTime": "2025-11-20T10:30:03Z",
   "scheduledStartTime": "2025-11-20T10:00:00Z",
   "source": {
-    "collectedAt": "2026-12-05T05:15:02.636452Z",
+    "collectedAt": "2026-12-05T05:31:27.927303Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,10 +47,38 @@
   },
   "appearanceLinks": [
     {
+      "artistType": "group",
+      "artistId": "illit",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 25,
+          "end": 28,
+          "text": "아일릿",
+          "source": "title"
+        }
+      ]
+    },
+    {
       "artistType": "person",
       "artistId": "illit-member-a5c02f904155",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 44,
+          "end": 46,
+          "text": "민주",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a6fddffa2d03e5bf",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 44,
@@ -84,34 +112,6 @@
           "start": 44,
           "end": 46,
           "text": "민주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-a6fddffa2d03e5bf",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 44,
-          "end": 46,
-          "text": "민주",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "illit",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 25,
-          "end": 28,
-          "text": "아일릿",
           "source": "title"
         }
       ]

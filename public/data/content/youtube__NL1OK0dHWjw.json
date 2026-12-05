@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:13:32.546183Z",
+    "collectedAt": "2026-12-05T05:29:58.866388Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,6 +47,26 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "jeong-ye-in",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 5,
+          "end": 8,
+          "text": "정예인",
+          "source": "title"
+        },
+        {
+          "start": 11,
+          "end": 14,
+          "text": "정예인",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "person",
       "artistId": "lovelyz-jeong-ye-in",
@@ -89,29 +109,9 @@
     },
     {
       "artistType": "group",
-      "artistId": "jeong-ye-in",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 5,
-          "end": 8,
-          "text": "정예인",
-          "source": "title"
-        },
-        {
-          "start": 11,
-          "end": 14,
-          "text": "정예인",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "lovelyz-yoo-ji-ae",
+      "artistId": "yoo-ji-ae",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 16,
@@ -122,10 +122,10 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "yoo-ji-ae",
+      "artistType": "person",
+      "artistId": "lovelyz-yoo-ji-ae",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 16,

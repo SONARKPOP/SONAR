@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T05:12:29.704141Z",
+    "collectedAt": "2026-12-05T05:28:57.667244Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -61,6 +61,20 @@
     },
     {
       "artistType": "person",
+      "artistId": "person-6775f1fd651e6b2d",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 63,
+          "end": 65,
+          "text": "효정",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
       "artistId": "person-e1112600ab2e1973",
       "state": "needs_review",
       "reason": "shared-name",
@@ -75,23 +89,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-6775f1fd651e6b2d",
+      "artistId": "mamamoo-solar",
       "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 63,
-          "end": 65,
-          "text": "효정",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "solar",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 24,
@@ -102,10 +102,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "mamamoo-solar",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistType": "group",
+      "artistId": "solar",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 24,
