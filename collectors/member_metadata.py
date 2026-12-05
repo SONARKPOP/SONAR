@@ -11,11 +11,16 @@ def validate_member_metadata(member):
         if precision is not None:
             raise ValueError('Unknown birth date cannot have a precision.')
         return
-    patterns = {'year': r'\d{4}', 'month': r'\d{4}-\d{2}', 'day': r'\d{4}-\d{2}-\d{2}'}
+    patterns = {'year': r'\d{4}', 'month': r'\d{4}-\d{2}', 'day': r'\d{4}-\d{2}-\d{2}',
+                'month-day': r'--\d{2}-\d{2}'}
     if precision not in patterns or not isinstance(value, str) or not re.fullmatch(patterns[precision], value):
         raise ValueError('Member birth date must match its stated precision.')
     try:
-        date.fromisoformat(value + {'year': '-01-01', 'month': '-01', 'day': ''}[precision])
+        if precision == 'month-day':
+            # A leap year is used only for calendar validation, never stored.
+            date.fromisoformat('2000' + value[1:])
+        else:
+            date.fromisoformat(value + {'year': '-01-01', 'month': '-01', 'day': ''}[precision])
     except ValueError:
         raise ValueError('Invalid member birth date.') from None
     sources = member.get('profileSources', {})

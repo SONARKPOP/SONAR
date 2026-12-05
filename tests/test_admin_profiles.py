@@ -2,6 +2,7 @@ import copy
 import unittest
 
 from collectors.admin_profiles import apply_edits, validate_snapshot
+from collectors.registry import load_bundles, validate
 
 
 def edit(artist, target, field, value):
@@ -40,3 +41,8 @@ class AdminProfilesTest(unittest.TestCase):
             validate_snapshot({'schemaVersion': 1, 'edits': [row, row]})
         with self.assertRaises(ValueError):
             validate_snapshot({'schemaVersion': 1, 'edits': [{**row, 'field': 'relatedMemberIds'}]})
+
+    def test_yearless_manual_date_passes_the_registry_validation_entry_point(self):
+        bundles, shared, taxonomy, _ = load_bundles()
+        updated = apply_edits(bundles, [edit('girls-generation', 'girls-generation-yuri', 'birthDate', '--12-05')])
+        validate(updated, shared, taxonomy)
