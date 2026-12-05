@@ -84,6 +84,8 @@ jobs:
         if: steps.scope.outputs.collect == 'true'
         env:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          WEBSUB_RECEIVER_URL: ${{ vars.WEBSUB_RECEIVER_URL }}
+          WEBSUB_EVENTS_TOKEN: ${{ secrets.WEBSUB_EVENTS_TOKEN }}
           FULL: ${{ github.event_name == 'push' || inputs.collect || github.event.schedule == '17 */6 * * *' }}
           LIVE: ${{ github.event.schedule == '2-52/10 * * * *' }}
         shell: bash
@@ -99,6 +101,9 @@ jobs:
               python -m collectors.youtube --refresh-live
             fi
             python -m collectors.youtube --refresh-uploads
+          fi
+          if [ -n "$WEBSUB_RECEIVER_URL" ] && [ -n "$WEBSUB_EVENTS_TOKEN" ]; then
+            python -m collectors.websub
           fi
       - name: Refresh reviewed platform sources
         if: steps.collect_data.outcome == 'success' && (github.event_name != 'schedule' || github.event.schedule == '2-52/10 * * * *' || github.event.schedule == '17 */6 * * *')
@@ -121,7 +126,7 @@ jobs:
             git add public/data/collection-state.json
           fi
           changed=false
-          if git diff --cached --name-only | grep -qv '^public/data/collection-state.json$'; then
+          if git diff --cached --name-only | grep -Eqv '^public/data/(collection-state|websub-state)\.json$'; then
             changed=true
           fi
           if ! git diff --cached --quiet; then
