@@ -35,8 +35,22 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "secret-jeon-hyo-seong",
+          "artistType": "group",
+          "artistId": "secret",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 68,
+              "end": 71,
+              "text": "시크릿",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "jeon-hyo-seong",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -49,8 +63,8 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "jeon-hyo-seong",
+          "artistType": "person",
+          "artistId": "secret-jeon-hyo-seong",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -72,20 +86,6 @@
               "start": 97,
               "end": 100,
               "text": "신재영",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "secret",
-          "state": "mention",
-          "reason": "official-owner-reference",
-          "matches": [
-            {
-              "start": 68,
-              "end": 71,
-              "text": "시크릿",
               "source": "title"
             }
           ]
