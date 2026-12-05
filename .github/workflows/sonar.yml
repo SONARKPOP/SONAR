@@ -71,6 +71,13 @@ jobs:
       - name: Enable temporary general read budget
         if: github.event_name == 'workflow_dispatch' && inputs.boost_reads
         run: python -m collectors.quota --enable-read-boost
+      - name: Read approved artist profile edits
+        if: steps.scope.outputs.collect == 'true'
+        env:
+          SONAR_ADMIN_URL: ${{ vars.SONAR_ADMIN_URL }}
+          SONAR_ADMIN_EXPORT_TOKEN: ${{ secrets.SONAR_ADMIN_EXPORT_TOKEN }}
+          SONAR_ADMIN_SITES_TOKEN: ${{ secrets.SONAR_ADMIN_SITES_TOKEN }}
+        run: python -m collectors.admin_profiles
       - name: Refresh cached girl-group YouTube activity
         if: steps.scope.outputs.collect == 'true' && (github.event_name == 'push' || inputs.collect || github.event.schedule == '17 */6 * * *')
         env:
@@ -122,6 +129,9 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if [ "$COLLECTION_OK" = "true" ]; then
             git add public/data
+            if [ -f config/admin-profile-overrides.json ]; then
+              git add config/admin-profile-overrides.json
+            fi
           elif [ -f public/data/collection-state.json ]; then
             git add public/data/collection-state.json
           fi

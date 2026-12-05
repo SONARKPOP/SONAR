@@ -53,6 +53,14 @@ class AppearanceResolver:
    if spans:
     for entity in self.aliases[alias]:result.setdefault(entity,[]).extend(spans)
   return result
+ def unshadowed_spans(self,identity,spans,matches):
+  family=self.entities[identity]['groups']
+  return [span for span in spans if span['text'].casefold() not in SHARED or not any(
+   longer['start']<=span['start'] and span['end']<=longer['end']
+   and longer['end']-longer['start']>span['end']-span['start'] and longer['text'].casefold() not in SHARED
+   for other,other_spans in matches.items()
+   if other!=identity and family.isdisjoint(self.entities[other]['groups'])
+   for longer in other_spans)]
  def resolve(self,record,channel,decisions):
   title=record.get('title','');matches=self.matches(title)
   explicit_groups={identity[1] for identity,spans in matches.items() if identity[0]=='group'
@@ -68,6 +76,9 @@ class AppearanceResolver:
   for identity,spans in matches.items():
    kind,artist_id=identity;entry=self.entities[identity];row=entry['row'];family=entry['groups']
    spans=list({(s['start'],s['end']):s for s in spans}.values())
+   active_spans=self.unshadowed_spans(identity,spans,matches)
+   shadowed=not active_spans
+   spans=active_spans or spans
    names={s['text'].casefold() for s in spans}
    rivals={other for name in names for other in self.normalized.get(name,())
            if other!=identity and (other[0]==kind=='person' or not self.entities[other]['groups'].intersection(family))}
@@ -81,8 +92,9 @@ class AppearanceResolver:
    from .activity_comparison import confirmed
    prior=next((e for e in reviewed if confirmed(e) and (e.get('memberId')==artist_id if kind=='person' else e.get('groupId')==artist_id)),None)
    if prior:state,reason='confirmed','existing-participation-evidence'
+   elif shadowed:state,reason='mention','qualified-other-person'
    elif all(is_mention(title,s) for s in spans):state,reason='mention','original-artist-or-comparison'
-   elif (common or rivals) and (not context or kind=='person' and any(other[0]=='person' and family.intersection(self.entities[other]['groups']) for other in rivals)):state,reason='needs_review','shared-name' if rivals else 'everyday-name'
+   elif (common or rivals) and (not context or kind=='person' and any(other[0]=='person' and family.intersection(self.entities[other]['groups']) for other in rivals)):state,reason='needs_review','shared-name' if rivals or shared else 'everyday-name'
    else:state,reason='inferred','group-or-channel-context' if context else 'unambiguous-title-name'
    if kind=='group' and owners and artist_id not in record.get('groupIds',[]) and state=='inferred':
     state,reason='mention','official-owner-reference'
@@ -109,21 +121,26 @@ def resolver_for(config):
 
 def apply_resolution(record,channel,config,decisions=None,resolver=None):
  decisions=load_decisions() if decisions is None else decisions
- links=(resolver or resolver_for(config)).resolve(record,channel,decisions)
+ resolver=resolver or resolver_for(config)
+ links=resolver.resolve(record,channel,decisions)
  result={**record,'appearanceLinks':links}
  groups=set(record.get('groupIds',[]));members=set(record.get('memberIds',[]))
  owners=set(channel.get('groupIds',[])) if channel.get('official') else set()
  manual=record.get('memberTagging',{}).get('source')=='manual-override'
+ stale_groups=set()
+ positive_groups=set()
  for link in links:
   identity=link['artistId'];positive=link['state'] in ('confirmed','inferred')
   if link['artistType']=='group':
-   if positive:groups.add(identity)
+   if positive:
+    groups.add(identity)
+    positive_groups.add(identity)
    elif identity not in owners and not manual:groups.discard(identity)
   elif positive:
    members.add(identity)
    linked_solo=any(g['id'] in groups and identity in g.get('relatedMemberIds',[]) for g in config.get('groups',[]))
-   if not linked_solo and not groups.intersection((resolver or resolver_for(config)).entities[('person',identity)]['groups']):
-    member=(resolver or resolver_for(config)).entities[('person',identity)]['row']
+   if not linked_solo and not groups.intersection(resolver.entities[('person',identity)]['groups']):
+    member=resolver.entities[('person',identity)]['row']
     from .affiliation_policy import career_group_ids
     dated=career_group_ids(member,record.get('publishedAt'),config.get('groups',[]))
     primary=member.get('groupId')
@@ -133,10 +150,25 @@ def apply_resolution(record,channel,config,decisions=None,resolver=None):
     if primary and not future_primary:groups.add(primary)
     elif dated:groups.add(dated[-1])
     elif not history and primary:groups.add(primary)
-  elif not manual:members.discard(identity)
+  elif not manual:
+   if identity in members and link['reason'] in ('shared-name','qualified-other-person'):
+    stale_groups.update(resolver.entities[('person',identity)]['groups'])
+   members.discard(identity)
   if link['state']=='confirmed' and link.get('evidenceUrl'):
    evidence={'memberId' if link['artistType']=='person' else 'groupId':identity,'role':'participant','source':'editorial-review','url':link['evidenceUrl']}
    result['appearanceEvidence']=[*result.get('appearanceEvidence',[]),evidence]
+ if stale_groups:
+  # A rejected shared name may have been the only reason an old record was indexed under that member's group.
+  from .activity_comparison import confirmed,evidence_for
+  evidence=[entry for entry in result.get('appearanceEvidence',[]) if confirmed(entry)]
+  member_rows={member['id']:member for member in config.get('members',[])}
+  for member_id in members:
+   positive_groups.update(group_ids(member_rows.get(member_id,{})))
+  unsupported=stale_groups-owners-positive_groups
+  for group in config.get('groups',[]):
+   gid=group['id']
+   if gid in unsupported and not any(evidence_for(entry,group,member_rows) for entry in evidence):
+    groups.discard(gid)
  result['groupIds']=sorted(groups);result['memberIds']=sorted(members)
  return result
 

@@ -3,6 +3,7 @@ import React,{useId,useMemo,useState} from 'react';
 import {ArrowUp,ArrowLeft,Play,Ban,ChevronDown,Heart,Search,Biohazard,SlidersHorizontal,Sprout,Star} from 'lucide-react';
 import {personDebut} from './directory-debut';
 import ArtistDirectoryRow from './ArtistDirectoryRow';
+import ArtistBirthdayCalendar from './ArtistBirthdayCalendar';
 import {AlphabetIndex,PersonProfile} from './PeopleDirectory';
 import OfficialLinks from './OfficialLinks';
 import AgencyHistory from './AgencyHistory';
@@ -19,7 +20,8 @@ const PRESETS=[['heart','하트',Heart],['star','별',Star],['clover','새싹',S
 export default function UnifiedDirectory({catalog,clock,favorites,colors,excluded,protectedGroups,onFavorite,onExclude,hardBlocked=[],onHardBlock,onColor,editor=false,onVideos,onReturnVideos}){
  const language=useLanguage(),instance=useId();
  const [filtersOpen,setFiltersOpen]=useState(false),[pending,setPending]=useState(null),[notice,setNotice]=useState(null);
- const [kind,setKind]=useState('groups'),[query,setQuery]=useState(''),[initial,setInitial]=useState(''),[status,setStatus]=useState('all'),[year,setYear]=useState('all'),[scope,setScope]=useState('all'),[presets,setPresets]=useState([]),[expanded,setExpanded]=useState(''),[role,setRole]=useState('all');
+ const [view,setKind]=useState('groups'),[query,setQuery]=useState(''),[initial,setInitial]=useState(''),[status,setStatus]=useState('all'),[year,setYear]=useState('all'),[scope,setScope]=useState('all'),[presets,setPresets]=useState([]),[expanded,setExpanded]=useState(''),[role,setRole]=useState('all');
+ const kind=editor&&view==='birthdays'?'groups':view;
  const directory=useMemo(()=>personDirectory(catalog),[catalog]);
  const all=useMemo(()=>kind==='groups'?(catalog?.groups||[]).filter(g=>g.artistType!=='solo'):uniquePeople(directory),[catalog,directory,kind]);
  const favoriteSets=useMemo(()=>Object.fromEntries(PRESETS.map(([key])=>[key,new Set(favorites[key])])),[favorites]);
@@ -38,6 +40,7 @@ export default function UnifiedDirectory({catalog,clock,favorites,colors,exclude
   setKind('people');setQuery(person.name);setInitial('');setStatus('all');setYear('all');setScope('all');setPresets([]);setExpanded(person.id);return true;
  };
  const reset=()=>{setQuery('');setInitial('');setStatus('all');setYear('all');setScope('all');setPresets([]);setRole('all');};
+ const openBirthdayProfile=person=>{setKind('people');reset();setQuery(person.name);setExpanded(person.id);};
  const requestPolicy=(row,kind)=>{
   const ids=[...new Set(artists(row))],current=kind==='hard'?hardBlocked:excluded,callback=kind==='hard'?onHardBlock:onExclude;
   const existing=ids.filter(id=>current.includes(id));
@@ -46,8 +49,10 @@ export default function UnifiedDirectory({catalog,clock,favorites,colors,exclude
  };
  const confirmPolicy=()=>{if(!pending)return;pending.ids.forEach(id=>(pending.kind==='hard'?onHardBlock:onExclude)(id));setNotice({name:pending.name,text:pending.kind==='hard'?'절대차단을 적용했습니다.':'금지를 적용했습니다.'});setPending(null);};
  return localize(<section className="unified-artists artist-index directory-compact" aria-label={editor?'선호 관리':'전체 아티스트 목록'}>
-  <header className="unified-heading"><div><small>SONAR ARCHIVE</small><h2>{editor?'선호 관리':'아티스트'} <small>{all.length}</small></h2></div>{onReturnVideos?<button type="button" className="directory-control directory-return-videos" onClick={onReturnVideos}><ArrowLeft size={15}/>영상 목록으로 돌아가기</button>:<a className="directory-control directory-return-videos" href="#collection"><ArrowLeft size={15}/>영상 목록으로 돌아가기</a>}</header>
-  <nav className="artist-index-tabs" aria-label="아티스트 목록 구분">{[['groups','그룹'],['people','개인']].map(([id,label])=><button key={id} aria-pressed={kind===id} onClick={()=>{setKind(id);reset();setExpanded('');}}>{label}<small>{id==='groups'?(catalog?.groups||[]).filter(g=>g.artistType!=='solo').length:uniquePeople(directory).length}</small></button>)}</nav>
+  <header className="unified-heading"><div><small>SONAR ARCHIVE</small><h2>{editor?'선호 관리':'아티스트'} {kind!=='birthdays'&&<small>{all.length}</small>}</h2></div>{onReturnVideos?<button type="button" className="directory-control directory-return-videos" onClick={onReturnVideos}><ArrowLeft size={15}/>영상 목록으로 돌아가기</button>:<a className="directory-control directory-return-videos" href="#collection"><ArrowLeft size={15}/>영상 목록으로 돌아가기</a>}</header>
+  <nav className="artist-index-tabs" aria-label="아티스트 목록 구분">{[['groups','그룹'],['people','개인']].map(([id,label])=><button key={id} aria-pressed={kind===id} onClick={()=>{setKind(id);reset();setExpanded('');}}>{label}<small>{id==='groups'?(catalog?.groups||[]).filter(g=>g.artistType!=='solo').length:uniquePeople(directory).length}</small></button>)}
+   {!editor&&<button type="button" aria-pressed={kind==='birthdays'} onClick={()=>setKind('birthdays')}>생일 달력</button>}</nav>
+  {kind==='birthdays'?<ArtistBirthdayCalendar directory={directory} clock={clock} favoriteIds={protectedGroups} hardBlocked={hardBlocked} onPersonOpen={openBirthdayProfile}/>:<>
   <label className="search directory-search"><Search size={16}/><input aria-label="아티스트 검색" placeholder="활동명 · 본명 · 출신 그룹 검색" value={query} onChange={e=>{setQuery(e.target.value);setInitial('');}}/></label>
   <div className="directory-filter-toolbar"><div className="unified-filter-row directory-primary-filters" aria-label="목록 범위">{[['all','전체'],['active','활동']].map(([id,label])=><button key={id} aria-pressed={scope===id&&!presets.length} onClick={()=>{setScope(id);setPresets([]);}}>{label}</button>)}
    {PRESETS.map(([key,label,Icon])=><button key={key} data-preset={key} aria-label={label} aria-pressed={presets.includes(key)} onClick={()=>{setScope('all');setPresets(s=>s.includes(key)?s.filter(k=>k!==key):[...s,key]);}}><Icon size={15}/><small>{all.filter(row=>hasPreset(row,key)).length}</small></button>)}
@@ -82,5 +87,6 @@ export default function UnifiedDirectory({catalog,clock,favorites,colors,exclude
   {notice&&<div className="artist-policy-notice" role="status"><span data-no-translate>{notice.name}</span> · {notice.text}<button onClick={()=>setNotice(null)} aria-label="닫기">×</button></div>}
   <ArtistPolicyDialog pending={pending} onCancel={()=>setPending(null)} onConfirm={confirmPolicy}/>
   <button className="unified-top" onClick={()=>document.querySelector('.unified-artists')?.scrollIntoView({block:'start',behavior:'smooth'})}><ArrowUp size={16}/>맨 위로</button>
+  </>}
  </section>,language);
 }

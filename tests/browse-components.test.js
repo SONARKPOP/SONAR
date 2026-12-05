@@ -15,13 +15,14 @@ test('browse components preserve platform links, filter selection and independen
   const {default:FilterChoices}=await server.ssrLoadModule('/src/FilterChoices.jsx');
   const {default:MyGroupControls}=await server.ssrLoadModule('/src/MyGroupControls.jsx');
   const card=renderToString(React.createElement(VideoCard,{video:{id:'youtube__123',platform:'youtube',platformId:'123',
-   title:'Interview',groupIds:['g'],memberIds:[],subtypes:['인터뷰'],tags:[],channelName:'Original studio',
-   format:'video',publishedAt:'2026-11-14T00:00:00Z'},groupsById:new Map([['g',{name:'Group'}]]),
+   title:'Interview',groupIds:['g'],careerGroupIds:['old'],memberIds:[],subtypes:['인터뷰'],tags:[],channelName:'Original studio',
+   format:'video',publishedAt:'2026-11-14T00:00:00Z'},groupsById:new Map([['g',{name:'Group'}],['old',{name:'Other group'}]]),
    style:{backgroundColor:'rgb(220, 230, 240)'},onOpen:()=>{},onSearch:()=>{}}));
   assert.match(card,/youtube\.com\/watch\?v=123/);
   assert.match(card,/Original studio/);
   assert.match(card,/rgb\(220, 230, 240\)/);
   assert.match(card,/Group 검색/);
+  assert.match(card,/Other group 출신 그룹 검색">Other group<\/button>/);
   const filters=renderToString(React.createElement(FilterChoices,{label:'그룹',value:'b',options:[['a','A'],['b','B']],onChange:()=>{}}));
   const selected=filters.match(/<button[^>]+aria-pressed="true"[^>]*>[\s\S]*?<\/button>/g);
   assert.equal(selected.length,1);

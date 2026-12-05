@@ -255,6 +255,11 @@ def load_bundles(config_dir=CONFIG):
 
 def load_config(config_dir=CONFIG):
     bundles, shared, taxonomy, settings = load_bundles(config_dir)
+    from .admin_profiles import SNAPSHOT, apply_edits, validate_snapshot
+    approved = Path(config_dir) / SNAPSHOT
+    if approved.exists():
+        bundles = apply_edits(bundles, validate_snapshot(read(approved))['edits'])
+        validate(bundles, shared, taxonomy)
     order = {gid: i for i, gid in enumerate(settings.get('groupOrder', []))}
     bundles.sort(key=lambda b: (order.get(b['id'], len(order)), b['name'].casefold()))
     supported = [b for b in bundles if b['supported']]

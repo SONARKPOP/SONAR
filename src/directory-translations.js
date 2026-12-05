@@ -93,4 +93,11 @@ export const directoryTranslations={
  'MY GROUPS만':['MY GROUPSのみ','MY GROUPS only','Solo MY GROUPS'],
  '{count}명 보기':['{count}人を表示','Show {count} artists','Ver {count} artistas'],
  '{year}년 ({count})':['{year}年（{count}）','{year} ({count})','{year} ({count})'],
+ '생일 달력':['誕生日カレンダー','Birthday calendar','Calendario de cumpleaños'],
+ '이전 달':['前の月','Previous month','Mes anterior'],
+ '다음 달':['次の月','Next month','Mes siguiente'],
+ '오늘':['今日','Today','Hoy'],
+ '선호 아티스트만':['お気に入りのみ','Favorites only','Solo favoritos'],
+ '{date} · 생일 {count}명':['{date} · 誕生日 {count}人','{date} · Birthdays: {count}','{date} · Cumpleaños: {count}'],
+ '이 날짜에 등록된 생일이 없습니다.':['この日に登録された誕生日はありません。','No birthdays are recorded for this date.','No hay cumpleaños registrados para esta fecha.'],
 };

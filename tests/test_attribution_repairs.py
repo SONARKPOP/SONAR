@@ -22,6 +22,30 @@ class AttributionRepairTests(unittest.TestCase):
             self.assertIn('person-3a73f1cd0bfce652',v['memberIds'])
         self.assertIn('tw-chaeyoung',self.video('TWICE CHAEYOUNG interview')['memberIds'])
 
+    def test_jo_yuri_official_brand_is_not_girls_generation_yuri(self):
+        channel=next(c for c in self.config['channels'] if c['id']=='jo-yuri-official')
+        raw={'id':'hAK0DrXJpUk','snippet':{'title':"[YURI Original] 'DAZED' KOREA 2026 DECEMBER Behind",'description':'','publishedAt':'2026-12-04T00:00:00Z','channelTitle':'JO YURI'}}
+        video=normalize(raw,channel,self.config)
+        self.assertEqual(video['groupIds'],['jo-yuri'])
+        self.assertNotIn('girls-generation-yuri',video['memberIds'])
+
+    def test_full_jo_yuri_name_does_not_infer_yuri_even_with_girls_generation_named(self):
+        video=self.video("JO YURI and Girls' Generation interview")
+        self.assertIn('girls-generation',video['groupIds'])
+        self.assertIn('izone-jo-yuri',video['memberIds'])
+        self.assertNotIn('girls-generation-yuri',video['memberIds'])
+        self.assertIn('girls-generation-yuri',self.video("Girls' Generation YURI interview")['memberIds'])
+
+    def test_retained_jo_yuri_broadcast_loses_only_the_false_affiliation(self):
+        video=self.video('JO YURI interview')
+        retained={**video,'groupIds':['girls-generation','jo-yuri','wjsn'],
+                  'memberIds':['girls-generation-yuri','izone-jo-yuri'],
+                  'careerGroupIds':['girls-generation','izone']}
+        fixed=prune_stale_attribution(retained,self.channel,self.config)
+        self.assertEqual(fixed['groupIds'],['jo-yuri','wjsn'])
+        self.assertEqual(fixed['memberIds'],['izone-jo-yuri'])
+        self.assertNotIn('girls-generation',fixed.get('careerGroupIds',[]))
+
     def test_hyojung_and_chaeryeong_particles_are_member_tags(self):
         self.assertIn('person-6775f1fd651e6b2d',self.video('오마이걸 효정의 볼륨을 높여요')['memberIds'])
         self.assertIn('itzy-member-608992372543',self.video('ITZY 채령이 왔어요')['memberIds'])
