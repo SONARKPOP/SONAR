@@ -7,8 +7,7 @@
   "description": "@triplescosmos \n#트리플에스 #tripleS\n#이젤 #EJel\n#이젤_여름의방정식",
   "publishedAt": "2026-06-19T06:00:34Z",
   "groupIds": [
-    "ejel",
-    "triples"
+    "ejel"
   ],
   "memberIds": [
     "person-e17393f13f3dc4c0"
@@ -36,7 +35,7 @@
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-only-v1",
+    "policy": "title-context-v2",
     "source": "unclassified",
     "appearanceVerified": false
   },
@@ -51,6 +50,20 @@
           "start": 9,
           "end": 12,
           "text": "김수민",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-93f1f4e0118a5b58",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 37,
+          "end": 39,
+          "text": "여름",
           "source": "title"
         }
       ]
@@ -84,24 +97,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-93f1f4e0118a5b58",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 37,
-          "end": 39,
-          "text": "여름",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "group",
       "artistId": "triples",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "state": "mention",
+      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 0,
