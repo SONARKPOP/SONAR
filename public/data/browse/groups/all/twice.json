@@ -34,6 +34,26 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "group",
+          "artistId": "twice",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 25,
+              "end": 29,
+              "text": "트와이스",
+              "source": "title"
+            },
+            {
+              "start": 18,
+              "end": 23,
+              "text": "TWICE",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "person",
           "artistId": "tw-momo",
           "state": "inferred",
@@ -49,26 +69,6 @@
               "start": 32,
               "end": 36,
               "text": "MOMO",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
-          "artistId": "twice",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 18,
-              "end": 23,
-              "text": "TWICE",
-              "source": "title"
-            },
-            {
-              "start": 25,
-              "end": 29,
-              "text": "트와이스",
               "source": "title"
             }
           ]
@@ -128,20 +128,6 @@
       "appearanceLinks": [
         {
           "artistType": "group",
-          "artistId": "twice",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 55,
-              "end": 60,
-              "text": "TWICE",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "group",
           "artistId": "illit",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -150,6 +136,20 @@
               "start": 75,
               "end": 78,
               "text": "아일릿",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "twice",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 55,
+              "end": 60,
+              "text": "TWICE",
               "source": "title"
             }
           ]
@@ -222,12 +222,6 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 45,
-              "end": 50,
-              "text": "TWICE",
-              "source": "title"
-            },
-            {
               "start": 0,
               "end": 4,
               "text": "트와이스",
@@ -237,6 +231,12 @@
               "start": 39,
               "end": 43,
               "text": "트와이스",
+              "source": "title"
+            },
+            {
+              "start": 45,
+              "end": 50,
+              "text": "TWICE",
               "source": "title"
             }
           ]
@@ -293,8 +293,8 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "nayeon",
+          "artistType": "person",
+          "artistId": "tw-nayeon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -307,8 +307,8 @@
           ]
         },
         {
-          "artistType": "person",
-          "artistId": "tw-nayeon",
+          "artistType": "group",
+          "artistId": "nayeon",
           "state": "inferred",
           "reason": "group-or-channel-context",
           "matches": [
@@ -449,21 +449,15 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "person",
-          "artistId": "tw-momo",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
+          "artistType": "group",
+          "artistId": "favorite",
+          "state": "needs_review",
+          "reason": "everyday-name",
           "matches": [
             {
-              "start": 38,
-              "end": 40,
-              "text": "모모",
-              "source": "title"
-            },
-            {
-              "start": 32,
-              "end": 36,
-              "text": "MOMO",
+              "start": 0,
+              "end": 8,
+              "text": "Favorite",
               "source": "title"
             }
           ]
@@ -475,29 +469,35 @@
           "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 19,
-              "end": 24,
-              "text": "TWICE",
-              "source": "title"
-            },
-            {
               "start": 26,
               "end": 30,
               "text": "트와이스",
+              "source": "title"
+            },
+            {
+              "start": 19,
+              "end": 24,
+              "text": "TWICE",
               "source": "title"
             }
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "favorite",
-          "state": "needs_review",
-          "reason": "everyday-name",
+          "artistType": "person",
+          "artistId": "tw-momo",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
           "matches": [
             {
-              "start": 0,
-              "end": 8,
-              "text": "Favorite",
+              "start": 32,
+              "end": 36,
+              "text": "MOMO",
+              "source": "title"
+            },
+            {
+              "start": 38,
+              "end": 40,
+              "text": "모모",
               "source": "title"
             }
           ]

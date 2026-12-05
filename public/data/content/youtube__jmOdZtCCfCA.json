@@ -8,6 +8,7 @@
   "publishedAt": "2024-04-04T03:00:32Z",
   "groupIds": [
     "kiss",
+    "kiss-of-life",
     "natty"
   ],
   "memberIds": [
@@ -47,14 +48,26 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "kiss-of-life",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
           "start": 29,
-          "end": 33,
-          "text": "KISS",
+          "end": 41,
+          "text": "KISS OF LIFE",
+          "source": "title"
+        },
+        {
+          "start": 0,
+          "end": 7,
+          "text": "키스오브라이프",
+          "source": "title"
+        },
+        {
+          "start": 58,
+          "end": 65,
+          "text": "키스오브라이프",
           "source": "title"
         }
       ]
@@ -75,35 +88,23 @@
     },
     {
       "artistType": "group",
-      "artistId": "kiss-of-life",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 0,
-          "end": 7,
-          "text": "키스오브라이프",
-          "source": "title"
-        },
-        {
-          "start": 58,
-          "end": 65,
-          "text": "키스오브라이프",
-          "source": "title"
-        },
-        {
           "start": 29,
-          "end": 41,
-          "text": "KISS OF LIFE",
+          "end": 33,
+          "text": "KISS",
           "source": "title"
         }
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "natty",
+      "artistType": "person",
+      "artistId": "kiss-of-life-natty",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 71,
@@ -114,10 +115,10 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "kiss-of-life-natty",
+      "artistType": "group",
+      "artistId": "natty",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
           "start": 71,
