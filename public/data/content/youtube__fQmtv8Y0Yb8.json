@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T07:00:39.042821Z",
+    "collectedAt": "2026-12-05T07:39:58.378506Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,6 +44,20 @@
     "appearanceVerified": false
   },
   "appearanceLinks": [
+    {
+      "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 21,
+          "end": 25,
+          "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
     {
       "artistType": "group",
       "artistId": "kiss-of-life",
@@ -65,20 +79,6 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "chungha",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 56,
-          "end": 58,
-          "text": "청하",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
       "artistId": "ioi-chungha",
       "state": "inferred",
@@ -94,14 +94,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "kiss",
+      "artistId": "chungha",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 21,
-          "end": 25,
-          "text": "KISS",
+          "start": 56,
+          "end": 58,
+          "text": "청하",
           "source": "title"
         }
       ]

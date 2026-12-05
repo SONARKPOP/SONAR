@@ -38,6 +38,20 @@
       },
       "appearanceLinks": [
         {
+          "artistType": "person",
+          "artistId": "person-4b927123d0b53a6e",
+          "state": "needs_review",
+          "reason": "everyday-name",
+          "matches": [
+            {
+              "start": 32,
+              "end": 33,
+              "text": "안",
+              "source": "title"
+            }
+          ]
+        },
+        {
           "artistType": "group",
           "artistId": "natty",
           "state": "inferred",
@@ -64,21 +78,13 @@
               "source": "title"
             }
           ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-4b927123d0b53a6e",
-          "state": "needs_review",
-          "reason": "everyday-name",
-          "matches": [
-            {
-              "start": 32,
-              "end": 33,
-              "text": "안",
-              "source": "title"
-            }
-          ]
         }
+      ],
+      "careerGroupIds": [
+        "kiss-of-life"
+      ],
+      "displayCareerGroupIds": [
+        "kiss-of-life"
       ],
       "externalId": "9h9FOdouPlE",
       "sourceUrl": "https://www.youtube.com/watch?v=9h9FOdouPlE",
@@ -90,13 +96,7 @@
       "teaserType": "",
       "contentLength": "short",
       "hierarchyVersion": 2,
-      "musicBroadcast": false,
-      "careerGroupIds": [
-        "kiss-of-life"
-      ],
-      "displayCareerGroupIds": [
-        "kiss-of-life"
-      ]
+      "musicBroadcast": false
     },
     {
       "id": "youtube__ZwcBJo1L8aI",
@@ -211,7 +211,7 @@
       "programName": "리무진서비스",
       "externalType": "song",
       "memberTagging": {
-        "policy": "title-only-v1",
+        "policy": "title-context-v2",
         "source": "unclassified",
         "appearanceVerified": false
       },

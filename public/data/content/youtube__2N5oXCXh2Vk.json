@@ -34,7 +34,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T06:58:07.114125Z",
+    "collectedAt": "2026-12-05T07:36:36.133456Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -100,15 +100,29 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "2ne1",
+      "artistType": "person",
+      "artistId": "person-a3d469a9e79693d5",
       "state": "inferred",
-      "reason": "group-or-channel-context",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 69,
-          "end": 73,
-          "text": "2NE1",
+          "start": 56,
+          "end": 59,
+          "text": "김신영",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-4b927123d0b53a6e",
+      "state": "needs_review",
+      "reason": "everyday-name",
+      "matches": [
+        {
+          "start": 15,
+          "end": 16,
+          "text": "안",
           "source": "title"
         }
       ]
@@ -156,29 +170,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-4b927123d0b53a6e",
-      "state": "needs_review",
-      "reason": "everyday-name",
-      "matches": [
-        {
-          "start": 15,
-          "end": 16,
-          "text": "안",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-a3d469a9e79693d5",
+      "artistType": "group",
+      "artistId": "2ne1",
       "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 56,
-          "end": 59,
-          "text": "김신영",
+          "start": 69,
+          "end": 73,
+          "text": "2NE1",
           "source": "title"
         }
       ]

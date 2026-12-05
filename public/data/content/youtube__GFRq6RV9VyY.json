@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T06:58:58.825039Z",
+    "collectedAt": "2026-12-05T07:37:45.479453Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,21 +45,29 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "group",
-      "artistId": "madein",
+      "artistType": "person",
+      "artistId": "person-db28640d31f79afc",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 12,
+          "end": 15,
+          "text": "세리나",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-61772a3ce3471fcf",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 33,
-          "end": 39,
-          "text": "MADEIN",
-          "source": "title"
-        },
-        {
-          "start": 8,
-          "end": 11,
-          "text": "메이딘",
+          "start": 12,
+          "end": 15,
+          "text": "세리나",
           "source": "title"
         }
       ]
@@ -107,29 +115,21 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "person-db28640d31f79afc",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 12,
-          "end": 15,
-          "text": "세리나",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-61772a3ce3471fcf",
+      "artistType": "group",
+      "artistId": "madein",
       "state": "inferred",
       "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 12,
-          "end": 15,
-          "text": "세리나",
+          "start": 33,
+          "end": 39,
+          "text": "MADEIN",
+          "source": "title"
+        },
+        {
+          "start": 8,
+          "end": 11,
+          "text": "메이딘",
           "source": "title"
         }
       ]

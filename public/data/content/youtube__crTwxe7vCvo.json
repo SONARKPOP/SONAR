@@ -30,7 +30,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T07:00:29.142549Z",
+    "collectedAt": "2026-12-05T07:39:45.191445Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -44,21 +44,29 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "meovv-ella",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "group",
+      "artistId": "seohyun",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 55,
-          "end": 59,
-          "text": "Ella",
+          "start": 87,
+          "end": 94,
+          "text": "Seohyun",
           "source": "title"
-        },
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "girls-generation-seohyun",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
         {
-          "start": 78,
-          "end": 80,
-          "text": "엘라",
+          "start": 87,
+          "end": 94,
+          "text": "Seohyun",
           "source": "title"
         }
       ]
@@ -106,29 +114,21 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "seohyun",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 87,
-          "end": 94,
-          "text": "Seohyun",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
-      "artistId": "girls-generation-seohyun",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistId": "meovv-ella",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 87,
-          "end": 94,
-          "text": "Seohyun",
+          "start": 78,
+          "end": 80,
+          "text": "엘라",
+          "source": "title"
+        },
+        {
+          "start": 55,
+          "end": 59,
+          "text": "Ella",
           "source": "title"
         }
       ]

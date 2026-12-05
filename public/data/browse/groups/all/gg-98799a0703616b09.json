@@ -31,7 +31,7 @@
         "external"
       ],
       "memberTagging": {
-        "policy": "title-context-v2",
+        "policy": "title-only-v1",
         "source": "unclassified",
         "appearanceVerified": false
       },
@@ -123,20 +123,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "ichillin",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 22,
-              "end": 26,
-              "text": "아이칠린",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-8d209a243d886295",
           "state": "inferred",
@@ -146,6 +132,20 @@
               "start": 11,
               "end": 13,
               "text": "건지",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "ichillin",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 22,
+              "end": 26,
+              "text": "아이칠린",
               "source": "title"
             }
           ]
@@ -211,6 +211,20 @@
       "appearanceLinks": [
         {
           "artistType": "person",
+          "artistId": "person-8d209a243d886295",
+          "state": "inferred",
+          "reason": "unambiguous-title-name",
+          "matches": [
+            {
+              "start": 8,
+              "end": 10,
+              "text": "건지",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
           "artistId": "person-b832aad57724cb63",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -225,7 +239,7 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-c24b8768ba7a3b32",
+          "artistId": "person-ce998ea45bc26e22",
           "state": "needs_review",
           "reason": "shared-name",
           "matches": [
@@ -253,20 +267,6 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-ce998ea45bc26e22",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 35,
-              "end": 37,
-              "text": "가을",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
           "artistId": "person-db56c112abc0387a",
           "state": "inferred",
           "reason": "group-or-channel-context",
@@ -281,14 +281,14 @@
         },
         {
           "artistType": "person",
-          "artistId": "person-8d209a243d886295",
-          "state": "inferred",
-          "reason": "unambiguous-title-name",
+          "artistId": "person-c24b8768ba7a3b32",
+          "state": "needs_review",
+          "reason": "shared-name",
           "matches": [
             {
-              "start": 8,
-              "end": 10,
-              "text": "건지",
+              "start": 35,
+              "end": 37,
+              "text": "가을",
               "source": "title"
             }
           ]

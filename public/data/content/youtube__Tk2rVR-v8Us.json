@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T06:59:49.947614Z",
+    "collectedAt": "2026-12-05T07:38:53.027321Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -65,11 +65,17 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "ye-eun",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistType": "person",
+      "artistId": "unchild-yeeun",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
+        {
+          "start": 31,
+          "end": 34,
+          "text": "박예은",
+          "source": "title"
+        },
         {
           "start": 25,
           "end": 30,
@@ -93,21 +99,15 @@
       ]
     },
     {
-      "artistType": "person",
-      "artistId": "unchild-yeeun",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistType": "group",
+      "artistId": "ye-eun",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 25,
           "end": 30,
           "text": "YEEUN",
-          "source": "title"
-        },
-        {
-          "start": 31,
-          "end": 34,
-          "text": "박예은",
           "source": "title"
         }
       ]

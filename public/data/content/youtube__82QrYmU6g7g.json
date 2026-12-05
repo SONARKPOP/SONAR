@@ -7,8 +7,7 @@
   "description": "@ICHILLIN \n#ICHILLIN #초원\n#이젤 #EJel\n#이젤_여름의방정식",
   "publishedAt": "2026-06-23T06:00:19Z",
   "groupIds": [
-    "ejel",
-    "ichillin"
+    "ejel"
   ],
   "memberIds": [
     "person-72f5c359a3d6592f"
@@ -32,11 +31,11 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T06:58:28.126743Z",
+    "collectedAt": "2026-12-05T07:37:04.527796Z",
     "adapter": "youtube-v3"
   },
   "memberTagging": {
-    "policy": "title-only-v1",
+    "policy": "title-context-v2",
     "source": "unclassified",
     "appearanceVerified": false
   },
@@ -72,13 +71,27 @@
     {
       "artistType": "group",
       "artistId": "ichillin",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "state": "mention",
+      "reason": "official-owner-reference",
       "matches": [
         {
           "start": 0,
           "end": 9,
           "text": "ICHILLIN'",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-507e18325fa70402",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 35,
+          "end": 37,
+          "text": "여름",
           "source": "title"
         }
       ]
@@ -100,20 +113,6 @@
     {
       "artistType": "person",
       "artistId": "person-93f1f4e0118a5b58",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 35,
-          "end": 37,
-          "text": "여름",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-507e18325fa70402",
       "state": "needs_review",
       "reason": "shared-name",
       "matches": [

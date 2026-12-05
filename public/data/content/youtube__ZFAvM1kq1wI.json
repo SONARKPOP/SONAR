@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T07:00:11.536326Z",
+    "collectedAt": "2026-12-05T07:39:21.848495Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -47,16 +47,24 @@
   "appearanceLinks": [
     {
       "artistType": "group",
+      "artistId": "kiss",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 12,
+          "end": 16,
+          "text": "KISS",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "group",
       "artistId": "kiss-of-life",
       "state": "needs_review",
       "reason": "everyday-name",
       "matches": [
-        {
-          "start": 12,
-          "end": 24,
-          "text": "KISS OF LIFE",
-          "source": "title"
-        },
         {
           "start": 25,
           "end": 32,
@@ -68,19 +76,53 @@
           "end": 99,
           "text": "키스오브라이프",
           "source": "title"
+        },
+        {
+          "start": 12,
+          "end": 24,
+          "text": "KISS OF LIFE",
+          "source": "title"
         }
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "gg-3ea891caaee2e6ac",
+      "artistType": "person",
+      "artistId": "person-507e18325fa70402",
       "state": "needs_review",
-      "reason": "everyday-name",
+      "reason": "shared-name",
       "matches": [
         {
-          "start": 4,
-          "end": 5,
-          "text": "s",
+          "start": 36,
+          "end": 38,
+          "text": "여름",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-a62ad8bf482db100",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 36,
+          "end": 38,
+          "text": "여름",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-93f1f4e0118a5b58",
+      "state": "needs_review",
+      "reason": "shared-name",
+      "matches": [
+        {
+          "start": 36,
+          "end": 38,
+          "text": "여름",
           "source": "title"
         }
       ]
@@ -115,56 +157,14 @@
     },
     {
       "artistType": "group",
-      "artistId": "kiss",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 12,
-          "end": 16,
-          "text": "KISS",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-a62ad8bf482db100",
+      "artistId": "gg-3ea891caaee2e6ac",
       "state": "needs_review",
-      "reason": "shared-name",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 36,
-          "end": 38,
-          "text": "여름",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-93f1f4e0118a5b58",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 36,
-          "end": 38,
-          "text": "여름",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "person",
-      "artistId": "person-507e18325fa70402",
-      "state": "needs_review",
-      "reason": "shared-name",
-      "matches": [
-        {
-          "start": 36,
-          "end": 38,
-          "text": "여름",
+          "start": 4,
+          "end": 5,
+          "text": "s",
           "source": "title"
         }
       ]

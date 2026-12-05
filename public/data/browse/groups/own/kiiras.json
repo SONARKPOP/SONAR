@@ -218,8 +218,7 @@
       "title": "스크롤 멈추고 #쿠루미 선배님 들어봐요👂 #KIIRAS #키라스 #Kurumi ​⁠@KIIRASofficial #HEARTOFWOMAN #Melt",
       "publishedAt": "2026-12-04T11:07:19Z",
       "groupIds": [
-        "heart-of-woman",
-        "kiiras"
+        "heart-of-woman"
       ],
       "memberIds": [
         "person-24f7d5268717fc1f"
@@ -239,7 +238,7 @@
       "thumbnail": "https://i.ytimg.com/vi/cZvYPaBe32E/hqdefault.jpg",
       "durationLabel": "16s",
       "memberTagging": {
-        "policy": "title-only-v1",
+        "policy": "title-context-v2",
         "source": "unclassified",
         "appearanceVerified": false
       },
@@ -259,26 +258,6 @@
           ]
         },
         {
-          "artistType": "group",
-          "artistId": "kiiras",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 32,
-              "end": 35,
-              "text": "키라스",
-              "source": "title"
-            },
-            {
-              "start": 24,
-              "end": 30,
-              "text": "KIIRAS",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "person-24f7d5268717fc1f",
           "state": "inferred",
@@ -288,6 +267,26 @@
               "start": 9,
               "end": 12,
               "text": "쿠루미",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiiras",
+          "state": "mention",
+          "reason": "official-owner-reference",
+          "matches": [
+            {
+              "start": 24,
+              "end": 30,
+              "text": "KIIRAS",
+              "source": "title"
+            },
+            {
+              "start": 32,
+              "end": 35,
+              "text": "키라스",
               "source": "title"
             }
           ]
@@ -409,46 +408,6 @@
       },
       "appearanceLinks": [
         {
-          "artistType": "group",
-          "artistId": "kiiras",
-          "state": "inferred",
-          "reason": "group-or-channel-context",
-          "matches": [
-            {
-              "start": 28,
-              "end": 34,
-              "text": "KIIRAS",
-              "source": "title"
-            },
-            {
-              "start": 0,
-              "end": 3,
-              "text": "키라스",
-              "source": "title"
-            },
-            {
-              "start": 36,
-              "end": 39,
-              "text": "키라스",
-              "source": "title"
-            }
-          ]
-        },
-        {
-          "artistType": "person",
-          "artistId": "person-e15f2801873c3186",
-          "state": "needs_review",
-          "reason": "shared-name",
-          "matches": [
-            {
-              "start": 12,
-              "end": 14,
-              "text": "이유",
-              "source": "title"
-            }
-          ]
-        },
-        {
           "artistType": "person",
           "artistId": "hitgs-iyoo",
           "state": "needs_review",
@@ -472,6 +431,46 @@
               "start": 12,
               "end": 14,
               "text": "이유",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "person",
+          "artistId": "person-e15f2801873c3186",
+          "state": "needs_review",
+          "reason": "shared-name",
+          "matches": [
+            {
+              "start": 12,
+              "end": 14,
+              "text": "이유",
+              "source": "title"
+            }
+          ]
+        },
+        {
+          "artistType": "group",
+          "artistId": "kiiras",
+          "state": "inferred",
+          "reason": "group-or-channel-context",
+          "matches": [
+            {
+              "start": 0,
+              "end": 3,
+              "text": "키라스",
+              "source": "title"
+            },
+            {
+              "start": 36,
+              "end": 39,
+              "text": "키라스",
+              "source": "title"
+            },
+            {
+              "start": 28,
+              "end": 34,
+              "text": "KIIRAS",
               "source": "title"
             }
           ]

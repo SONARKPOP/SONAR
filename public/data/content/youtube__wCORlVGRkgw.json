@@ -32,7 +32,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T07:01:42.957360Z",
+    "collectedAt": "2026-12-05T07:41:28.807430Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -46,10 +46,36 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "red-velvet-joy",
+      "artistType": "group",
+      "artistId": "red-velvet",
       "state": "inferred",
       "reason": "group-or-channel-context",
+      "matches": [
+        {
+          "start": 23,
+          "end": 27,
+          "text": "레드벨벳",
+          "source": "title"
+        },
+        {
+          "start": 85,
+          "end": 89,
+          "text": "레드벨벳",
+          "source": "title"
+        },
+        {
+          "start": 12,
+          "end": 22,
+          "text": "Red Velvet",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "person-3fe6e94556a877e5",
+      "state": "needs_review",
+      "reason": "shared-name",
       "matches": [
         {
           "start": 48,
@@ -61,9 +87,9 @@
     },
     {
       "artistType": "person",
-      "artistId": "person-3fe6e94556a877e5",
-      "state": "needs_review",
-      "reason": "shared-name",
+      "artistId": "red-velvet-joy",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
           "start": 48,
@@ -97,32 +123,6 @@
           "start": 4,
           "end": 5,
           "text": "s",
-          "source": "title"
-        }
-      ]
-    },
-    {
-      "artistType": "group",
-      "artistId": "red-velvet",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
-      "matches": [
-        {
-          "start": 12,
-          "end": 22,
-          "text": "Red Velvet",
-          "source": "title"
-        },
-        {
-          "start": 23,
-          "end": 27,
-          "text": "레드벨벳",
-          "source": "title"
-        },
-        {
-          "start": 85,
-          "end": 89,
-          "text": "레드벨벳",
           "source": "title"
         }
       ]

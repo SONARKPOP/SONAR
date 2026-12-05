@@ -31,7 +31,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T06:58:53.032608Z",
+    "collectedAt": "2026-12-05T07:37:38.280375Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -45,15 +45,41 @@
   },
   "appearanceLinks": [
     {
-      "artistType": "person",
-      "artistId": "girls-generation-yuri",
-      "state": "mention",
-      "reason": "qualified-other-person",
+      "artistType": "group",
+      "artistId": "jo-yuri",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
       "matches": [
         {
-          "start": 20,
+          "start": 25,
+          "end": 28,
+          "text": "조유리",
+          "source": "title"
+        },
+        {
+          "start": 17,
           "end": 24,
-          "text": "YURI",
+          "text": "JO YURI",
+          "source": "title"
+        }
+      ]
+    },
+    {
+      "artistType": "person",
+      "artistId": "izone-jo-yuri",
+      "state": "inferred",
+      "reason": "unambiguous-title-name",
+      "matches": [
+        {
+          "start": 25,
+          "end": 28,
+          "text": "조유리",
+          "source": "title"
+        },
+        {
+          "start": 17,
+          "end": 24,
+          "text": "JO YURI",
           "source": "title"
         }
       ]
@@ -73,41 +99,15 @@
       ]
     },
     {
-      "artistType": "group",
-      "artistId": "jo-yuri",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
-      "matches": [
-        {
-          "start": 17,
-          "end": 24,
-          "text": "JO YURI",
-          "source": "title"
-        },
-        {
-          "start": 25,
-          "end": 28,
-          "text": "조유리",
-          "source": "title"
-        }
-      ]
-    },
-    {
       "artistType": "person",
-      "artistId": "izone-jo-yuri",
-      "state": "inferred",
-      "reason": "unambiguous-title-name",
+      "artistId": "girls-generation-yuri",
+      "state": "mention",
+      "reason": "qualified-other-person",
       "matches": [
         {
-          "start": 17,
+          "start": 20,
           "end": 24,
-          "text": "JO YURI",
-          "source": "title"
-        },
-        {
-          "start": 25,
-          "end": 28,
-          "text": "조유리",
+          "text": "YURI",
           "source": "title"
         }
       ]

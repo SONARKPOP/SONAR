@@ -28,7 +28,7 @@
   "actualEndTime": null,
   "scheduledStartTime": null,
   "source": {
-    "collectedAt": "2026-12-05T07:00:46.845896Z",
+    "collectedAt": "2026-12-05T07:40:08.826415Z",
     "adapter": "youtube-v3"
   },
   "contentTypes": [
@@ -43,20 +43,14 @@
   "appearanceLinks": [
     {
       "artistType": "group",
-      "artistId": "botopass",
-      "state": "inferred",
-      "reason": "group-or-channel-context",
+      "artistId": "episode",
+      "state": "needs_review",
+      "reason": "everyday-name",
       "matches": [
         {
-          "start": 25,
-          "end": 29,
-          "text": "보토패스",
-          "source": "title"
-        },
-        {
-          "start": 15,
-          "end": 23,
-          "text": "BOTOPASS",
+          "start": 38,
+          "end": 45,
+          "text": "Episode",
           "source": "title"
         }
       ]
@@ -77,14 +71,20 @@
     },
     {
       "artistType": "group",
-      "artistId": "episode",
-      "state": "needs_review",
-      "reason": "everyday-name",
+      "artistId": "botopass",
+      "state": "inferred",
+      "reason": "group-or-channel-context",
       "matches": [
         {
-          "start": 38,
-          "end": 45,
-          "text": "Episode",
+          "start": 15,
+          "end": 23,
+          "text": "BOTOPASS",
+          "source": "title"
+        },
+        {
+          "start": 25,
+          "end": 29,
+          "text": "보토패스",
           "source": "title"
         }
       ]
