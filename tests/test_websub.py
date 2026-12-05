@@ -1,4 +1,5 @@
 import json
+from io import BytesIO
 import tempfile
 import unittest
 from pathlib import Path
@@ -29,6 +30,15 @@ def event(seq=1, channel=CHANNEL):
 
 
 class WebSubTests(unittest.TestCase):
+    def test_receiver_request_identifies_sonar_without_following_redirects(self):
+        opener = Mock()
+        opener.open.return_value = BytesIO(b'{"events":[],"nextCursor":0}')
+        with patch.object(websub, 'build_opener', return_value=opener) as build:
+            self.assertEqual(websub.fetch_events('https://receiver.example', 'token', 0), ([], 0))
+        request = opener.open.call_args.args[0]
+        self.assertTrue(request.get_header('User-agent', '').startswith('SONAR-WebSub/'))
+        self.assertIsInstance(build.call_args.args[0], websub.NoRedirect)
+
     def test_batch_rejects_invalid_sequence_or_cursor(self):
         with self.assertRaises(ValueError):
             websub.validate_batch({'events': [event(2), event(1)], 'nextCursor': 2}, 0)

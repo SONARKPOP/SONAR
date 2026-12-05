@@ -76,7 +76,8 @@ def fetch_events(receiver_url, token, cursor):
         raise ValueError('WebSub receiver must be an HTTPS base URL.')
     query = urlencode({'after': cursor, 'limit': BATCH_SIZE})
     request = Request(receiver_url.rstrip('/') + '/events?' + query,
-                      headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/json'})
+                      headers={'Authorization': 'Bearer ' + token, 'Accept': 'application/json',
+                               'User-Agent': 'SONAR-WebSub/1.0 (+https://github.com/SONARKPOP/SONAR)'})
     with build_opener(NoRedirect()).open(request, timeout=15) as response:
         content = response.read(MAX_RESPONSE + 1)
     if len(content) > MAX_RESPONSE:
@@ -220,6 +221,8 @@ def main():
                          events, next_cursor)
         except BudgetExceeded:
             print('::warning::WebSub import deferred by YouTube API quota; cursor retained.')
+    else:
+        print('WebSub queue checked: no new notifications.')
 
 
 if __name__ == '__main__':
